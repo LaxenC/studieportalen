@@ -130,6 +130,9 @@ Sara åker ner 40 cm och pappa åker upp 20 cm. Arbetet blir lika stort:
 ::: fördjupning Varför åker handen längre när armen är längre?
 När spettet vrider sig rör sig varje punkt på det i en cirkel runt vridningspunkten. Din hand åker på en stor cirkel och stenens ände på en liten cirkel. En cirkel med 6 gånger så stor radie har 6 gånger så stor omkrets. Spettet är rakt, så båda ändarna vrids lika mycket. **Därför** åker handen alltid 6 gånger längre än stenen.
 
+![Ett spett vrids runt vridningspunkten. Handens ände åker en bit av en stor cirkel, stenens ände en bit av en liten cirkel.](bilder/cirkel-havstang.svg)
+Bild: Båda ändarna vrids lika mycket. Handen är längre ut och åker därför en längre väg.
+
 Samma sak händer på en karusell: den som sitter längst ut åker längst på ett varv.
 :::
 
