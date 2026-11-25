@@ -32,7 +32,9 @@ Hur stort arbetet är beror på två saker: hur stor kraften är och hur lång s
 
 Arbete mäts i *joule* (J). 1 J är det arbete som uträttas när kraften 1 N flyttar en kropp 1 m. Därför skrivs joule ibland som newtonmeter (Nm).
 
-För att lyfta något med jämn fart behövs en kraft som är lika stor som tyngdkraften. Tyngdkraften räknar du ut med massa · 10.
+För att lyfta något med jämn fart behövs en kraft som är lika stor som tyngdkraften. Tyngdkraften har du lärt dig räkna ut i [Massa och tyngd](#/fysik/kraft-och-rorelse/las/kraft/massa-tyngd):
+
+**tyngd = massa · 10** &nbsp;&nbsp; (F = m · g)
 
 ![Tjejen lyfter väskan 0,5 m. Dragkraften och tyngdkraften är båda 100 N.](bilder/rakna-arbete.svg)
 Bild: Väskan väger 10 kg. Tyngdkraften är 100 N, och väskan lyfts 0,5 m.
