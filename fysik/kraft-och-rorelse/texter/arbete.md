@@ -94,7 +94,7 @@ Ett spett är en hävstång. Du sticker in spettet under stenen och lägger en l
 ![Till vänster lyfts en sten rakt upp 5 cm. Till höger lyfts samma sten 5 cm med ett spett. Spettets arm är 0,2 m på stenens sida och 1,2 m på andra sidan. Handen trycker ner änden 30 cm.](bilder/spett.svg)
 Bild: Med spettet åker handen 30 cm, medan stenen bara lyfts 5 cm.
 
-När du trycker ner spettet åker din hand en längre sträcka än stenen åker upp. **Därför** behöver du mindre kraft. Det är mekanikens gyllene regel igen.
+När du trycker ner spettet åker din hand en längre sträcka än stenen åker upp. Din hand åker 30 cm och stenen 5 cm. **Därför** behöver du mindre kraft. Det är mekanikens gyllene regel igen.
 
 Hur mycket mindre kraft du behöver beror på armarna – hur långt från vridningspunkten man trycker:
 
