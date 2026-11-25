@@ -65,15 +65,15 @@ När du håller en väska still spänner du musklerna hela tiden. Musklerna gör
 
 ## Mekanikens gyllene regel {#gyllene-regel}
 
-Ahmed ska lyfta upp en hög med böcker på ett bord. Högen väger 3 kg och bordet är 1 m högt.
+Ahmed ska lyfta upp böcker på ett bord som är 1 m högt. Först lyfter han alla böckerna i en hög som väger 3 kg. Sedan delar han högen i tre mindre högar som väger 1 kg var, och lyfter upp en i taget.
 
+::: rad
 ![Ahmed står bredvid en hög med nio böcker som väger 3 kg. Högen ska lyftas upp på ett bord som är 1 m högt.](bilder/bocker-1-hog.svg)
 Bild: En hög som väger 3 kg lyfts 1 m.
 
-Högen är tung. Ahmed delar den i stället i tre mindre högar som väger 1 kg var. Han lyfter upp en hög i taget.
-
 ![Ahmed står bredvid tre högar med tre böcker i varje. Varje hög väger 1 kg. De ska lyftas upp på bordet en i taget.](bilder/bocker-3-hogar.svg)
 Bild: Tre högar som väger 1 kg var lyfts 1 m, en i taget.
+:::
 
 | | En hög | Tre högar |
 |---|---|---|
