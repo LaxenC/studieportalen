@@ -87,7 +87,7 @@ Med tre högar behöver Ahmed bara en tredjedel så stor kraft. Men han måste l
 
 ### Hävstång
 
-En *hävstång* är en stång som kan vrida sig runt en punkt. Punkten kallas *vridningspunkt*. Med en hävstång kan man lyfta något tungt med en liten kraft.
+En *hävstång* är en stång som kan vrida sig runt en punkt. Punkten kallas *vridningspunkt*. Med en hävstång kan man lyfta något tungt med en liten kraft. Hävstången använder sig av mekanikens gyllene regel: man vinner i kraft, men förlorar i väg.
 
 Ett spett är en hävstång. Du sticker in spettet under stenen och lägger en liten sten under som vridningspunkt. Sedan trycker du ner den långa änden.
 
