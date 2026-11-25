@@ -41,9 +41,9 @@ Bild: Väskan väger 10 kg. Tyngdkraften är 100 N, och väskan lyfts 0,5 m.
 
 | Steg | Uträkning |
 |---|---|
-| Kraft | 10 kg · 10 = 100 N |
-| Sträcka | 0,5 m |
-| Arbete | 100 N · 0,5 m = **50 J** |
+| Kraft (F) | 10 kg · 10 = 100 N |
+| Sträcka (s) | 0,5 m |
+| Arbete (W) | 100 N · 0,5 m = **50 J** |
 
 > **Begrepp**
 > **arbete** – uträttas när en kropp rör sig i samma riktning som kraften. Arbete = kraft · sträcka
@@ -77,9 +77,9 @@ Bild: Tre högar som väger 1 kg var lyfts 1 m, en i taget.
 
 | | En hög | Tre högar |
 |---|---|---|
-| Kraft | 30 N | 10 N |
-| Sträcka | 1 m | 3 · 1 m = 3 m |
-| Arbete | 30 N · 1 m = **30 J** | 10 N · 3 m = **30 J** |
+| Kraft (F) | 30 N | 10 N |
+| Sträcka (s) | 1 m | 3 · 1 m = 3 m |
+| Arbete (W) | 30 N · 1 m = **30 J** | 10 N · 3 m = **30 J** |
 
 Med tre högar behöver Ahmed bara en tredjedel så stor kraft. Men han måste lyfta tre gånger, så sträckan blir tre gånger så lång. Arbetet blir lika stort. Det kallas *mekanikens gyllene regel*:
 
@@ -163,7 +163,7 @@ Men när Ahmed springer uträttar han arbetet på kortare tid. Hur snabbt ett ar
 
 Effekt mäts i *watt* (W). 1 W betyder att 1 J arbete uträttas varje sekund.
 
-| | Tid | Effekt |
+| | Tid (t) | Effekt (P) |
 |---|---|---|
 | Går | 18 s | 1800 J / 18 s = **100 W** |
 | Springer | 6 s | 1800 J / 6 s = **300 W** |
