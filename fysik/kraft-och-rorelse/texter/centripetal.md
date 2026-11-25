@@ -67,6 +67,9 @@ Tänk dig att du skjuter en kanonkula rakt fram från ett mycket högt berg. Den
 Det är så en satellit fungerar. Jordens tyngdkraft är centripetalkraften. Uppe i rymden finns nästan ingen luft, så satelliten bromsas inte. Rymdstationen ISS åker ungefär 28 000 km/h och tar ungefär en och en halv timme för ett varv runt jorden.
 
 För att en satellit ska hamna i rätt bana behövs precis rätt hastighet och rätt vinkel. Raketen som skjuter upp satelliten måste därför styra den åt rätt håll och ge den rätt fart. Åker satelliten för långsamt faller den ner mot jorden. Åker den för fort försvinner den ut i rymden. Är vinkeln fel hamnar den i en annan bana än den skulle.
+
+![Jorden med tre banor från en bergstopp. För långsamt: banan slår ner i jorden. Rätt fart och vinkel: banan går runt jorden. För snabbt: banan försvinner ut i rymden.](bilder/satellit-banor.svg)
+Bild: Bara med rätt fart och vinkel går satelliten runt jorden.
 :::
 
 > **Viktigt att komma ihåg**
@@ -141,6 +144,19 @@ Bild: Bollarna är på samma höjd varje sekund. Den kastade bollen kommer 10 m 
 > Tyngdkraften drar båda bollarna nedåt lika mycket. Den påverkar bara hastigheten nedåt.<br>
 > Hastigheten framåt ändras inte.<br>
 > **Därför** faller båda bollarna lika fort och landar samtidigt.
+
+::: fördjupning Kast snett uppåt
+Om du kastar en boll snett uppåt rör den sig både uppåt och framåt på samma gång. Precis som när bollen kastas rakt fram påverkar de två rörelserna inte varandra.
+
+**Framåt:** Inget drar bollen framåt eller bakåt, förutom lite luftmotstånd. **Därför** kommer bollen nästan lika långt framåt varje sekund.
+
+**Uppåt:** Tyngdkraften bromsar rörelsen uppåt. Till slut är hastigheten uppåt noll – då är bollen som högst. Sedan börjar bollen falla, allt fortare.
+
+![Bollen kastas snett uppåt. Den rör sig i en båge. Bollen kommer lika långt framåt varje halvsekund, men uppåt bromsas den, når en högsta punkt och faller sedan.](bilder/kast-snett.svg)
+Bild: Framåt går det lika fort hela tiden. Uppåt bromsas bollen och faller sedan.
+
+**Därför** rör sig bollen i en båge. En satellit fungerar på liknande sätt: den skjuts iväg med så stor fart att den faller runt jorden i stället för ner på den. Läs mer i fördjupningen om satelliter under *Centripetalkraft*.
+:::
 
 > **Viktigt att komma ihåg**
 > - {#kast} Tyngdkraften påverkar bara hastigheten nedåt. En boll som kastas rakt fram faller lika snabbt som en boll som släpps.
