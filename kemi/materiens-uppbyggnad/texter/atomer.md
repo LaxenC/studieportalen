@@ -17,7 +17,12 @@ Bild: En kolatom har 6 protoner, 6 neutroner och 6 elektroner.
 
 Det är antalet protoner som bestämmer vilken sorts atom det är. En atom med 6 protoner är alltid kol. En atom med 8 protoner är alltid syre.
 
-Vill du läsa mer om atomens delar finns det i [Materia](#/fysik/materia/las/materia/partiklar) och i [Atomens uppbyggnad](#/fysik/atom-och-karnfysik/las/atom).
+> **📖 Läs mer om atomen i fysiken**
+> - [Partiklar och atomer](#/fysik/materia/las/materia/partiklar) – vad materia består av
+> - [Atomens uppbyggnad](#/fysik/atom-och-karnfysik/las/atom) – atomkärnan, atommodeller och elektronskal
+> - [Atomnotation](#/fysik/atom-och-karnfysik/las/notation) – hur man skriver en atom med masstal och atomnummer
+> - [Isotop, ämne och jon](#/fysik/atom-och-karnfysik/las/samband) – vad som händer när antalet partiklar ändras
+> - [Radioaktivitet](#/fysik/atom-och-karnfysik/las/radioaktivitet) – när atomkärnor sönderfaller
 
 > **Begrepp**
 > **atom** – liten partikel som all materia är uppbyggd av
