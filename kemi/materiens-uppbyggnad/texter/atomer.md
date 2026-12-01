@@ -58,26 +58,22 @@ Som jämförelse: i en *kemisk förening* sitter atomer från **olika** grundäm
 
 I dag känner vi till 118 grundämnen. Ungefär 90 av dem finns naturligt på jorden – resten har forskare tillverkat i laboratorier.
 
-### Kemiska tecken
+### Kemisk beteckning
 
-Varje grundämne har ett *kemiskt tecken* med en eller två bokstäver. Den första bokstaven är alltid stor. Tecknen kommer ofta från grundämnenas latinska namn – därför står Au för guld (latin *aurum*) och Fe för järn (latin *ferrum*).
+Varje grundämne har en *kemisk beteckning* med en eller två bokstäver. Den första bokstaven är alltid stor. Beteckningarna kommer ofta från grundämnenas latinska namn – därför står Au för guld (latin *aurum*) och Ag för silver (latin *argentum*).
 
-| Grundämne | Tecken |
+| Grundämne | Kemisk beteckning |
 |---|---|
 | väte | H |
+| helium | He |
 | kol | C |
-| kväve | N |
 | syre | O |
-| natrium | Na |
-| klor | Cl |
-| järn | Fe |
-| koppar | Cu |
 | silver | Ag |
 | guld | Au |
 
 > **Begrepp**
 > **grundämne** – ett ämne som bara består av en sorts atomer
-> **kemiskt tecken** – en eller två bokstäver som står för ett grundämne, till exempel O för syre
+> **kemisk beteckning** – en eller två bokstäver som står för ett grundämne, till exempel O för syre
 
 > **💬 Förklara så här** {.green}
 > *En guldring och en tacka guld – är det samma grundämne?*<br>
@@ -90,7 +86,7 @@ Förr i tiden försökte *alkemister* förvandla billiga metaller som bly till g
 
 > **Viktigt att komma ihåg**
 > - {#grundamne} Ett *grundämne* består bara av en sorts atomer. I en *kemisk förening* sitter atomer från olika grundämnen ihop.
-> - {#tecken} Varje grundämne har ett *kemiskt tecken*, till exempel H för väte och O för syre.
+> - {#tecken} Varje grundämne har en *kemisk beteckning*, till exempel H för väte och O för syre.
 
 ## Periodiska systemet {#periodiska}
 
@@ -149,7 +145,7 @@ Molekyler skrivs med en *kemisk formel*. Den visar vilka atomer molekylen bestå
 - **CO₂** – 1 kolatom och 2 syreatomer (koldioxid)
 - **O₂** – 2 syreatomer (syrgas)
 
-Den lilla siffran efter tecknet visar hur många atomer det finns. Står det ingen siffra finns det bara en.
+Den lilla siffran efter beteckningen visar hur många atomer det finns. Står det ingen siffra finns det bara en.
 
 > **Begrepp**
 > **kemisk förening** – ämne där atomer från olika grundämnen sitter ihop

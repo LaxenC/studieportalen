@@ -42,13 +42,11 @@ Portal.uppgifter([
 
   /* ---------- Grundämnen ---------- */
 
-  { id: "at-tecken-dra", kapitel: "atomer", avsnitt: ["grundamnen"], titel: "Kemiska tecken",
+  { id: "at-tecken-dra", kapitel: "atomer", avsnitt: ["grundamnen"], titel: "Kemisk beteckning",
     typ: "dra", nivaer: [0, 1], punkter: ["tecken"],
     varianter: [
-      { rubrik: "Dra varje grundämne till rätt kemiskt tecken.",
-        par: [["Väte", "H"], ["Syre", "O"], ["Kol", "C"], ["Järn", "Fe"], ["Guld", "Au"]] },
-      { rubrik: "Dra varje grundämne till rätt kemiskt tecken.",
-        par: [["Kväve", "N"], ["Natrium", "Na"], ["Klor", "Cl"], ["Koppar", "Cu"], ["Silver", "Ag"]] }
+      { rubrik: "Dra varje grundämne till rätt kemisk beteckning.",
+        par: [["Väte", "H"], ["Helium", "He"], ["Kol", "C"], ["Syre", "O"], ["Silver", "Ag"], ["Guld", "Au"]] }
     ] },
 
   { id: "at-grundamne-flerval", kapitel: "atomer", avsnitt: ["grundamnen"], titel: "Vad är ett grundämne?",

@@ -8,7 +8,7 @@ H₂O, CO₂ och NaCl – kemister skriver ämnen med bokstäver och siffror. En
 
 ## Kemiska formler {#formler}
 
-En *kemisk formel* visar vilka grundämnen ett ämne består av och hur många atomer det finns av varje. Den lilla siffran efter ett kemiskt tecken kallas *index*. Den visar hur många atomer av det grundämnet som finns. Står det ingen siffra finns det bara en atom.
+En *kemisk formel* visar vilka grundämnen ett ämne består av och hur många atomer det finns av varje. Den lilla siffran efter en kemisk beteckning kallas *index*. Den visar hur många atomer av det grundämnet som finns. Står det ingen siffra finns det bara en atom.
 
 | Formel | Namn | Atomer i en molekyl |
 |---|---|---|
@@ -33,7 +33,7 @@ En siffra *framför* formeln visar hur många molekyler det är. 3 H₂O betyder
 
 > **Begrepp**
 > **kemisk formel** – visar vilka atomer ett ämne består av och hur många, till exempel H₂O
-> **index** – den lilla siffran efter tecknet. Visar antalet atomer
+> **index** – den lilla siffran efter beteckningen. Visar antalet atomer
 > **strukturformel** – formel där varje bindning är ritad som ett streck
 > **koefficient** – siffran framför formeln. Visar antalet molekyler
 
@@ -44,7 +44,7 @@ En siffra *framför* formeln visar hur många molekyler det är. 3 H₂O betyder
 > **Därför** finns det 2 kolatomer och 4 syreatomer – 6 atomer totalt.
 
 > **Viktigt att komma ihåg**
-> - {#index} I en kemisk formel visar den lilla siffran efter tecknet (*index*) hur många atomer det finns. CH₄ har 1 kolatom och 4 väteatomer.
+> - {#index} I en kemisk formel visar den lilla siffran efter beteckningen (*index*) hur många atomer det finns. CH₄ har 1 kolatom och 4 väteatomer.
 > - {#koefficient} Siffran framför formeln (*koefficient*) visar hur många molekyler det är. 2 H₂O är två vattenmolekyler.
 
 ## Formler för jonföreningar {#jonformler}
