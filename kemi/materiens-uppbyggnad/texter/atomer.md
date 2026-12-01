@@ -89,7 +89,7 @@ Förr i tiden försökte *alkemister* förvandla billiga metaller som bly till g
 :::
 
 > **Viktigt att komma ihåg**
-> - {#grundamne} Ett *grundämne* består bara av en sorts atomer. Det finns 118 grundämnen.
+> - {#grundamne} Ett *grundämne* består bara av en sorts atomer. I en *kemisk förening* sitter atomer från olika grundämnen ihop.
 > - {#tecken} Varje grundämne har ett *kemiskt tecken*, till exempel H för väte och O för syre.
 
 ## Periodiska systemet {#periodiska}
