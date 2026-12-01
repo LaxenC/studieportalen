@@ -15,7 +15,7 @@ Mitt i atomen finns *atomkärnan*. Där finns *protoner*, som är positivt ladda
 [[atom p=6 n=6 e=6]]
 Bild: En kolatom har 6 protoner, 6 neutroner och 6 elektroner.
 
-Det är antalet protoner som bestämmer vilken sorts atom det är. En atom med 6 protoner är alltid kol. En atom med 8 protoner är alltid syre.
+Det är antalet protoner som bestämmer vilket ämne det är. En atom med 6 protoner är alltid kol. En atom med 8 protoner är alltid syre.
 
 > **📖 Läs mer om atomen i fysiken**
 > - [Partiklar och atomer](#/fysik/materia/las/materia/partiklar) – vad materia består av
@@ -35,7 +35,7 @@ Det är antalet protoner som bestämmer vilken sorts atom det är. En atom med 6
 > *Vad är skillnaden mellan en kolatom och en syreatom?*<br>
 > Båda har protoner, neutroner och elektroner.<br>
 > Kolatomen har 6 *protoner* och syreatomen har 8.<br>
-> **Därför** är de olika sorters atomer – det är antalet protoner som bestämmer vilken atom det är.
+> **Därför** är de olika sorters atomer – det är antalet protoner som bestämmer vilket ämne det är.
 
 ::: fördjupning Hur vet vi att atomer finns?
 För ungefär 200 år sedan undersökte den engelske forskaren John Dalton hur ämnen reagerar med varandra. Han märkte att ämnen alltid reagerar i bestämda mängder. Det kunde han förklara om allt bestod av små, odelbara bitar – atomer. Dalton kunde inte se några atomer, men hans *modell* förklarade det han såg i sina försök.
@@ -45,7 +45,7 @@ Senare upptäckte man att atomen består av ännu mindre delar. Modellen av atom
 
 > **Viktigt att komma ihåg**
 > - {#atom-delar} En atom består av en *kärna* med *protoner* (+) och *neutroner*, och av *elektroner* (−) runt kärnan.
-> - {#protoner} Antalet *protoner* bestämmer vilken sorts atom det är.
+> - {#protoner} Antalet *protoner* bestämmer vilket ämne det är.
 
 ## Grundämnen {#grundamnen}
 

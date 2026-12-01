@@ -22,7 +22,7 @@ Portal.uppgifter([
       { pst: [["Protoner och neutroner finns i atomkärnan.", true],
               ["Elektroner är positivt laddade.", false],
               ["En atom har lika många elektroner som protoner.", true],
-              ["Antalet neutroner bestämmer vilken sorts atom det är.", false],
+              ["Antalet neutroner bestämmer vilket ämne det är.", false],
               ["En atom med 8 protoner är alltid syre.", true]] }
     ] },
 
@@ -31,7 +31,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "[[atom p=6 n=6 e=6]]",
         fraga: "Vad är det som avgör att atomen på bilden är en kolatom?",
-        alt: [ { t: "Att den har 6 protoner", s: "ratt", f: "antalet protoner bestämmer vilken sorts atom det är." },
+        alt: [ { t: "Att den har 6 protoner", s: "ratt", f: "antalet protoner bestämmer vilket ämne det är." },
                { t: "Att den har 6 neutroner", s: "fel", f: "antalet neutroner kan variera. Det är protonerna som avgör." },
                { t: "Att den har 6 elektroner", s: "fel", f: "en atom kan ta upp eller lämna ifrån sig elektroner. Det är protonerna som avgör." } ] },
       { fraga: "En atom har 8 protoner, 9 neutroner och 8 elektroner. Vilket grundämne är det?",
