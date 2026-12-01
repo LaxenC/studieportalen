@@ -19,7 +19,7 @@ Portal.amnen([
     omraden: ["arbetssatt-fysik", "materia", "kraft-och-rorelse", "atom-och-karnfysik"] },
   { id: "kemi",      namn: "Kemi",      bild: "[[amne-kemi]]",
     text: "Ämnen, reaktioner och kemiska formler.",
-    omraden: ["arbetssatt-kemi"] },
+    omraden: ["arbetssatt-kemi", "materiens-uppbyggnad", "blandningar-separation"] },
   { id: "biologi",   namn: "Biologi",   bild: "[[amne-biologi]]",
     text: "Kroppen, ekologi, celler och evolution.",
     omraden: ["arbetssatt-biologi", "evolution-mangfald", "infektioner-immunforsvar"] },
