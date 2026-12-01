@@ -83,7 +83,7 @@ Portal.uppgifter([
   /* ---------- Periodiska systemet ---------- */
 
   { id: "at-periodiska-dra", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Periodiska systemet – begrepp",
-    typ: "dra", nivaer: [0, 1], punkter: ["periodiska"],
+    typ: "dra", nivaer: [0, 1], punkter: ["periodiska", "grupper"],
     varianter: [
       { rubrik: "Dra varje begrepp till rätt beskrivning.",
         par: [["Atomnummer", "Antalet protoner i atomen"],
@@ -93,7 +93,7 @@ Portal.uppgifter([
     ] },
 
   { id: "at-periodiska-flerval", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Läs i periodiska systemet",
-    typ: "flerval", nivaer: [1, 2], punkter: ["periodiska", "metall"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["periodiska", "metall", "grupper"],
     varianter: [
       { bild: "![Periodiska systemet](bilder/periodiska-systemet.svg)",
         fraga: "Vilket grundämne liknar natrium (Na) mest?",
@@ -111,8 +111,17 @@ Portal.uppgifter([
                { t: "2", s: "fel", f: "atomnumret är antalet protoner, alltså 8." } ] }
     ] },
 
+  { id: "at-grupper-dra", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Grupper i periodiska systemet",
+    typ: "dra", nivaer: [1, 2], punkter: ["grupper"],
+    varianter: [
+      { rubrik: "Dra varje grupp till rätt beskrivning.",
+        par: [["Grupp 1 – alkalimetaller", "Mjuka metaller som reagerar häftigt med vatten"],
+              ["Grupp 17 – halogener", "Reagerar lätt med andra ämnen"],
+              ["Grupp 18 – ädelgaser", "Reagerar nästan aldrig"]] }
+    ] },
+
   { id: "at-helium-forklara", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Förklara: heliumballongen",
-    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["periodiska"],
+    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["grupper"],
     varianter: [
       { fraga: "Förr fylldes luftskepp med väte. I dag använder man helium. Förklara varför helium är säkrare. Använd periodiska systemet.",
         begrepp: ["ädelgas", "grupp", "reagerar"],

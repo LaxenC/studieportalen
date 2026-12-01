@@ -126,7 +126,8 @@ Några grupper har egna namn:
 :::
 
 > **Viktigt att komma ihåg**
-> - {#periodiska} I *periodiska systemet* står grundämnena i ordning efter *atomnummer* – antalet protoner. Grundämnen i samma *grupp* liknar varandra.
+> - {#periodiska} I *periodiska systemet* står grundämnena i ordning efter *atomnummer* – antalet protoner.
+> - {#grupper} Grundämnen i samma *grupp* liknar varandra. Till exempel: grupp 1, *alkalimetallerna*, reagerar häftigt med vatten. Grupp 17, *halogenerna*, reagerar lätt med andra ämnen. Grupp 18, *ädelgaserna*, reagerar nästan aldrig.
 > - {#metall} De flesta grundämnen är *metaller*. De står till vänster och i mitten. *Ickemetallerna* står uppe till höger.
 
 ## Kemiska föreningar och molekyler {#foreningar}
