@@ -8,7 +8,7 @@ Allt omkring dig – luften, vattnet, din mobil och du själv – är byggt av a
 
 ## Atomen {#atomen}
 
-All materia är uppbyggd av *atomer*. En atom är så liten att den inte går att se ens i ett vanligt mikroskop.
+All materia är uppbyggd av *atomer*. En atom är så liten att den inte går att se ens i ett vanligt mikroskop. Ett enda sandkorn består av ungefär 10 000 000 000 000 000 000 atomer – tio miljarder miljarder.
 
 Mitt i atomen finns *atomkärnan*. Där finns *protoner*, som är positivt laddade (+), och *neutroner*, som saknar laddning. Runt kärnan rör sig *elektroner*, som är negativt laddade (−). En atom har lika många elektroner som protoner. **Därför** är atomen som helhet oladdad.
 
