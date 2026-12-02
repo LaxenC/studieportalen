@@ -1,6 +1,6 @@
 /* =====================================================================
    UPPGIFTER – Separera och analysera (åk 7)
-   Avsnitt: separera, filtrera, destillation, kromatografi, reningsverk, analys
+   Avsnitt: separera, filtrera, dekantera, destillation, kromatografi, reningsverk, analys
    ===================================================================== */
 Portal.uppgifter([
 
@@ -44,28 +44,28 @@ Portal.uppgifter([
 
   /* ---------- Sikta, filtrera och dekantera ---------- */
 
-  { id: "se-filter-sf", kapitel: "separation", avsnitt: ["filtrera"], titel: "Sikta, filtrera, dekantera – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["sikt", "filter", "dekantera"],
+  { id: "se-filter-sf", kapitel: "separation", avsnitt: ["filtrera"], titel: "Sikta och filtrera – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["sikt", "filter", "filtrat", "filter-lost"],
     varianter: [
       { pst: [["Med en sikt kan man skilja stora bitar från små.", true],
               ["När man filtrerar lerigt vatten fastnar leran i filtret.", true],
               ["Salt som har löst sig fastnar i ett filter.", false],
-              ["Att dekantera är att hälla av vätskan när det tunga har sjunkit.", true],
-              ["Det som rinner igenom filtret kallas filtrat.", true]] },
+              ["Det som rinner igenom filtret kallas filtrat.", true],
+              ["Ett durkslag är en sorts sikt.", true]] },
       { pst: [["Ett kaffefilter håller kvar kaffesumpen.", true],
-              ["Man dekanterar genom att koka bort vätskan.", false],
-              ["Leran sjunker till botten eftersom den har högre densitet än vattnet.", true],
-              ["En sikt fungerar bäst för ämnen som har löst sig.", false]] }
+              ["Ett filter fungerar som en mycket fin sikt.", true],
+              ["Socker som har löst sig i vatten kan filtreras bort.", false],
+              ["Filtratet är det som fastnar i filtret.", false]] }
     ] },
 
-  { id: "se-filter-flerval", kapitel: "separation", avsnitt: ["filtrera"], titel: "Filtrera och dekantera",
-    typ: "flerval", nivaer: [0, 1, 2], punkter: ["filter", "dekantera", "sikt"],
+  { id: "se-filter-flerval", kapitel: "separation", avsnitt: ["filtrera"], titel: "Sikta och filtrera",
+    typ: "flerval", nivaer: [0, 1, 2], punkter: ["sikt", "filter", "filtrat", "filter-lost"],
     varianter: [
-      { bild: "![Sikta, filtrera och dekantera](bilder/sikta-filtrera-dekantera.svg)",
+      { bild: "![Sikta och filtrera](bilder/sikta-filtrera.svg)",
         fraga: "Vad kallas vätskan som har runnit igenom filtret?",
         alt: [ { t: "Filtrat", s: "ratt", f: "det som rinner igenom filtret kallas filtrat." },
                { t: "Lösningsmedel", s: "fel", f: "lösningsmedel är vätskan som något löser sig i. Det som rinner igenom ett filter kallas filtrat." },
-               { t: "Slam", s: "fel", f: "slammet blir kvar i filtret. Det som rinner igenom kallas filtrat." } ] },
+               { t: "Bottensats", s: "fel", f: "bottensats är det som lägger sig på botten vid sedimentering. Det som rinner igenom filtret kallas filtrat." } ] },
       { fraga: "Lisa häller saltvatten genom ett filter. Vad finns i filtratet?",
         alt: [ { t: "Saltvatten", s: "ratt", f: "saltet har löst sig och följer med vattnet genom filtret." },
                { t: "Rent vatten", s: "fel", f: "saltet har löst sig och är för litet för att fastna. Det följer med vattnet." },
@@ -73,11 +73,7 @@ Portal.uppgifter([
       { fraga: "Ali vill ta bort stenar ur sanden i sandlådan. Vilken metod är enklast?",
         alt: [ { t: "Sikta", s: "ratt", f: "sanden faller igenom hålen, stenarna blir kvar." },
                { t: "Destillera", s: "fel", f: "destillation används för vätskor med olika kokpunkt. Här räcker en sikt." },
-               { t: "Kromatografi", s: "fel", f: "kromatografi används för färgämnen. Här räcker en sikt." } ] },
-      { fraga: "Omar låter lerigt vatten stå en stund och häller sedan försiktigt av vattnet. Vad kallas metoden?",
-        alt: [ { t: "Dekantera", s: "ratt", f: "leran sjunker till botten, och vattnet hälls av." },
-               { t: "Filtrera", s: "fel", f: "han använder inget filter. Att hälla av vätskan kallas att dekantera." },
-               { t: "Indunsta", s: "fel", f: "vid indunstning kokar man bort vätskan. Här hälls den av." } ] }
+               { t: "Kromatografi", s: "fel", f: "kromatografi används för färgämnen. Här räcker en sikt." } ] }
     ] },
 
   { id: "se-kaffe-forklara", kapitel: "separation", avsnitt: ["filtrera"], titel: "Förklara: kaffefiltret",
@@ -86,6 +82,44 @@ Portal.uppgifter([
       { fraga: "När man kokar kaffe blir sumpen kvar i filtret, men kaffet rinner igenom. Förklara varför.",
         begrepp: ["filter", "korn", "löst sig", "filtrat"],
         modell: "Kaffesumpen är **korn** som är för stora för hålen i **filtret**, så de fastnar. Ämnena som ger kaffet smak och färg har **löst sig** i vattnet. De är mycket mindre än hålen och följer med vattnet. Kaffet i kannan är **filtratet**." }
+    ] },
+
+  /* ---------- Sedimentering och dekantering ---------- */
+
+  { id: "se-sediment-sf", kapitel: "separation", avsnitt: ["dekantera"], titel: "Sedimentering och dekantering – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["sedimentering", "dekantera"],
+    varianter: [
+      { pst: [["Leran sjunker till botten eftersom den har högre densitet än vattnet.", true],
+              ["Det som har lagt sig på botten kallas bottensats.", true],
+              ["Att dekantera är att hälla av vätskan när bottensatsen har lagt sig.", true],
+              ["Man dekanterar genom att koka bort vätskan.", false],
+              ["Fin lera sjunker lika snabbt som sand.", false]] }
+    ] },
+
+  { id: "se-sediment-flerval", kapitel: "separation", avsnitt: ["dekantera"], titel: "Sedimentering och dekantering",
+    typ: "flerval", nivaer: [0, 1, 2], punkter: ["sedimentering", "dekantera"],
+    varianter: [
+      { bild: "![Sedimentering och dekantering](bilder/sedimentera-dekantera.svg)",
+        fraga: "Varför sjunker leran till botten när glaset får stå?",
+        alt: [ { t: "Leran har högre densitet än vattnet", s: "ratt", f: "tunga korn sjunker – det kallas sedimentering." },
+               { t: "Leran löser sig i vattnet", s: "fel", f: "om leran hade löst sig hade den stannat kvar i vattnet. Den sjunker för att den har högre densitet." },
+               { t: "Vattnet avdunstar", s: "fel", f: "vattnet är kvar. Leran sjunker för att den har högre densitet än vattnet." } ] },
+      { fraga: "Omar låter lerigt vatten stå en stund och häller sedan försiktigt av vattnet. Vad kallas det han gör när han häller av?",
+        alt: [ { t: "Dekantera", s: "ratt", f: "han häller av vätskan, och bottensatsen blir kvar." },
+               { t: "Filtrera", s: "fel", f: "han använder inget filter. Att hälla av vätskan kallas att dekantera." },
+               { t: "Indunsta", s: "fel", f: "vid indunstning kokar man bort vätskan. Här hälls den av." } ] },
+      { fraga: "Fruktköttet i en flaska apelsinjuice har lagt sig på botten. Vad kallas det som har hänt?",
+        alt: [ { t: "Sedimentering", s: "ratt", f: "fruktköttet har sjunkit till botten och bildat en bottensats." },
+               { t: "Destillation", s: "fel", f: "ingenting har kokat. Fruktköttet har sjunkit – det kallas sedimentering." },
+               { t: "Kromatografi", s: "fel", f: "kromatografi görs med papper och vatten. Här har fruktköttet sjunkit – det är sedimentering." } ] }
+    ] },
+
+  { id: "se-lera-forklara", kapitel: "separation", avsnitt: ["dekantera"], titel: "Förklara: klart vatten utan filter",
+    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["sedimentering", "dekantera"],
+    varianter: [
+      { fraga: "Elsa har en hink med lerigt vatten men inget filter. Beskriv hur hon kan få klarare vatten, och förklara varför det fungerar.",
+        begrepp: ["sedimentering", "densitet", "bottensats", "dekantera"],
+        modell: "Hon låter hinken stå en stund. Leran har högre **densitet** än vattnet och sjunker till botten – det kallas **sedimentering**. När leran har lagt sig som en **bottensats** häller hon försiktigt av det klara vattnet. Det kallas att **dekantera**." }
     ] },
 
   /* ---------- Indunstning och destillation ---------- */

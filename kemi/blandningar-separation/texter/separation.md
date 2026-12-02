@@ -15,7 +15,7 @@ Tricket är att hitta en egenskap där ämnena skiljer sig åt. Sedan väljer ma
 | Ämnena skiljer sig i … | Metod |
 |---|---|
 | storlek på bitarna | sikta, filtrera |
-| densitet | dekantera |
+| densitet | sedimentera och dekantera |
 | magnetism | magnet |
 | kokpunkt | indunstning, destillation |
 | hur lätt de följer med vatten | kromatografi |
@@ -36,26 +36,41 @@ Ibland behövs flera metoder efter varandra. Ska du få ut saltet ur en blandnin
 > - {#separera} Att *separera* är att dela upp en blandning i de ämnen den består av.
 > - {#valja-metod} Man väljer separationsmetod efter en egenskap där ämnena skiljer sig, till exempel storlek eller kokpunkt.
 
-## Sikta, filtrera och dekantera {#filtrera}
+## Sikta och filtrera {#filtrera}
 
-Dessa metoder fungerar när ett fast ämne har blandats med något annat utan att lösa sig.
+Sikta och filtrera fungerar när ett fast ämne har blandats med något annat utan att lösa sig. Båda metoderna utnyttjar att bitarna i blandningen är olika *stora*.
 
-**Sikta.** En *sikt* har hål. Små bitar faller igenom, stora bitar blir kvar. Så skiljer man till exempel sten från sand eller klumpar från mjöl.
+### Sikta
 
-**Filtrera.** Ett *filter* fungerar som en mycket fin sikt. Vätskan rinner igenom de små hålen, men fasta korn fastnar. Det som rinner igenom kallas *filtrat*. Kaffefiltret håller kvar kaffesumpen, och kaffet rinner igenom.
+En *sikt* är ett nät eller en platta med hål. När du häller en blandning genom sikten faller de små bitarna igenom hålen, medan de stora bitarna blir kvar. Storleken på hålen bestämmer vad som fastnar.
 
-**Dekantera.** Låter man lerigt vatten stå, sjunker leran till botten **eftersom** den har högre densitet än vattnet. Sedan kan man försiktigt hälla av vattnet. Det kallas att *dekantera*.
+Du har säkert siktat själv:
+- I köket häller du pastan i ett *durkslag*. Vattnet rinner igenom, pastan blir kvar.
+- När du bakar siktar du mjöl för att få bort klumpar.
+- På stranden kan du sikta sand och få kvar snäckor och stenar.
 
-![Tre sätt att separera: en sikt som skiljer sten från sand, en tratt med filterpapper där vattnet rinner igenom och leran blir kvar, och ett glas där vattnet hälls av från leran på botten.](bilder/sikta-filtrera-dekantera.svg)
-Bild: Sikta, filtrera och dekantera.
+### Filtrera
 
-Ett filter kan bara hålla kvar korn. Ett ämne som har *löst sig* går rakt igenom filtret – det är uppdelat i för små delar. **Därför** går det att filtrera bort sand från saltvatten, men saltet följer med vattnet.
+Ett *filter* fungerar som en mycket fin sikt. Hålen är så små att du knappt ser dem. Vätskan rinner igenom, men fasta korn fastnar.
+
+I skolan filtrerar man oftast med ett *filterpapper* som viks och läggs i en tratt. Man häller blandningen i tratten och låter vätskan rinna ner i en bägare.
+
+- Det som rinner igenom filtret kallas *filtrat*.
+- Det som blir kvar i filtret är de fasta kornen, till exempel lera eller sand.
+
+![En sikt som skiljer sten från sand, och en tratt med filterpapper där vattnet rinner igenom och leran blir kvar.](bilder/sikta-filtrera.svg)
+Bild: Sikten och filtret släpper igenom det lilla och håller kvar det stora.
+
+Filter finns överallt omkring oss. Kaffefiltret håller kvar sumpen, dammsugaren har ett filter som fångar damm, och i ventilationen fångar filter upp pollen och smuts ur luften.
+
+### Det som har löst sig går igenom
+
+Ett filter kan bara hålla kvar *korn*. Ett ämne som har *löst sig* är uppdelat i enskilda molekyler – de är alldeles för små för att fastna. **Därför** går det att filtrera bort sand från saltvatten, men saltet följer med vattnet ner i bägaren.
 
 > **Begrepp**
 > **sikta** – separera stora och små bitar med en sikt
 > **filtrera** – låta en vätska rinna genom ett filter så att fasta korn blir kvar
 > **filtrat** – vätskan som har runnit igenom filtret
-> **dekantera** – låta det tunga sjunka och sedan hälla av vätskan
 
 > **💬 Förklara så här** {.green}
 > *Varför fastnar kaffesumpen i filtret, men kaffet rinner igenom?*<br>
@@ -66,7 +81,45 @@ Ett filter kan bara hålla kvar korn. Ett ämne som har *löst sig* går rakt ig
 > **Viktigt att komma ihåg**
 > - {#sikt} Med en *sikt* skiljer man stora bitar från små.
 > - {#filter} När man *filtrerar* fastnar fasta korn i filtret och vätskan rinner igenom.
-> - {#dekantera} När man *dekanterar* får det tunga sjunka till botten, och sedan häller man av vätskan.
+> - {#filtrat} Vätskan som har runnit igenom filtret kallas *filtrat*.
+> - {#filter-lost} Ett ämne som har löst sig går igenom filtret.
+
+## Sedimentering och dekantering {#dekantera}
+
+Låter du ett glas med lerigt vatten stå en stund, händer något. Leran sjunker sakta till botten, och vattnet ovanför blir klarare. Det kallas *sedimentering*. Det som har lagt sig på botten kallas *bottensats*.
+
+Leran sjunker **eftersom** den har högre *densitet* än vattnet. Tunga korn sjunker, och lätta saker flyter upp. Det tar olika lång tid – sand sjunker på några sekunder, men fin lera kan ta flera timmar.
+
+När leran har sjunkit kan du försiktigt hälla av det klara vattnet ovanför. Det kallas att *dekantera*. Bottensatsen blir kvar i glaset.
+
+![Ett glas med lerigt vatten får stå så att leran sjunker till botten. Sedan hälls det klara vattnet försiktigt av till ett annat glas.](bilder/sedimentera-dekantera.svg)
+Bild: Först får leran sjunka. Sedan hälls vattnet av.
+
+Sedimentering finns i vardagen och i naturen:
+- I en flaska apelsinjuice lägger sig fruktköttet på botten.
+- I reningsverket får avloppsvattnet stå i stora bassänger så att slam sjunker.
+- I en sjö sjunker lera och sand långsamt till botten och bildar nya lager.
+
+Dekantering går snabbt och kräver ingen utrustning, men det blir sällan helt perfekt. Lite vatten blir alltid kvar, och lite lera följer ofta med. Vill man få det renare kan man filtrera efteråt.
+
+::: fördjupning Centrifugen – sedimentering på högvarv
+En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av tyngdkraften. Då sker sedimenteringen på några minuter i stället för flera timmar. På sjukhuset centrifugerar man blodprov – de röda blodkropparna hamnar i botten av röret och den gula blodplasman ovanför. Tvättmaskinen använder samma idé när den centrifugerar: vattnet slungas ut genom hålen i trumman.
+:::
+
+> **Begrepp**
+> **sedimentering** – tunga korn sjunker till botten när en blandning får stå
+> **bottensats** – det som har lagt sig på botten
+> **dekantera** – hälla av vätskan försiktigt så att bottensatsen blir kvar
+
+> **💬 Förklara så här** {.green}
+> *Varför ska man vänta en stund innan man häller av vattnet från lerigt vatten?*<br>
+> Leran har högre densitet än vattnet och sjunker, men det tar tid.<br>
+> Väntar man har leran hunnit lägga sig som en bottensats.<br>
+> **Därför** kan man hälla av klart vatten utan att leran följer med.
+
+> **Viktigt att komma ihåg**
+> - {#sedimentering} Vid *sedimentering* sjunker tunga korn till botten när blandningen får stå.
+> - {#dekantera} När man *dekanterar* häller man av vätskan så att bottensatsen blir kvar.
 
 ## Indunstning och destillation {#destillation}
 
@@ -123,7 +176,7 @@ Kromatografi används också för att *analysera* – ta reda på vilka ämnen n
 
 Allt vatten du spolar ner i toaletten, diskhon och duschen går i rör till ett *reningsverk*. Där renas vattnet innan det släpps ut i en sjö eller ett vattendrag. Reningsverket använder flera separationsmetoder efter varandra.
 
-1. **Mekanisk rening.** Vattnet rinner genom ett *galler* som fångar stora saker, som papper och trasor – som en sikt. Sedan får vattnet stå i stora bassänger. Sand och slam sjunker till botten, precis som när man dekanterar.
+1. **Mekanisk rening.** Vattnet rinner genom ett *galler* som fångar stora saker, som papper och trasor – som en sikt. Sedan får vattnet stå i stora bassänger. Sand och slam sjunker till botten – sedimentering.
 2. **Biologisk rening.** *Bakterier* äter upp lösta ämnen från till exempel matrester och bajs.
 3. **Kemisk rening.** Man tillsätter ett ämne som tar bort *fosfor*. För mycket fosfor i sjöar gör att alger växer för mycket.
 
