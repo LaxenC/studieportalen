@@ -147,6 +147,7 @@ Destillation fungerar också för att skilja två vätskor med olika kokpunkt. A
 
 > **Viktigt att komma ihåg**
 > - {#indunstning} Vid *indunstning* kokar vattnet bort ut i luften och bara det lösta ämnet blir kvar, till exempel salt.
+> - {#kokpunkt-separera} Indunstning och destillation fungerar för att separera ämnen med olika *kokpunkt*.
 > - {#destillering} Vid *destillation* kokar vätskan bort och kyls till vätska igen, så att man får tillbaka vätskan.
 
 ## Kromatografi {#kromatografi}

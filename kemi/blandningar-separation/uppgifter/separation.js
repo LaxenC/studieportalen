@@ -133,7 +133,7 @@ Portal.uppgifter([
     ] },
 
   { id: "se-dest-flerval", kapitel: "separation", avsnitt: ["destillation"], titel: "Destillation",
-    typ: "flerval", nivaer: [1, 2], punkter: ["indunstning", "destillering"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["indunstning", "destillering", "kokpunkt-separera"],
     varianter: [
       { bild: "![Destillation av saltvatten](bilder/destillation.svg)",
         fraga: "Vad händer med vattenångan i kylröret?",
@@ -148,6 +148,16 @@ Portal.uppgifter([
         alt: [ { t: "Saltet har mycket högre kokpunkt än vatten", s: "ratt", f: "vattnet kokar bort långt innan saltet gör det." },
                { t: "Saltet är tyngre än vattnet", s: "fel", f: "det är kokpunkten som avgör. Vattnet kokar vid 100 °C, saltet vid mycket högre temperatur." },
                { t: "Saltet fastnar i kylröret", s: "fel", f: "saltet följer aldrig med ångan. Det har mycket högre kokpunkt." } ] }
+    ] },
+
+  { id: "se-dest-sf", kapitel: "separation", avsnitt: ["destillation"], titel: "Indunstning och destillation – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["kokpunkt-separera", "indunstning", "destillering"],
+    varianter: [
+      { pst: [["Indunstning och destillation utnyttjar att ämnena har olika kokpunkt.", true],
+              ["Vid indunstning blir saltet kvar när vattnet har kokat bort.", true],
+              ["Vid destillation tar man vara på vattnet.", true],
+              ["Salt och vatten har samma kokpunkt.", false],
+              ["Alkohol och vatten kan separeras med destillation.", true]] }
     ] },
 
   { id: "se-havsvatten-forklara", kapitel: "separation", avsnitt: ["destillation"], titel: "Förklara: dricksvatten ur havet",
