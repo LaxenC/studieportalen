@@ -71,7 +71,7 @@ Ett ämne kan finnas i tre olika former: *fast*, *flytande* och *gas*. De kallas
 
 Skillnaden mellan formerna förklaras med *partikelmodellen*. Alla ämnen består av mycket små partiklar som hela tiden rör sig. Ju varmare det är, desto snabbare rör de sig.
 
-![Tre lådor: i fast form sitter partiklarna tätt i ordning, i flytande form glider de förbi varandra och i gasform rör de sig fritt långt ifrån varandra. Pilar visar smälter, stelnar, förångas och kondenserar.](bilder/partikelmodell.svg)
+![Tre lådor i rad: i fast form sitter partiklarna tätt i ordning, i flytande form glider de förbi varandra och i gasform rör de sig fritt långt ifrån varandra. Pilar visar smälter, stelnar, förångas och kondenserar.](bilder/partikelmodell.svg?v=2)
 Bild: Partikelmodellen. Pilarna visar hur ämnet går från en form till en annan.
 
 - **Fast:** partiklarna sitter tätt och i ordning. De kan bara vibrera på plats. **Därför** har en fast kropp en egen form.
