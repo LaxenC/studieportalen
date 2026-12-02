@@ -47,7 +47,7 @@ En blandning går att *separera* – dela upp i de ämnen den består av. Det l�
 
 > **Viktigt att komma ihåg**
 > - {#rent-amne} Ett *rent ämne* består av bara en sorts partiklar. Det kan vara ett grundämne (guld) eller en kemisk förening (vatten).
-> - {#blandning} En *blandning* består av flera ämnen som inte sitter ihop. **Därför** behåller varje ämne sina egenskaper, och blandningen går att separera.
+> - {#blandning} En *blandning* består av flera ämnen som inte sitter ihop, till exempel saltvatten.
 
 ## Lösningar {#losning}
 
@@ -90,7 +90,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 > **Viktigt att komma ihåg**
 > - {#losning} En *lösning* är en blandning där man inte kan se delarna. Den är klar – inte grumlig – men den kan ha färg.
 > - {#lost-amne} Ett *löst ämne* är det ämne som löser sig, till exempel socker i sockervatten.
-> - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i. Vatten är det vanligaste lösningsmedlet. Ämnen som inte löser sig i vatten, till exempel fett, kan lösa sig i andra lösningsmedel, till exempel T-röd.
+> - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i, till exempel vatten.
 
 ## Löslighet och mättad lösning {#mattad}
 
@@ -124,7 +124,8 @@ Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. **Därför*
 > **Därför** lägger sig resten av sockret på botten.
 
 > **Viktigt att komma ihåg**
-> - {#mattad} En *mättad lösning* innehåller så mycket löst ämne som det går. Mer ämne lägger sig på botten. Hur mycket som kan lösa sig kallas *löslighet*.
+> - {#mattad} En *mättad lösning* innehåller så mycket löst ämne som det går.
+> - {#loslighet} *Löslighet* är hur mycket av ett ämne som kan lösa sig.
 > - {#temperatur} Fasta ämnen löser sig oftast bättre i varmt vatten. Gaser löser sig bättre i kallt vatten.
 
 ## Suspension och emulsion {#suspension}
@@ -158,8 +159,8 @@ Olja och vinäger i en vinägrett skiljer sig åt om den får stå – oljan fly
 > **Därför** skakar man flaskan, så att bitarna blandas ut igen.
 
 > **Viktigt att komma ihåg**
-> - {#suspension} En *suspension* är en vätska med små korn av ett fast ämne som inte har löst sig, till exempel lerigt vatten. Kornen sjunker om den får stå.
-> - {#emulsion} En *emulsion* är en vätska med små droppar av en annan vätska, till exempel mjölk. Både suspensioner och emulsioner är grumliga, men en lösning är klar, även om den har färg.
+> - {#suspension} En *suspension* är en vätska med små korn av ett fast ämne som inte har löst sig, till exempel lerigt vatten.
+> - {#emulsion} En *emulsion* är en vätska med små droppar av en annan vätska, till exempel mjölk.
 
 ## Legeringar {#legering}
 
@@ -186,4 +187,4 @@ Guldsmycken är oftast inte av rent guld. Rent guld är så mjukt att det böjs 
 > **Därför** håller bestick av rostfritt stål i många år, fast de diskas varje dag.
 
 > **Viktigt att komma ihåg**
-> - {#legering} En *legering* är en blandning av metaller, till exempel stål (järn och kol) eller mässing (koppar och zink). Man gör legeringar för att få bättre egenskaper, till exempel hårdare eller rostfritt.
+> - {#legering} En *legering* är en blandning av metaller, till exempel stål eller mässing.

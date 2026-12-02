@@ -95,13 +95,17 @@ Portal.uppgifter([
   /* ---------- Löslighet och mättad lösning ---------- */
 
   { id: "bl-mattad-flerval", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Mättad lösning",
-    typ: "flerval", nivaer: [1, 2], punkter: ["mattad", "temperatur"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["mattad", "loslighet", "temperatur"],
     varianter: [
       { bild: "![Tre glas med socker](bilder/mattad.svg)",
         fraga: "Hur vet man att lösningen i det högra glaset är mättad?",
         alt: [ { t: "Det ligger socker på botten som inte löser sig", s: "ratt", f: "när inget mer kan lösa sig lägger sig resten på botten." },
                { t: "Det finns mycket socker i vattnet", s: "fel", f: "det är inte mängden som visar det. Det är att sockret slutar lösa sig och lägger sig på botten." },
                { t: "Vattnet har blivit rosa", s: "fel", f: "färgen säger inget. Det som visar att lösningen är mättad är sockret på botten." } ] },
+      { fraga: "Socker har högre löslighet än salt. Vad betyder det?",
+        alt: [ { t: "Det går att lösa mer socker än salt i samma mängd vatten", s: "ratt", f: "löslighet är hur mycket av ett ämne som kan lösa sig." },
+               { t: "Socker löser sig snabbare än salt", s: "fel", f: "löslighet handlar om hur mycket som kan lösa sig, inte hur snabbt." },
+               { t: "Socker smälter lättare än salt", s: "fel", f: "att lösa sig är inte samma sak som att smälta. Löslighet är hur mycket som kan lösa sig." } ] },
       { fraga: "Du har ett glas mättad sockerlösning. Hur kan du få mer socker att lösa sig?",
         alt: [ { t: "Värma lösningen", s: "ratt", f: "de flesta fasta ämnen löser sig bättre i varmt vatten." },
                { t: "Ställa den i kylen", s: "fel", f: "socker löser sig sämre i kallt vatten. Då blir det ännu mer på botten." },
@@ -113,7 +117,7 @@ Portal.uppgifter([
     ] },
 
   { id: "bl-mattad-sf", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Löslighet – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["mattad", "temperatur"],
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["mattad", "loslighet", "temperatur"],
     varianter: [
       { pst: [["I en mättad lösning kan inget mer av ämnet lösa sig.", true],
               ["Alla ämnen har samma löslighet.", false],
