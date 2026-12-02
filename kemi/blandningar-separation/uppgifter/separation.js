@@ -14,7 +14,8 @@ Portal.uppgifter([
               ["Järnspån i sand", "magnet"],
               ["Få ut saltet ur saltvatten", "indunstning"],
               ["Få rent vatten ur saltvatten", "destillation"],
-              ["Färgerna i en tuschpenna", "kromatografi"]] }
+              ["Färgerna i en tuschpenna", "kromatografi"],
+              ["Blodkroppar i ett blodprov", "centrifug"]] }
     ] },
 
   { id: "se-separera-flerval", kapitel: "separation", avsnitt: ["separera"], titel: "Att separera",
@@ -86,19 +87,24 @@ Portal.uppgifter([
 
   /* ---------- Sedimentering och dekantering ---------- */
 
-  { id: "se-sediment-sf", kapitel: "separation", avsnitt: ["dekantera"], titel: "Sedimentering och dekantering – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["sedimentering", "dekantera"],
+  { id: "se-sediment-sf", kapitel: "separation", avsnitt: ["dekantera"], titel: "Sedimentering, dekantering och centrifug – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["sedimentering", "dekantera", "centrifug"],
     varianter: [
       { pst: [["Leran sjunker till botten eftersom den har högre densitet än vattnet.", true],
               ["Det som har lagt sig på botten kallas bottensats.", true],
               ["Att dekantera är att hälla av vätskan när bottensatsen har lagt sig.", true],
               ["Man dekanterar genom att koka bort vätskan.", false],
-              ["Fin lera sjunker lika snabbt som sand.", false]] }
+              ["Fin lera sjunker lika snabbt som sand.", false],
+              ["En centrifug gör att sedimenteringen går mycket snabbare.", true]] }
     ] },
 
   { id: "se-sediment-flerval", kapitel: "separation", avsnitt: ["dekantera"], titel: "Sedimentering och dekantering",
-    typ: "flerval", nivaer: [0, 1, 2], punkter: ["sedimentering", "dekantera"],
+    typ: "flerval", nivaer: [0, 1, 2], punkter: ["sedimentering", "dekantera", "centrifug"],
     varianter: [
+      { fraga: "På sjukhuset vill man snabbt skilja blodkropparna från blodplasman i ett blodprov. Vilken metod använder man?",
+        alt: [ { t: "Centrifugering", s: "ratt", f: "centrifugen snurrar så fort att blodkropparna hamnar i botten på några minuter." },
+               { t: "Destillation", s: "fel", f: "man kokar inte blodet. En centrifug pressar blodkropparna till botten." },
+               { t: "Kromatografi", s: "fel", f: "kromatografi används för färgämnen. Blod centrifugeras." } ] },
       { bild: "![Sedimentering och dekantering](bilder/sedimentera-dekantera.svg)",
         fraga: "Varför sjunker leran till botten när glaset får stå?",
         alt: [ { t: "Leran har högre densitet än vattnet", s: "ratt", f: "korn med högre densitet än vätskan sjunker – det kallas sedimentering." },

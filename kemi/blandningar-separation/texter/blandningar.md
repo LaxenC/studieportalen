@@ -15,7 +15,7 @@ En *blandning* består av två eller fler ämnen som är blandade med varandra. 
 ![Tre lådor med partiklar: ett grundämne med en sorts atomer, en kemisk förening där alla molekyler är likadana, och en blandning med två olika sorters partiklar.](bilder/rent-blandning.svg?v=2)
 Bild: I ett rent ämne är alla partiklar likadana. I en blandning finns flera sorters partiklar.
 
-I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit eller sand och vatten. I andra blandningar ser allt likadant ut överallt, till exempel i saltvatten, saft och luft.
+I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit eller sand och vatten. En sådan blandning kallas *heterogen*. I andra blandningar ser allt likadant ut överallt, till exempel i saltvatten, saft och luft. En sådan blandning kallas *homogen*.
 
 | Rent ämne | Blandning |
 |---|---|
@@ -38,6 +38,8 @@ En blandning går att *separera* – dela upp i de ämnen den består av. Det l�
 > **Begrepp**
 > **rent ämne** – består av bara en sorts partiklar, till exempel guld eller rent vatten
 > **blandning** – två eller fler ämnen som är blandade utan att sitta ihop
+> **heterogen blandning** – blandning där man kan se de olika delarna, till exempel müsli
+> **homogen blandning** – blandning som ser likadan ut överallt, till exempel saltvatten
 
 > **💬 Förklara så här** {.green}
 > *Är luft ett rent ämne eller en blandning?*<br>
@@ -48,6 +50,8 @@ En blandning går att *separera* – dela upp i de ämnen den består av. Det l�
 > **Viktigt att komma ihåg**
 > - {#rent-amne} Ett *rent ämne* består av bara en sorts partiklar. Det kan vara ett grundämne (guld) eller en kemisk förening (vatten).
 > - {#blandning} En *blandning* består av flera ämnen som inte sitter ihop, till exempel saltvatten.
+> - {#heterogen} I en *heterogen* blandning kan man se de olika delarna, till exempel müsli.
+> - {#homogen} En *homogen* blandning ser likadan ut överallt, till exempel saltvatten.
 
 ## Lösningar {#losning}
 
@@ -111,6 +115,10 @@ Bild: När lösningen är mättad lägger sig det som är kvar på botten.
 
 De flesta fasta ämnen löser sig bättre i varmt vatten. **Därför** går det att lösa mer socker i varmt te än i kallt. I varmt vatten rör sig vattenmolekylerna snabbare. De knuffar hårdare och oftare på sockerkristallen och lossar fler sockermolekyler, som sedan sprids ut i vattnet.
 
+### Kristallisering
+
+Om man löser mycket socker i varmt vatten och sedan låter lösningen svalna, kan det lösta sockret inte längre få plats i vattnet. Då kommer sockret ut ur lösningen igen och bildar små, fasta *kristaller*. Det kallas *kristallisering*. Så gör man till exempel kristallsocker på ett snöre – "rock candy".
+
 ::: fördjupning Gaser löser sig tvärtom
 Med gaser är det tvärtom – de löser sig bättre i kallt vatten. I varmt vatten rör sig gasmolekylerna snabbare och har lättare att ta sig ut ur vätskan. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
 :::
@@ -118,6 +126,7 @@ Med gaser är det tvärtom – de löser sig bättre i kallt vatten. I varmt vat
 > **Begrepp**
 > **mättad lösning** – lösning där inget mer av ämnet kan lösa sig
 > **löslighet** – hur mycket av ett ämne som kan lösa sig i ett lösningsmedel
+> **kristallisering** – när ett löst ämne kommer ut ur lösningen och bildar fasta kristaller
 
 > **💬 Förklara så här** {.green}
 > *Varför ligger det socker kvar i botten av ett glas iste?*<br>
@@ -129,6 +138,7 @@ Med gaser är det tvärtom – de löser sig bättre i kallt vatten. I varmt vat
 > - {#mattad} En lösning är *mättad* när inget mer av ämnet kan lösa sig. Det som är kvar lägger sig på botten.
 > - {#loslighet} *Löslighet* är hur mycket av ett ämne som kan lösa sig.
 > - {#temperatur} Fasta ämnen löser sig oftast bättre i varmt vatten än i kallt.
+> - {#kristallisering} När en varm lösning med mycket löst ämne svalnar bildas kristaller. Det kallas *kristallisering*.
 
 ## Suspension och emulsion {#suspension}
 

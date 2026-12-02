@@ -99,6 +99,18 @@ Bild: Periodiska systemet. Den orange ramen är en period (rad) och den lila en 
 - En kolumn kallas en *grupp*. Grundämnen i samma grupp liknar varandra.
 - *Metallerna* står till vänster och i mitten. *Ickemetallerna* står uppe till höger.
 
+### Atomnummer och masstal
+
+I varje ruta i periodiska systemet står *atomnumret* – antalet protoner. Men atomen har också neutroner i kärnan. Antalet protoner och neutroner tillsammans kallas *masstal*. Nästan hela atomens massa sitter i kärnan, **eftersom** elektronerna väger nästan ingenting.
+
+- **Atomnummer** = antalet protoner
+- **Masstal** = antalet protoner + neutroner
+- **Antal neutroner** = masstal − atomnummer
+
+*Exempel:* Natrium har atomnummer 11 och masstal 23. Atomen har 11 protoner, 11 elektroner och 23 − 11 = 12 neutroner.
+
+I många periodiska system står också ett decimaltal, till exempel 22,99 för natrium. Det är *atommassan* – hur mycket atomen väger i genomsnitt. Avrundar du den till ett heltal får du masstalet för den vanligaste sortens atom.
+
 Några grupper har egna namn:
 
 - **Grupp 1 – alkalimetaller** (till exempel natrium). Mjuka metaller som reagerar häftigt med vatten.
@@ -108,6 +120,8 @@ Några grupper har egna namn:
 > **Begrepp**
 > **periodiska systemet** – tabell där alla grundämnen är ordnade efter atomnummer
 > **atomnummer** – antalet protoner i atomen
+> **masstal** – antalet protoner + neutroner i atomen
+> **atommassa** – hur mycket en atom väger. Avrundad blir den ungefär masstalet
 > **grupp** – en kolumn i periodiska systemet. Grundämnen i samma grupp liknar varandra
 > **period** – en rad i periodiska systemet
 
@@ -123,6 +137,7 @@ Några grupper har egna namn:
 
 > **Viktigt att komma ihåg**
 > - {#periodiska} I *periodiska systemet* står grundämnena i ordning efter *atomnummer* – antalet protoner.
+> - {#masstal} *Masstalet* är antalet protoner + neutroner. Antal neutroner = masstal − atomnummer.
 > - {#grupper} Grundämnen i samma *grupp* liknar varandra. Till exempel: grupp 1, *alkalimetallerna*, reagerar häftigt med vatten. Grupp 17, *halogenerna*, reagerar lätt med andra ämnen. Grupp 18, *ädelgaserna*, reagerar nästan aldrig.
 > - {#metall} De flesta grundämnen är *metaller*. De står till vänster och i mitten. *Ickemetallerna* står uppe till höger.
 

@@ -35,6 +35,27 @@ Portal.uppgifter([
                { t: "Det går att dricka", s: "fel", f: "det säger inget om ämnet. Det viktiga är att alla molekyler är likadana." } ] }
     ] },
 
+  { id: "bl-homogen-sortera", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Homogen eller heterogen?",
+    typ: "sortera", nivaer: [0, 1, 2], punkter: ["homogen", "heterogen"],
+    varianter: [
+      { grupper: ["Homogen – ser likadan ut överallt", "Heterogen – man ser delarna"],
+        saker: [["Saltvatten", 0], ["Saft", 0], ["Luft", 0], ["Te", 0],
+                ["Müsli", 1], ["Sand och vatten", 1], ["Granit", 1], ["Sallad", 1]] }
+    ] },
+
+  { id: "bl-homogen-flerval", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Homogena och heterogena blandningar",
+    typ: "flerval", nivaer: [0, 1, 2], punkter: ["homogen", "heterogen"],
+    varianter: [
+      { fraga: "Vad är en heterogen blandning?",
+        alt: [ { t: "En blandning där man kan se de olika delarna", s: "ratt", f: "till exempel müsli eller sand i vatten." },
+               { t: "En blandning som ser likadan ut överallt", s: "fel", f: "det är en homogen blandning, till exempel saltvatten." },
+               { t: "Ett rent ämne", s: "fel", f: "ett rent ämne är ingen blandning. I en heterogen blandning ser man delarna." } ] },
+      { fraga: "Varför är saltvatten en homogen blandning?",
+        alt: [ { t: "Det ser likadant ut överallt", s: "ratt", f: "saltet har löst sig och syns inte – blandningen är likadan i alla delar." },
+               { t: "Man kan se saltkornen", s: "fel", f: "saltet har löst sig och syns inte. Det är därför den är homogen." },
+               { t: "Det är ett grundämne", s: "fel", f: "saltvatten är en blandning av salt och vatten. Den är homogen för att den ser likadan ut överallt." } ] }
+    ] },
+
   { id: "bl-luft-forklara", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Förklara: müsli",
     typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["blandning"],
     varianter: [
@@ -95,8 +116,12 @@ Portal.uppgifter([
   /* ---------- Löslighet och mättad lösning ---------- */
 
   { id: "bl-mattad-flerval", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Mättad lösning",
-    typ: "flerval", nivaer: [1, 2], punkter: ["mattad", "loslighet", "temperatur"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["mattad", "loslighet", "temperatur", "kristallisering"],
     varianter: [
+      { fraga: "Elsa löser mycket socker i varmt vatten och låter det svalna. Efter några dagar har det bildats kristaller. Varför?",
+        alt: [ { t: "När vattnet svalnar kan mindre socker vara löst, så sockret kommer ut som kristaller", s: "ratt", f: "det kallas kristallisering." },
+               { t: "Vattnet har blivit till socker", s: "fel", f: "vattnet ändras inte. Sockret som var löst kommer ut ur lösningen när den svalnar." },
+               { t: "Det har bildats ett nytt ämne", s: "fel", f: "kristallerna är samma socker som förut. Det kallas kristallisering." } ] },
       { bild: "![Tre glas med socker](bilder/mattad.svg)",
         fraga: "Hur vet man att lösningen i det högra glaset är mättad?",
         alt: [ { t: "Det ligger socker på botten som inte löser sig", s: "ratt", f: "när inget mer kan lösa sig lägger sig resten på botten." },
@@ -113,12 +138,13 @@ Portal.uppgifter([
     ] },
 
   { id: "bl-mattad-sf", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Löslighet – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["mattad", "loslighet", "temperatur"],
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["mattad", "loslighet", "temperatur", "kristallisering"],
     varianter: [
       { pst: [["I en mättad lösning kan inget mer av ämnet lösa sig.", true],
               ["Alla ämnen har samma löslighet.", false],
               ["Socker löser sig bättre i varmt te än i kallt.", true],
-              ["Det går att lösa mer socker än salt i ett glas vatten.", true]] }
+              ["Det går att lösa mer socker än salt i ett glas vatten.", true],
+              ["När en varm sockerlösning svalnar kan det bildas sockerkristaller.", true]] }
     ] },
 
   { id: "bl-iste-forklara", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Förklara: sockret i isteet",

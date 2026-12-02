@@ -90,6 +90,32 @@ Portal.uppgifter([
               ["Ädelgaser", "Grupp 18 – reagerar nästan aldrig"]] }
     ] },
 
+  { id: "at-masstal-flerval", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Atomnummer och masstal",
+    typ: "flerval", nivaer: [1, 2], punkter: ["masstal", "periodiska"],
+    varianter: [
+      { fraga: "Vad är masstalet?",
+        alt: [ { t: "Antalet protoner + neutroner", s: "ratt", f: "protonerna och neutronerna i kärnan." },
+               { t: "Antalet protoner", s: "fel", f: "det är atomnumret. Masstalet är protoner + neutroner." },
+               { t: "Antalet elektroner", s: "fel", f: "elektronerna väger nästan ingenting. Masstalet är protoner + neutroner." } ] },
+      { fraga: "Natrium har atomnummer 11 och masstal 23. Hur många neutroner har atomen?",
+        alt: [ { t: "12", s: "ratt", f: "23 − 11 = 12 neutroner." },
+               { t: "11", s: "fel", f: "11 är antalet protoner. Neutroner = masstal − atomnummer = 23 − 11." },
+               { t: "34", s: "fel", f: "man ska ta masstalet minus atomnumret: 23 − 11 = 12." } ] },
+      { fraga: "Syre har atomnummer 8 och masstal 16. Hur många protoner, neutroner och elektroner har atomen?",
+        alt: [ { t: "8 protoner, 8 neutroner, 8 elektroner", s: "ratt", f: "neutroner: 16 − 8 = 8. Elektronerna är lika många som protonerna." },
+               { t: "8 protoner, 16 neutroner, 8 elektroner", s: "fel", f: "16 är protoner + neutroner tillsammans. Neutroner = 16 − 8 = 8." },
+               { t: "16 protoner, 8 neutroner, 16 elektroner", s: "fel", f: "atomnumret, 8, är antalet protoner." } ] }
+    ] },
+
+  { id: "at-masstal-sf", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Masstal – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["masstal"],
+    varianter: [
+      { pst: [["Masstalet är antalet protoner + neutroner.", true],
+              ["Antal neutroner = masstal − atomnummer.", true],
+              ["Elektronerna står för det mesta av atomens massa.", false],
+              ["Kol med masstal 12 har 6 neutroner.", true]] }
+    ] },
+
   { id: "at-periodiska-flerval", kapitel: "atomer", avsnitt: ["periodiska"], titel: "Läs i periodiska systemet",
     typ: "flerval", nivaer: [1, 2], punkter: ["periodiska", "metall", "grupper"],
     varianter: [

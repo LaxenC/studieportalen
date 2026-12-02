@@ -84,7 +84,7 @@ Ett filter kan bara hålla kvar *korn*. Ett ämne som har *löst sig* är uppdel
 > - {#filtrat} Vätskan som har runnit igenom filtret kallas *filtrat*.
 > - {#filter-lost} Ett ämne som har löst sig går igenom filtret.
 
-## Sedimentering och dekantering {#dekantera}
+## Sedimentering, dekantering och centrifugering {#dekantera}
 
 Låter du ett glas med lerigt vatten stå en stund, händer något. Leran sjunker sakta till botten, och vattnet ovanför blir klarare. Det kallas *sedimentering*. Det som har lagt sig på botten kallas *bottensats*.
 
@@ -102,14 +102,18 @@ Sedimentering finns i vardagen och i naturen:
 
 Dekantering går snabbt och kräver ingen utrustning, men det blir sällan helt perfekt. Lite vatten blir alltid kvar, och lite lera följer ofta med. Vill man få det renare kan man filtrera efteråt.
 
-::: fördjupning Centrifugen – sedimentering på högvarv
-En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av tyngdkraften. Då sker sedimenteringen på några minuter i stället för flera timmar. På sjukhuset centrifugerar man blodprov – de röda blodkropparna hamnar i botten av röret och den gula blodplasman ovanför. Tvättmaskinen använder samma idé när den centrifugerar: vattnet slungas ut genom hålen i trumman.
-:::
+### Centrifugering
+
+Ibland är kornen så små att de sjunker väldigt långsamt – det kan ta flera timmar. Då kan man använda en *centrifug*. Den snurrar provröret mycket fort, så att korn med högre densitet pressas ner mot botten av röret mycket hårdare än av tyngdkraften. Sedimenteringen går då på några minuter.
+
+- På sjukhuset centrifugerar man blodprov. De röda blodkropparna hamnar i botten av röret och den gula blodplasman ovanför.
+- Tvättmaskinen använder samma idé när den centrifugerar: vattnet slungas ut genom hålen i trumman.
 
 > **Begrepp**
 > **sedimentering** – korn med högre densitet än vätskan sjunker till botten när en blandning får stå
 > **bottensats** – det som har lagt sig på botten
 > **dekantera** – hälla av vätskan försiktigt så att bottensatsen blir kvar
+> **centrifug** – maskin som snurrar fort så att korn med högre densitet snabbt hamnar på botten
 
 > **💬 Förklara så här** {.green}
 > *Varför ska man vänta en stund innan man häller av vattnet från lerigt vatten?*<br>
@@ -120,6 +124,7 @@ En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av 
 > **Viktigt att komma ihåg**
 > - {#sedimentering} Vid *sedimentering* sjunker korn med högre densitet än vätskan till botten när blandningen får stå.
 > - {#dekantera} När man *dekanterar* häller man av vätskan så att bottensatsen blir kvar.
+> - {#centrifug} En *centrifug* snurrar så fort att sedimenteringen går på några minuter.
 
 ## Indunstning och destillation {#destillation}
 
