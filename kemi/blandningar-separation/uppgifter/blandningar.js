@@ -46,7 +46,7 @@ Portal.uppgifter([
   /* ---------- Lösningar ---------- */
 
   { id: "bl-losning-luck", kapitel: "blandningar", avsnitt: ["losning"], titel: "Löst ämne och lösningsmedel",
-    typ: "lucktext", nivaer: [0, 1], rullista: [0, 1], punkter: ["losning", "losningsmedel"],
+    typ: "lucktext", nivaer: [0, 1], rullista: [0, 1], punkter: ["losning", "lost-amne", "losningsmedel"],
     ordlista: ["löst ämne", "lösningsmedel", "lösning"],
     varianter: [
       { rubrik: "Fyll i rätt ord.",
@@ -56,7 +56,7 @@ Portal.uppgifter([
     ] },
 
   { id: "bl-losning-sf", kapitel: "blandningar", avsnitt: ["losning"], titel: "Lösningar – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["losning", "losningsmedel"],
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["losning", "lost-amne", "losningsmedel"],
     varianter: [
       { pst: [["En lösning är klar – den är aldrig grumlig.", true],
               ["När socker löser sig i vatten försvinner sockret helt.", false],
