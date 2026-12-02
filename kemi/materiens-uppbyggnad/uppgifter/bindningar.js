@@ -1,12 +1,12 @@
 /* =====================================================================
    UPPGIFTER – Kemiska bindningar (åk 8–9)
-   Avsnitt: fullt-skal, kovalent, joner, jonforeningar
+   Avsnitt: kovalent, joner, jonforeningar
    ===================================================================== */
 Portal.uppgifter([
 
   /* ---------- Fullt yttersta skal ---------- */
 
-  { id: "bi-adelgas-flerval", kapitel: "bindningar", avsnitt: ["fullt-skal"], titel: "Varför bildas bindningar?",
+  { id: "bi-adelgas-flerval", kapitel: "bindningar", avsnitt: ["kovalent"], titel: "Varför bildas bindningar?",
     typ: "flerval", nivaer: [0, 1], punkter: ["adelgasstruktur"],
     varianter: [
       { fraga: "Varför bildar atomer kemiska bindningar?",
@@ -19,7 +19,7 @@ Portal.uppgifter([
                { t: "Att atomen har lika många protoner som neutroner", s: "fel", f: "ädelgasstruktur handlar om elektronerna i det yttersta skalet." } ] }
     ] },
 
-  { id: "bi-tva-satt-sortera", kapitel: "bindningar", avsnitt: ["fullt-skal", "kovalent", "jonforeningar"], titel: "Dela eller ge?",
+  { id: "bi-tva-satt-sortera", kapitel: "bindningar", avsnitt: ["kovalent", "jonforeningar"], titel: "Dela eller ge?",
     typ: "sortera", nivaer: [1, 2], punkter: ["adelgasstruktur", "kovalent", "jonbindning"],
     varianter: [
       { grupper: ["Delar elektroner (molekyl)", "Ger och tar elektroner (joner)"],

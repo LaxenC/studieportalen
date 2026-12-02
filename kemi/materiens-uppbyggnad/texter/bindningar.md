@@ -6,7 +6,7 @@ kapitel: bindningar
 
 Ädelgaserna reagerar nästan aldrig med andra ämnen. Alla andra atomer bildar gärna bindningar med varandra – syret i luften sitter ihop två och två, och i koksalt sitter natrium och klor ihop. Här lär vi oss varför atomer bildar bindningar och vilka olika sorters bindningar det finns.
 
-## Fullt yttersta skal {#fullt-skal}
+## Bildning av molekyler {#kovalent}
 
 I kapitlet [Atomer och grundämnen](#/kemi/materiens-uppbyggnad/las/atomer/skal) såg vi att elektronerna finns i skal, och att elektronerna i det yttersta skalet kallas *valenselektroner*.
 
@@ -19,20 +19,7 @@ Andra atomer saknar ett fullt yttersta skal. De kan få det på två sätt:
 
 När atomer sitter ihop på något av de här sätten kallas det en *kemisk bindning*. Att ha 8 elektroner i det yttersta skalet kallas *ädelgasstruktur*.
 
-> **Begrepp**
-> **kemisk bindning** – det som håller ihop atomer i ett ämne
-> **ädelgasstruktur** – fullt yttersta skal, alltså 8 elektroner (eller 2 i K-skalet), som hos ädelgaserna
-
-> **💬 Förklara så här** {.green}
-> *Varför sitter syreatomerna i luften ihop två och två?*<br>
-> En syreatom har 6 *valenselektroner* och saknar 2 för att få ett fullt yttersta skal.<br>
-> Två syreatomer kan *dela elektroner* med varandra, så att båda får 8.<br>
-> **Därför** bildar syre molekyler, O₂, i stället för att finnas som ensamma atomer.
-
-> **Viktigt att komma ihåg**
-> - {#adelgasstruktur} Atomer bildar *kemiska bindningar* för att få ett fullt yttersta skal – *ädelgasstruktur*. Det kan de få genom att dela elektroner eller genom att ge bort eller ta upp elektroner.
-
-## Bildning av molekyler {#kovalent}
+### Elektronparbindning
 
 När två ickemetallatomer delar elektroner med varandra bildas en *elektronparbindning*. Den kallas också *kovalent bindning*. De delade elektronerna kallas ett *elektronpar*, och de räknas till båda atomernas yttersta skal.
 
@@ -56,8 +43,16 @@ Antalet bindningar en atom bildar beror på hur många elektroner den saknar:
 | kol (C) | 4 | 4 | 4 |
 
 > **Begrepp**
+> **kemisk bindning** – det som håller ihop atomer i ett ämne
+> **ädelgasstruktur** – fullt yttersta skal, alltså 8 elektroner (eller 2 i K-skalet), som hos ädelgaserna
 > **elektronparbindning (kovalent bindning)** – bindning där två atomer delar elektroner
 > **elektronpar** – två elektroner som delas mellan två atomer
+
+> **💬 Förklara så här** {.green}
+> *Varför sitter syreatomerna i luften ihop två och två?*<br>
+> En syreatom har 6 *valenselektroner* och saknar 2 för att få ett fullt yttersta skal.<br>
+> Två syreatomer kan *dela elektroner* med varandra, så att båda får 8.<br>
+> **Därför** bildar syre molekyler, O₂, i stället för att finnas som ensamma atomer.
 
 > **💬 Förklara så här** {.green}
 > *Hur kan två väteatomer båda få fullt skal när de bara har en elektron var?*<br>
@@ -70,6 +65,7 @@ Ibland delar två atomer mer än ett elektronpar. I syrgas, O₂, delar syreatom
 :::
 
 > **Viktigt att komma ihåg**
+> - {#adelgasstruktur} Atomer bildar *kemiska bindningar* för att få ett fullt yttersta skal – *ädelgasstruktur*. Det kan de få genom att dela elektroner eller genom att ge bort eller ta upp elektroner.
 > - {#kovalent} I en *elektronparbindning* delar två ickemetallatomer elektroner. Det delade *elektronparet* räknas till båda atomerna. Så bildas molekyler.
 
 ## Bildning av joner {#joner}
