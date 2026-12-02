@@ -20,7 +20,7 @@ Tricket är att hitta en egenskap där ämnena skiljer sig åt. Sedan väljer ma
 | kokpunkt | indunstning, destillation |
 | hur lätt de följer med vatten | kromatografi |
 
-Ibland behövs flera metoder efter varandra. Ska du få ut saltet ur en blandning av sand, salt och vatten, filtrerar du först bort sanden. Sedan låter du vattnet avdunsta så att saltet blir kvar.
+Ibland behövs flera metoder efter varandra. Ska du få ut saltet ur en blandning av sand, salt och vatten, filtrerar du först bort sanden. Sedan låter du vattnet avdunsta så att saltet blir kvar. Mer om varje separationsmetod kommer längre ner.
 
 > **Begrepp**
 > **separera** – dela upp en blandning i de ämnen den består av
