@@ -136,7 +136,7 @@ Alla blandningar med vätska är inte lösningar. Ibland löser sig ämnet inte,
 
 En *suspension* är en vätska med små korn av ett fast ämne som inte har löst sig. Den är grumlig, och kornen sjunker till botten om den får stå. Exempel: lerigt vatten, apelsinjuice med fruktkött och vattenfärg.
 
-En *emulsion* är en vätska med små droppar av en annan vätska som inte har löst sig. Den är också grumlig. Exempel: mjölk, majonnäs och vinägrett.
+En *emulsion* är en vätska med små droppar av en annan vätska som inte har löst sig. Den är också grumlig. Exempel: *mjölk* är små droppar fett i vatten, *majonnäs* är oljedroppar i äggula och vinäger, och *vinägrett* är olja och vinäger som har skakats ihop.
 
 ![Tre glas: en lösning som är klar, en suspension med fasta korn som sjunker och en emulsion med oljedroppar.](bilder/suspension-emulsion.svg)
 Bild: En lösning är klar, även om den har färg. En suspension och en emulsion är grumliga.
