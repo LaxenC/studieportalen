@@ -127,7 +127,7 @@ Ett ämne som har löst sig går inte att filtrera bort. Då kan man i stället 
 
 **Indunstning.** Värmer man saltvatten kokar vattnet bort, men saltet har mycket högre kokpunkt och blir kvar. När allt vatten har kokat bort är vattnet borta – det har försvunnit ut i luften som vattenånga. Kvar i kärlet finns bara saltet. Det kallas *indunstning*. Så har man i flera tusen år fått salt ur havsvatten.
 
-**Destillation.** Vid indunstning försvinner vattnet ut i luften. Vill man ta vara på vattnet också använder man *destillation*. Vattenångan leds genom ett kylt rör, där den *kondenserar* till vatten igen. Det rena vattnet kallas *destillerat vatten*.
+**Destillation.** Vid indunstning försvinner vattnet ut i luften. Vill man ta vara på vattnet också använder man *destillation*. Vattenångan leds genom ett kylt rör, där den *kondenserar* (går från gas till vätska) till vatten igen. Det rena vattnet kallas *destillerat vatten*.
 
 ![Destillation: saltvatten värms i en kolv, ångan går genom ett kylrör och droppar ner som rent vatten i ett annat glas. Saltet blir kvar i kolven.](bilder/destillation.svg)
 Bild: Vid destillation kokar vattnet bort, kyls och blir rent vatten. Saltet blir kvar.
