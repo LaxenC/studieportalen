@@ -63,7 +63,7 @@ En *lösning* är en blandning där man inte kan se delarna. Ett ämne har löst
 ![Sockerbit i vatten. När sockret löser sig lossnar sockermolekylerna och sprids ut mellan vattenmolekylerna.](bilder/losning.svg)
 Bild: När socker löser sig sprids sockermolekylerna ut mellan vattenmolekylerna.
 
-En lösning är *genomskinlig*. Det lösta ämnet har delat upp sig i så små partiklar att du inte kan se dem, inte ens i mikroskop. Lösningen kan ändå ha färg, som saft eller te.
+En lösning är *klar* – den är aldrig grumlig. Det lösta ämnet har delat upp sig i så små partiklar att du inte kan se dem, inte ens i mikroskop. Klar betyder inte färglös: en lösning kan ha färg, som saft eller te, men du kan ändå se igenom den.
 
 Vatten är det vanligaste lösningsmedlet. Det kan lösa väldigt många ämnen, men inte alla. Fett och olja löser sig inte i vatten. Då behövs ett annat lösningsmedel, till exempel *T-röd* eller *aceton* (nagellacksborttagning).
 
@@ -76,7 +76,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 | vätska | vätska | saft i vatten |
 
 > **Begrepp**
-> **lösning** – blandning där man inte kan se delarna, eftersom ett ämne har löst sig i ett annat
+> **lösning** – blandning där man inte kan se delarna, eftersom ett ämne har löst sig i ett annat. Den är klar, men kan ha färg
 > **löser sig** – ämnets partiklar lossnar från varandra och sprids ut i vätskan. De är så små att de inte syns
 > **löst ämne** – det ämne som löser sig, till exempel socker
 > **lösningsmedel** – vätskan som ett ämne löser sig i, till exempel vatten
@@ -88,7 +88,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 > **Därför** behöver du tvål när händerna är oljiga.
 
 > **Viktigt att komma ihåg**
-> - {#losning} I en *lösning* har ett *löst ämne* (till exempel socker) löst sig i ett *lösningsmedel* (till exempel vatten). Lösningen är genomskinlig.
+> - {#losning} I en *lösning* har ett *löst ämne* (till exempel socker) löst sig i ett *lösningsmedel* (till exempel vatten). Lösningen är klar – inte grumlig – men den kan ha färg.
 > - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i. Vatten är det vanligaste lösningsmedlet. Ämnen som inte löser sig i vatten, till exempel fett, kan lösa sig i andra lösningsmedel, till exempel T-röd.
 
 ## Löslighet och mättad lösning {#mattad}
@@ -134,14 +134,14 @@ En *suspension* är en vätska med små korn av ett fast ämne som inte har lös
 
 En *emulsion* är en vätska med små droppar av en annan vätska som inte har löst sig. Den är också grumlig. Exempel: mjölk, majonnäs och vinägrett.
 
-![Tre glas: en lösning som är genomskinlig, en suspension med fasta korn som sjunker och en emulsion med oljedroppar.](bilder/suspension-emulsion.svg)
-Bild: En lösning är genomskinlig. En suspension och en emulsion är grumliga.
+![Tre glas: en lösning som är klar, en suspension med fasta korn som sjunker och en emulsion med oljedroppar.](bilder/suspension-emulsion.svg)
+Bild: En lösning är klar, även om den har färg. En suspension och en emulsion är grumliga.
 
 Olja och vinäger i en vinägrett skiljer sig åt om den får stå – oljan flyter upp. Därför skakar man flaskan innan man häller. I majonnäs finns äggula, som gör att oljedropparna inte flyter ihop. Ett sådant ämne kallas *emulgeringsmedel*.
 
 | Blandning | Vad finns i vätskan? | Exempel |
 |---|---|---|
-| lösning – genomskinlig | löst ämne | saltvatten |
+| lösning – klar | löst ämne | saltvatten |
 | suspension – grumlig | fasta korn | lerigt vatten |
 | emulsion – grumlig | droppar av vätska | mjölk |
 
@@ -158,7 +158,7 @@ Olja och vinäger i en vinägrett skiljer sig åt om den får stå – oljan fly
 
 > **Viktigt att komma ihåg**
 > - {#suspension} En *suspension* är en vätska med små korn av ett fast ämne som inte har löst sig, till exempel lerigt vatten. Kornen sjunker om den får stå.
-> - {#emulsion} En *emulsion* är en vätska med små droppar av en annan vätska, till exempel mjölk. Både suspensioner och emulsioner är grumliga, men en lösning är genomskinlig.
+> - {#emulsion} En *emulsion* är en vätska med små droppar av en annan vätska, till exempel mjölk. Både suspensioner och emulsioner är grumliga, men en lösning är klar, även om den har färg.
 
 ## Legeringar {#legering}
 

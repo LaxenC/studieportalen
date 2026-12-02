@@ -31,7 +31,7 @@ Portal.uppgifter([
                { t: "Saltet och vattnet sitter ihop", s: "fel", f: "i en blandning sitter ämnena inte ihop. Saltet finns kvar som salt." } ] },
       { fraga: "Rent vatten består av väte och syre. Varför är det ändå ett rent ämne?",
         alt: [ { t: "Alla molekyler är likadana, H₂O", s: "ratt", f: "ett rent ämne kan vara en kemisk förening så länge alla partiklar är likadana." },
-               { t: "Det är genomskinligt", s: "fel", f: "saltvatten är också genomskinligt men är en blandning. Det viktiga är att alla partiklar är likadana." },
+               { t: "Det är klart och genomskinligt", s: "fel", f: "saltvatten är också klart men är en blandning. Det viktiga är att alla partiklar är likadana." },
                { t: "Det går att dricka", s: "fel", f: "det säger inget om ämnet. Det viktiga är att alla molekyler är likadana." } ] }
     ] },
 
@@ -58,13 +58,14 @@ Portal.uppgifter([
   { id: "bl-losning-sf", kapitel: "blandningar", avsnitt: ["losning"], titel: "Lösningar – sant eller falskt",
     typ: "santfalskt", nivaer: [0, 1], punkter: ["losning", "losningsmedel"],
     varianter: [
-      { pst: [["En lösning är genomskinlig.", true],
+      { pst: [["En lösning är klar – den är aldrig grumlig.", true],
               ["När socker löser sig i vatten försvinner sockret helt.", false],
               ["Vatten är det vanligaste lösningsmedlet.", true],
               ["Olja löser sig bra i vatten.", false],
               ["En lösning kan ha färg, till exempel saft.", true]] },
       { pst: [["En gas kan lösa sig i en vätska, till exempel kolsyra i läsk.", true],
               ["En lösning är alltid färglös.", false],
+              ["Saft är en lösning fast den har färg.", true],
               ["Fett kan lösa sig i T-röd.", true],
               ["I sockervatten är vattnet det lösta ämnet.", false]] }
     ] },
@@ -139,7 +140,7 @@ Portal.uppgifter([
                 ["Lerigt vatten", 1], ["Apelsinjuice med fruktkött", 1], ["Vattenfärg", 1],
                 ["Mjölk", 2], ["Majonnäs", 2], ["Vinägrett", 2]] },
       { grupper: ["Lösning", "Suspension", "Emulsion"],
-        saker: [["Genomskinlig", 0],
+        saker: [["Klar, men kan ha färg", 0],
                 ["Fasta korn som sjunker till botten", 1],
                 ["Droppar av en vätska i en annan vätska", 2],
                 ["Sockervatten", 0], ["Sand som rörs runt i vatten", 1], ["Olja som skakas med vatten", 2]] }
@@ -150,17 +151,17 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Lösning, suspension och emulsion](bilder/suspension-emulsion.svg)",
         fraga: "Hur kan man se skillnad på en lösning och en suspension?",
-        alt: [ { t: "En lösning är genomskinlig, en suspension är grumlig", s: "ratt", f: "i en suspension finns fasta korn som inte har löst sig." },
+        alt: [ { t: "En lösning är klar, en suspension är grumlig", s: "ratt", f: "i en suspension finns fasta korn som inte har löst sig." },
                { t: "En lösning har färg, en suspension har ingen färg", s: "fel", f: "båda kan ha färg. Skillnaden är att en suspension är grumlig." },
                { t: "Det går inte att se någon skillnad", s: "fel", f: "en suspension är grumlig, och kornen sjunker om den får stå." } ] },
       { fraga: "Varför är mjölk en emulsion?",
         alt: [ { t: "Den innehåller små droppar fett i vatten", s: "ratt", f: "en emulsion är en vätska med droppar av en annan vätska." },
                { t: "Den innehåller fasta korn som sjunker", s: "fel", f: "det är en suspension. Mjölk har små droppar fett, alltså en vätska i en vätska." },
-               { t: "Den är genomskinlig", s: "fel", f: "mjölk är vit och grumlig. Den innehåller små droppar fett." } ] },
+               { t: "Den är klar", s: "fel", f: "mjölk är vit och grumlig. Den innehåller små droppar fett." } ] },
       { fraga: "Varför innehåller majonnäs äggula?",
         alt: [ { t: "Äggulan gör att oljedropparna inte flyter ihop", s: "ratt", f: "äggula är ett emulgeringsmedel." },
                { t: "Äggulan löser upp oljan", s: "fel", f: "oljan löser sig inte. Äggulan gör att dropparna håller sig åtskilda." },
-               { t: "Äggulan gör majonnäsen genomskinlig", s: "fel", f: "majonnäs är grumlig. Äggulan gör att oljedropparna inte flyter ihop." } ] }
+               { t: "Äggulan gör majonnäsen klar", s: "fel", f: "majonnäs är grumlig. Äggulan gör att oljedropparna inte flyter ihop." } ] }
     ] },
 
   { id: "bl-juice-forklara", kapitel: "blandningar", avsnitt: ["suspension"], titel: "Förklara: skakas före användning",
