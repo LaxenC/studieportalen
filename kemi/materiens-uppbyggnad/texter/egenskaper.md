@@ -187,7 +187,8 @@ Det kan vara svårt att se om ett nytt ämne har bildats. Några tecken brukar v
 > **Därför** är brustabletten en *kemisk förändring* – ett nytt ämne har bildats. Sockret är en *fysikalisk förändring*.
 
 > **Viktigt att komma ihåg**
-> - {#fys-kem} Vid en *fysikalisk förändring* är det samma ämne kvar, till exempel när is smälter. Vid en *kemisk förändring* bildas ett nytt ämne, till exempel när något brinner.
+> - {#fysikalisk} Vid en *fysikalisk förändring* är det samma ämne kvar. Ämnet byter bara form eller löser sig, till exempel när is smälter eller socker löser sig i vatten.
+> - {#kemisk} Vid en *kemisk förändring* bildas ett eller flera nya ämnen, till exempel när ved brinner eller en brustablett fräser i vatten.
 > - {#tecken} Tecken på att ett nytt ämne bildas: gas bildas, färgen ändras, det blir varmt eller kallt, eller ett nytt fast ämne bildas.
 
 ## Kemisk reaktion {#reaktion}

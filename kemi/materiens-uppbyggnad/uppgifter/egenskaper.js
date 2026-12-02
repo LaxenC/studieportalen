@@ -125,7 +125,7 @@ Portal.uppgifter([
   /* ---------- Fysikalisk och kemisk förändring ---------- */
 
   { id: "eg-forandring-sortera", kapitel: "egenskaper", avsnitt: ["forandring"], titel: "Fysikalisk eller kemisk?",
-    typ: "sortera", nivaer: [0, 1, 2], punkter: ["fys-kem"],
+    typ: "sortera", nivaer: [0, 1, 2], punkter: ["fysikalisk", "kemisk"],
     varianter: [
       { grupper: ["Fysikalisk förändring", "Kemisk förändring"],
         saker: [["Is smälter", 0], ["Socker löser sig i te", 0], ["Vatten kokar", 0], ["Ett glas går sönder", 0],
@@ -136,7 +136,7 @@ Portal.uppgifter([
     ] },
 
   { id: "eg-tecken-flerval", kapitel: "egenskaper", avsnitt: ["forandring"], titel: "Har ett nytt ämne bildats?",
-    typ: "flerval", nivaer: [1, 2], punkter: ["tecken", "fys-kem"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["tecken", "fysikalisk", "kemisk"],
     varianter: [
       { fraga: "Lisa blandar bakpulver och vinäger. Det bubblar kraftigt. Vad visar bubblorna?",
         alt: [ { t: "Att en gas bildas – ett tecken på kemisk reaktion", s: "ratt", f: "gasen fanns inte där innan. Ett nytt ämne har bildats." },
@@ -153,7 +153,7 @@ Portal.uppgifter([
     ] },
 
   { id: "eg-brus-forklara", kapitel: "egenskaper", avsnitt: ["forandring"], titel: "Förklara: fysikalisk eller kemisk",
-    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["fys-kem", "tecken"],
+    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["fysikalisk", "kemisk", "tecken"],
     varianter: [
       { fraga: "Socker löser sig i vatten. En brustablett fräser i vatten. Förklara vilken som är en fysikalisk och vilken som är en kemisk förändring.",
         begrepp: ["fysikalisk", "kemisk", "nytt ämne"],
