@@ -23,14 +23,35 @@ Varje ämne har sina *egenskaper*. Det är egenskaperna som gör att vi kan kän
 | smältpunkt och kokpunkt | vatten smälter vid 0 °C och kokar vid 100 °C |
 | densitet | järn sjunker i vatten, trä flyter |
 
-### Metaller
+### Metaller, ickemetaller och halvmetaller
 
-De flesta grundämnen är metaller. Metaller har flera gemensamma egenskaper: de är blanka, leder el och värme bra och går att böja och forma utan att gå sönder. Bara några få metaller är magnetiska – järn, nickel och kobolt.
+Grundämnena delas in i tre grupper efter sina egenskaper: *metaller*, *ickemetaller* och *halvmetaller*. I [periodiska systemet](#/kemi/materiens-uppbyggnad/las/atomer/periodiska) står metallerna till vänster och i mitten, ickemetallerna uppe till höger och halvmetallerna på en trappa mellan dem.
+
+**Metaller** – till exempel järn, koppar, aluminium och guld
+- blanka
+- leder el och värme bra
+- går att böja och forma utan att gå sönder
+- fasta vid rumstemperatur (utom kvicksilver, som är flytande)
+- bara några få är magnetiska – järn, nickel och kobolt
+
+**Ickemetaller** – till exempel syre, kväve, svavel och kol
+- många är gaser vid rumstemperatur, till exempel syre och kväve
+- de som är fasta är ofta spröda och går sönder om man böjer dem, till exempel svavel
+- inte blanka
+- leder el och värme dåligt (grafit, en form av kol, är ett undantag)
+- ädelgaserna, till exempel helium och neon, är också ickemetaller
+
+**Halvmetaller** – till exempel kisel
+- ser ofta ut som metaller, men är spröda
+- leder el lite grann – sämre än metaller men bättre än ickemetaller
+- kallas också *halvledare* och används i datorchip och solceller
 
 > **Begrepp**
 > **ämne** – det som ett föremål är gjort av, till exempel koppar, vatten eller socker
 > **egenskap** – något som kännetecknar ett ämne, till exempel färg, hårdhet eller om det leder el
 > **ledningsförmåga** – hur bra ett ämne leder el eller värme
+> **ickemetall** – grundämne som oftast är en gas eller ett sprött fast ämne och leder el dåligt
+> **halvmetall** – grundämne med egenskaper mellan metaller och ickemetaller, till exempel kisel
 
 > **💬 Förklara så här** {.green}
 > *Varför görs kastruller av metall men handtagen av plast?*<br>
@@ -41,6 +62,8 @@ De flesta grundämnen är metaller. Metaller har flera gemensamma egenskaper: de
 > **Viktigt att komma ihåg**
 > - {#egenskap} Ett ämne känns igen på sina *egenskaper*, till exempel färg, hårdhet, om det leder el och värme, om det är magnetiskt och om det löser sig i vatten.
 > - {#metall-egenskap} *Metaller* är blanka, leder el och värme bra och går att forma. Bara några få metaller är magnetiska, till exempel järn.
+> - {#ickemetall-egenskap} *Ickemetaller* är ofta gaser eller spröda fasta ämnen. De är inte blanka och leder el och värme dåligt, till exempel syre och svavel.
+> - {#halvmetall} *Halvmetaller*, som kisel, har egenskaper mittemellan. De leder el lite grann och används i datorchip.
 
 ## Fast, flytande och gas {#aggregation}
 

@@ -23,14 +23,32 @@ Portal.uppgifter([
                { t: "Båda", s: "fel", f: "föremål och ämne är olika saker. Kastrullen är föremålet, koppar är ämnet." } ] }
     ] },
 
-  { id: "eg-metall-sf", kapitel: "egenskaper", avsnitt: ["egenskaper"], titel: "Metaller – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["metall-egenskap", "egenskap"],
+  { id: "eg-metall-sf", kapitel: "egenskaper", avsnitt: ["egenskaper"], titel: "Metaller och ickemetaller – sant eller falskt",
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["metall-egenskap", "egenskap", "ickemetall-egenskap", "halvmetall"],
     varianter: [
       { pst: [["Metaller leder el bra.", true],
               ["Alla metaller är magnetiska.", false],
               ["Metaller leder värme bra.", true],
               ["Metaller går lätt sönder när man böjer dem.", false],
-              ["Järn dras till en magnet.", true]] }
+              ["Järn dras till en magnet.", true]] },
+      { pst: [["Syre och kväve är ickemetaller.", true],
+              ["Ickemetaller leder el bra.", false],
+              ["Svavel är sprött och går sönder om man böjer det.", true],
+              ["Kisel är en halvmetall som används i datorchip.", true],
+              ["Halvmetaller leder el bättre än metaller.", false]] }
+    ] },
+
+  { id: "eg-typ-sortera", kapitel: "egenskaper", avsnitt: ["egenskaper"], titel: "Metall, ickemetall eller halvmetall?",
+    typ: "sortera", nivaer: [0, 1, 2], punkter: ["metall-egenskap", "ickemetall-egenskap", "halvmetall"],
+    varianter: [
+      { grupper: ["Metall", "Ickemetall", "Halvmetall"],
+        saker: [["Koppar", 0], ["Aluminium", 0], ["Guld", 0],
+                ["Syre", 1], ["Svavel", 1], ["Neon", 1],
+                ["Kisel", 2]] },
+      { grupper: ["Metall", "Ickemetall", "Halvmetall"],
+        saker: [["Blankt och går att böja", 0], ["Leder el och värme bra", 0],
+                ["En gas som leder el dåligt", 1], ["Gult, sprött och leder inte el", 1],
+                ["Ser ut som en metall men är sprött och leder el lite grann", 2]] }
     ] },
 
   { id: "eg-kastrull-forklara", kapitel: "egenskaper", avsnitt: ["egenskaper"], titel: "Förklara: kastrullen",
