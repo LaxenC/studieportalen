@@ -53,7 +53,7 @@ En blandning går att *separera* – dela upp i de ämnen den består av. Det l�
 
 När du rör ner socker i te försvinner sockret. Men det är inte borta – teet smakar sött. Sockret har *löst sig* i teet.
 
-En *lösning* är en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Det ämne som det löser sig i kallas *lösningsmedel*.
+En *lösning* är en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Vätskan som det löser sig i kallas *lösningsmedel*.
 
 - I sockervatten är socker det lösta ämnet och vatten lösningsmedlet.
 - I saltvatten är salt det lösta ämnet och vatten lösningsmedlet.
@@ -76,7 +76,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 > **Begrepp**
 > **lösning** – blandning där man inte kan se delarna, eftersom ett ämne har löst sig i ett annat
 > **löst ämne** – det ämne som löser sig, till exempel socker
-> **lösningsmedel** – det ämne som något löser sig i, till exempel vatten
+> **lösningsmedel** – vätskan som ett ämne löser sig i, till exempel vatten
 
 > **💬 Förklara så här** {.green}
 > *Varför kan man inte tvätta bort olja från händerna med bara vatten?*<br>
@@ -86,7 +86,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 
 > **Viktigt att komma ihåg**
 > - {#losning} I en *lösning* har ett *löst ämne* (till exempel socker) löst sig i ett *lösningsmedel* (till exempel vatten). Lösningen är genomskinlig.
-> - {#losningsmedel} Vatten är det vanligaste lösningsmedlet. Ämnen som inte löser sig i vatten, till exempel fett, kan lösa sig i andra lösningsmedel, till exempel T-röd.
+> - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i. Vatten är det vanligaste lösningsmedlet. Ämnen som inte löser sig i vatten, till exempel fett, kan lösa sig i andra lösningsmedel, till exempel T-röd.
 
 ## Löslighet och mättad lösning {#mattad}
 
