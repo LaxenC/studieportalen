@@ -96,7 +96,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 
 Rör du ner sked efter sked med socker i ett glas vatten, kommer det till slut en gräns. Sockret löser sig inte längre utan lägger sig på botten. Då är lösningen *mättad*.
 
-En *mättad lösning* innehåller så mycket löst ämne som det går. Hur mycket som går att lösa kallas ämnets *löslighet*. Olika ämnen har olika löslighet:
+En lösning är *mättad* när inget mer av ämnet kan lösa sig. Det du lägger i därefter lägger sig på botten. Hur mycket som går att lösa kallas ämnets *löslighet*. Olika ämnen har olika löslighet:
 
 | Ämne | Så mycket löser sig i 1 dl vatten (20 °C) |
 |---|---|
@@ -124,7 +124,7 @@ Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. **Därför*
 > **Därför** lägger sig resten av sockret på botten.
 
 > **Viktigt att komma ihåg**
-> - {#mattad} En *mättad lösning* innehåller så mycket löst ämne som det går.
+> - {#mattad} En lösning är *mättad* när inget mer av ämnet kan lösa sig. Det som är kvar lägger sig på botten.
 > - {#loslighet} *Löslighet* är hur mycket av ett ämne som kan lösa sig.
 > - {#temperatur} Fasta ämnen löser sig oftast bättre i varmt vatten. Gaser löser sig bättre i kallt vatten.
 
