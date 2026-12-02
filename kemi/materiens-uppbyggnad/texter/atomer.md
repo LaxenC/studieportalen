@@ -85,7 +85,7 @@ Förr i tiden försökte *alkemister* förvandla billiga metaller som bly till g
 :::
 
 > **Viktigt att komma ihåg**
-> - {#grundamne} Ett *grundämne* består bara av en sorts atomer. I en *kemisk förening* sitter atomer från olika grundämnen ihop.
+> - {#grundamne} Ett *grundämne* består bara av en sorts atomer. Guld består till exempel bara av guldatomer.
 > - {#tecken} Varje grundämne har en *kemisk beteckning*, till exempel H för väte och O för syre.
 
 ## Periodiska systemet {#periodiska}
