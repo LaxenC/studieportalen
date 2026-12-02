@@ -109,9 +109,9 @@ Bild: När lösningen är mättad lägger sig det som är kvar på botten.
 
 ### Temperaturen påverkar
 
-De flesta fasta ämnen löser sig bättre i varmt vatten. **Därför** går det att lösa mer socker i varmt te än i kallt.
+De flesta fasta ämnen löser sig bättre i varmt vatten. **Därför** går det att lösa mer socker i varmt te än i kallt. I varmt vatten rör sig vattenmolekylerna snabbare. De knuffar hårdare och oftare på sockerkristallen och lossar fler sockermolekyler, som sedan sprids ut i vattnet.
 
-Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
+Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. I varmt vatten rör sig gasmolekylerna snabbare och har lättare att ta sig ut ur vätskan. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
 
 > **Begrepp**
 > **mättad lösning** – lösning där inget mer av ämnet kan lösa sig
