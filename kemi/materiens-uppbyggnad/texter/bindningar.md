@@ -35,7 +35,7 @@ Bild: Syre delar två elektronpar – ett med varje väteatom. Då har syre 8 el
 
 Antalet bindningar en atom bildar beror på hur många elektroner den saknar:
 
-| Atom | Valens­elektroner | Saknar | Bindningar |
+| Atom | Valens­elek­troner | Saknar | Bind­ningar |
 |---|---|---|---|
 | väte (H) | 1 | 1 | 1 |
 | syre (O) | 6 | 2 | 2 |
@@ -72,24 +72,37 @@ Ibland delar två atomer mer än ett elektronpar. I syrgas, O₂, delar syreatom
 
 En *jon* är en atom som har fått en laddning, **eftersom** den har lämnat ifrån sig eller tagit upp elektroner.
 
-**Metaller lämnar ifrån sig elektroner.** Natrium har 1 valenselektron. Det är lättare att lämna bort den enda elektronen än att ta upp 7 till. Då blir det näst yttersta skalet, som är fullt, det nya yttersta skalet. Natriumjonen har 11 protoner men bara 10 elektroner – den har en positiv laddning, Na⁺.
+Om atomen lämnar eller tar upp elektroner beror på hur många *valenselektroner* den har. Atomen väljer det som går lättast för att få ett fullt yttersta skal:
+
+- **Få valenselektroner (1–3)** – atomen skulle behöva fylla på med många elektroner. Det är lättare att *lämna ifrån sig* de få den har. Atomen blir en *positiv jon*.
+- **Många valenselektroner (6–7)** – atomen saknar bara några få. Det är lättare att *ta upp* de som fattas. Atomen blir en *negativ jon*.
+
+**Natrium** har 1 valenselektron. Den skulle behöva 7 till för att fylla skalet, så det är lättare att lämna bort den enda. Då blir det näst yttersta skalet, som är fullt, det nya yttersta skalet. Natriumjonen har 11 protoner men bara 10 elektroner – den har en positiv laddning, Na⁺.
 
 ![En natriumatom lämnar ifrån sig sin valenselektron och blir en natriumjon.](bilder/natrium-jon.svg)
 Bild: Natrium lämnar en elektron och blir en positiv jon, Na⁺.
 
-**Ickemetaller tar upp elektroner.** Klor har 7 valenselektroner och saknar bara 1. Kloratomen tar upp en elektron och får 18 elektroner men har bara 17 protoner – den får en negativ laddning, Cl⁻. Den negativa klorjonen kallas *kloridjon*.
+**Klor** har 7 valenselektroner och saknar bara 1. Kloratomen tar upp en elektron och får 18 elektroner men har bara 17 protoner – den får en negativ laddning, Cl⁻. Den negativa klorjonen kallas *kloridjon*.
 
 ![En kloratom tar upp en elektron och blir en kloridjon.](bilder/klor-jon.svg)
 Bild: Klor tar upp en elektron och blir en negativ jon, Cl⁻.
 
-Jonens laddning visar hur många elektroner atomen har lämnat eller tagit upp:
+### Vilka ämnen bildar vilka joner?
 
-| Grupp | Exempel | Elektroner | Jon |
+Antalet valenselektroner hänger ihop med gruppen i [periodiska systemet](#/kemi/materiens-uppbyggnad/las/atomer/periodiska). **Därför** kan man se på gruppen vilken jon ett ämne bildar.
+
+- **Metallerna** står till vänster. De har få valenselektroner och bildar *positiva joner*.
+- **Ickemetallerna** står till höger. De har många valenselektroner och bildar *negativa joner*.
+- **Ädelgaserna** i grupp 18 har redan ett fullt skal. De bildar inga joner.
+
+| Grupp | Valens­elek­troner | Elek­troner | Jon |
 |---|---|---|---|
-| 1 | natrium | lämnar 1 | Na⁺ |
-| 2 | magnesium | lämnar 2 | Mg²⁺ |
-| 16 | syre | tar upp 2 | O²⁻ |
-| 17 | klor | tar upp 1 | Cl⁻ |
+| 1 | 1 | lämnar 1 | Na⁺ |
+| 2 | 2 | lämnar 2 | Mg²⁺ |
+| 13 | 3 | lämnar 3 | Al³⁺ |
+| 16 | 6 | tar upp 2 | O²⁻ |
+| 17 | 7 | tar upp 1 | Cl⁻ |
+| 18 | 8 | – | – |
 
 Läs mer om joner i [isotop, ämne, jon](#/fysik/atom-och-karnfysik/las/samband/jon).
 
@@ -100,12 +113,13 @@ Läs mer om joner i [isotop, ämne, jon](#/fysik/atom-och-karnfysik/las/samband/
 
 > **💬 Förklara så här** {.green}
 > *Varför blir natrium en positiv jon?*<br>
-> Natrium har 1 *valenselektron*. Det är lättare att lämna ifrån sig den än att ta upp 7 till.<br>
+> Natrium har bara 1 *valenselektron*. Det skulle behöva 7 till för att fylla skalet, så det är lättare att lämna ifrån sig den enda.<br>
 > Då har natrium 11 *protoner* (+) men bara 10 *elektroner* (−).<br>
 > **Därför** blir natriumjonen positivt laddad, Na⁺.
 
 > **Viktigt att komma ihåg**
-> - {#jon-bildning} *Metaller* lämnar ifrån sig elektroner och blir *positiva joner*. *Ickemetaller* tar upp elektroner och blir *negativa joner*.
+> - {#jon-bildning} Atomer med få valenselektroner lämnar ifrån sig dem och blir *positiva joner*. Atomer med många valenselektroner tar upp de som fattas och blir *negativa joner*.
+> - {#jon-grupp} *Metaller* (till vänster, till exempel grupp 1 och 2) bildar positiva joner. *Ickemetaller* (till höger, grupp 16 och 17) bildar negativa joner. Ädelgaserna bildar inga joner.
 > - {#jon-laddning} Jonens laddning visar hur många elektroner som har lämnats eller tagits upp. Na⁺ har lämnat 1 elektron, O²⁻ har tagit upp 2.
 
 ## Jonföreningar {#jonforeningar}

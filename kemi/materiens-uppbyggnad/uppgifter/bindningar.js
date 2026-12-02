@@ -70,15 +70,19 @@ Portal.uppgifter([
   /* ---------- Bildning av joner ---------- */
 
   { id: "bi-jon-sortera", kapitel: "bindningar", avsnitt: ["joner"], titel: "Positiv eller negativ jon?",
-    typ: "sortera", nivaer: [0, 1], punkter: ["jon-bildning"],
+    typ: "sortera", nivaer: [0, 1], punkter: ["jon-grupp"],
     varianter: [
       { grupper: ["Blir positiv jon", "Blir negativ jon"],
         saker: [["Natrium (Na)", 0], ["Magnesium (Mg)", 0], ["Kalium (K)", 0], ["Kalcium (Ca)", 0],
-                ["Klor (Cl)", 1], ["Syre (O)", 1], ["Fluor (F)", 1]] }
+                ["Klor (Cl)", 1], ["Syre (O)", 1], ["Fluor (F)", 1]] },
+      { grupper: ["Blir positiv jon", "Blir negativ jon", "Bildar ingen jon"],
+        saker: [["Litium (Li), grupp 1", 0], ["Aluminium (Al), grupp 13", 0], ["Kalcium (Ca), grupp 2", 0],
+                ["Svavel (S), grupp 16", 1], ["Brom (Br), grupp 17", 1],
+                ["Neon (Ne), grupp 18", 2], ["Argon (Ar), grupp 18", 2]] }
     ] },
 
   { id: "bi-jon-flerval", kapitel: "bindningar", avsnitt: ["joner"], titel: "Vad händer med atomen?",
-    typ: "flerval", nivaer: [1, 2], punkter: ["jon-bildning", "jon-laddning"],
+    typ: "flerval", nivaer: [1, 2], punkter: ["jon-bildning", "jon-laddning", "jon-grupp"],
     varianter: [
       { bild: "![Natrium blir en jon](bilder/natrium-jon.svg)",
         fraga: "Varför blir natriumjonen positivt laddad?",
@@ -95,6 +99,17 @@ Portal.uppgifter([
                { t: "Mg⁺", s: "fel", f: "magnesium har 2 valenselektroner och lämnar båda. Laddningen blir 2+." } ] }
     ] },
 
+  { id: "bi-jon-grupp-dra", kapitel: "bindningar", avsnitt: ["joner"], titel: "Grupp och jon",
+    typ: "dra", nivaer: [1, 2], punkter: ["jon-grupp", "jon-bildning"],
+    varianter: [
+      { rubrik: "Dra varje grupp till den jon som ämnena i gruppen bildar.",
+        par: [["Grupp 1", "Lämnar 1 elektron, till exempel Na⁺"],
+              ["Grupp 2", "Lämnar 2 elektroner, till exempel Mg²⁺"],
+              ["Grupp 16", "Tar upp 2 elektroner, till exempel O²⁻"],
+              ["Grupp 17", "Tar upp 1 elektron, till exempel Cl⁻"],
+              ["Grupp 18", "Bildar ingen jon"]] }
+    ] },
+
   { id: "bi-jon-luck", kapitel: "bindningar", avsnitt: ["joner"], titel: "Räkna på joner",
     typ: "lucktext", nivaer: [1, 2], punkter: ["jon-laddning"],
     varianter: [
@@ -109,7 +124,7 @@ Portal.uppgifter([
     varianter: [
       { fraga: "Förklara varför natrium bildar en positiv jon och klor en negativ jon.",
         begrepp: ["valenselektron", "lämnar", "tar upp", "fullt skal"],
-        modell: "Natrium har 1 **valenselektron**. Det är lättare att **lämna** ifrån sig den än att ta upp 7. Då har natrium fler protoner än elektroner och blir positivt, Na⁺. Klor har 7 valenselektroner och **tar upp** 1 elektron. Då har klor fler elektroner än protoner och blir negativt, Cl⁻. Båda får ett **fullt skal**." }
+        modell: "Natrium har bara 1 **valenselektron**. Det skulle behöva 7 till, så det är lättare att **lämna** ifrån sig den enda. Då har natrium fler protoner än elektroner och blir positivt, Na⁺. Klor har 7 valenselektroner och **tar upp** 1 elektron. Då har klor fler elektroner än protoner och blir negativt, Cl⁻. Båda får ett **fullt skal**." }
     ] },
 
   /* ---------- Jonföreningar ---------- */
