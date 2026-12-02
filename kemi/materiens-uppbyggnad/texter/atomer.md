@@ -93,7 +93,7 @@ Förr i tiden försökte *alkemister* förvandla billiga metaller som bly till g
 Alla grundämnen finns ordnade i en tabell som kallas *periodiska systemet*. Grundämnena står i ordning efter hur många protoner atomen har. Det numret kallas *atomnummer*. Väte har atomnummer 1, eftersom det har 1 proton.
 
 ![Periodiska systemet med alla 118 grundämnen. Metaller är blå, halvmetaller gula och ickemetaller gröna.](bilder/periodiska-systemet.svg)
-Bild: Periodiska systemet. De flesta grundämnen är metaller.
+Bild: Periodiska systemet. Den orange ramen är en period (rad) och den lila en grupp (kolumn). De flesta grundämnen är metaller.
 
 - En rad kallas en *period*.
 - En kolumn kallas en *grupp*. Grundämnen i samma grupp liknar varandra.
