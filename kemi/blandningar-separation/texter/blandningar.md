@@ -117,7 +117,7 @@ De flesta fasta ämnen löser sig bättre i varmt vatten. **Därför** går det 
 
 ### Kristallisering
 
-Om man löser mycket socker i varmt vatten och sedan låter lösningen svalna, kan det lösta sockret inte längre få plats i vattnet. Då kommer sockret ut ur lösningen igen och bildar små, fasta *kristaller*. Det kallas *kristallisering*. Så gör man till exempel kristallsocker på ett snöre – "rock candy".
+Om man löser mycket socker i varmt vatten och sedan låter lösningen svalna, kan det lösta sockret inte längre få plats i vattnet. Då kommer sockret ut ur lösningen igen och bildar små, fasta *kristaller*. Det kallas *kristallisering*. Du har säkert sett det hemma: honung som har stått länge blir grynig och fast. Det är sockret i honungen som har kristalliserats. Kandisocker görs på samma sätt.
 
 ::: fördjupning Gaser löser sig tvärtom
 Med gaser är det tvärtom – de löser sig bättre i kallt vatten. I varmt vatten rör sig gasmolekylerna snabbare och har lättare att ta sig ut ur vätskan. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
