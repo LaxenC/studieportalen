@@ -145,7 +145,11 @@ Portal.uppgifter([
       { fraga: "Vilket av följande är ett tecken på att ett nytt ämne har bildats?",
         alt: [ { t: "Färgen ändras och det blir varmt", s: "ratt", f: "färgändring och värme är vanliga tecken på en kemisk reaktion." },
                { t: "Ämnet blir mindre", s: "fel", f: "om något blir mindre kan det bara ha delats. Leta efter gas, färg, värme eller ljus." },
-               { t: "Ämnet byter form från fast till flytande", s: "fel", f: "smältning är en fysikalisk förändring – det är samma ämne kvar." } ] }
+               { t: "Ämnet byter form från fast till flytande", s: "fel", f: "smältning är en fysikalisk förändring – det är samma ämne kvar." } ] },
+      { fraga: "Omar låter ett glas med sockervatten och ett glas där en brustablett har fräst stå tills vattnet har avdunstat. Vad finns kvar i glasen?",
+        alt: [ { t: "Socker finns kvar, men inte brustabletten", s: "ratt", f: "sockret har bara löst sig och finns kvar. Brustablettens ämnen har reagerat och blivit nya ämnen." },
+               { t: "Både socker och brustablett finns kvar", s: "fel", f: "brustabletten har reagerat. En del har blivit koldioxid som har försvunnit ut i luften." },
+               { t: "Ingenting finns kvar i något av glasen", s: "fel", f: "sockret avdunstar inte. Det finns kvar när vattnet är borta." } ] }
     ] },
 
   { id: "eg-brus-forklara", kapitel: "egenskaper", avsnitt: ["forandring"], titel: "Förklara: fysikalisk eller kemisk",
@@ -153,7 +157,7 @@ Portal.uppgifter([
     varianter: [
       { fraga: "Socker löser sig i vatten. En brustablett fräser i vatten. Förklara vilken som är en fysikalisk och vilken som är en kemisk förändring.",
         begrepp: ["fysikalisk", "kemisk", "nytt ämne"],
-        modell: "När socker löser sig finns sockret kvar – teet blir sött. Det är samma ämne, så det är en **fysikalisk** förändring. När brustabletten fräser bildas bubblor av en gas som inte fanns innan. Ett **nytt ämne** bildas, och **därför** är det en **kemisk** förändring." }
+        modell: "När socker löser sig finns sockret kvar – teet blir sött. Det är samma ämne, så det är en **fysikalisk** förändring. När brustabletten fräser reagerar ämnena i den och det bildas bubblor av koldioxid, en gas som inte fanns innan. Ett **nytt ämne** bildas, och **därför** är det en **kemisk** förändring." }
     ] },
 
   /* ---------- Kemisk reaktion ---------- */
