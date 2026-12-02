@@ -28,7 +28,7 @@ I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit el
 
 Det finns flera sorters blandningar. Här är de vanligaste – de beskrivs var för sig längre ner:
 
-- **[Lösning](#/kemi/blandningar-separation/las/blandningar/losning)** – ett ämne har löst sig i ett annat, till exempel saltvatten.
+- **[Lösning](#/kemi/blandningar-separation/las/blandningar/losning)** – en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat, till exempel salt i vatten.
 - **[Suspension](#/kemi/blandningar-separation/las/blandningar/suspension)** – små korn av ett fast ämne i en vätska, till exempel lerigt vatten.
 - **[Emulsion](#/kemi/blandningar-separation/las/blandningar/suspension)** – små droppar av en vätska i en annan vätska, till exempel mjölk.
 - **[Legering](#/kemi/blandningar-separation/las/blandningar/legering)** – en blandning av metaller, till exempel stål.
@@ -53,7 +53,7 @@ En blandning går att *separera* – dela upp i de ämnen den består av. Det l�
 
 När du rör ner socker i te försvinner sockret. Men det är inte borta – teet smakar sött. Sockret har *löst sig* i teet.
 
-En *lösning* är en blandning där ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Det ämne som det löser sig i kallas *lösningsmedel*.
+En *lösning* är en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Det ämne som det löser sig i kallas *lösningsmedel*.
 
 - I sockervatten är socker det lösta ämnet och vatten lösningsmedlet.
 - I saltvatten är salt det lösta ämnet och vatten lösningsmedlet.
@@ -74,7 +74,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 | vätska | vätska | saft i vatten |
 
 > **Begrepp**
-> **lösning** – blandning där ett ämne har löst sig i ett annat. Den är genomskinlig
+> **lösning** – blandning där man inte kan se delarna, eftersom ett ämne har löst sig i ett annat
 > **löst ämne** – det ämne som löser sig, till exempel socker
 > **lösningsmedel** – det ämne som något löser sig i, till exempel vatten
 
