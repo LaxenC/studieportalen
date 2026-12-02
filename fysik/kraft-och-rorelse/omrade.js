@@ -26,5 +26,9 @@ Portal.omrade({
       text: "Vad håller månen kvar runt jorden – och vad faller fortast?" },
     { id: "arbete", namn: "Arbete och effekt", farg: "red", bild: '<div class="art"><img src="fysik/kraft-och-rorelse/bilder/kort-arbete.svg?v=1" alt="" style="height:96px;width:auto"></div>',
       text: "Hur kan en hävstång göra det lättare att lyfta något tungt?" }
+  ],
+  aktiviteter: [
+    { id: "rita-krafter", namn: "Rita krafterna", fil: "aktiviteter/rita-krafter.html", arskurs: [7],
+      text: "Vilka krafter verkar när lådan står still – och när den dras fram? Rita pilarna och jämför med facit." }
   ]
 });

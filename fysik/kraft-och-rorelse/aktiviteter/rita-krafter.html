@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rita krafterna</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{
+  --bg:#eef3fb; --panel:#ffffff; --ink:#152238; --muted:#4f5d75; --line:#d5deeb;
+  --accent:#2563eb; --accent-ink:#ffffff; --accent-soft:#dbe7ff;
+  --green-bg:#e8f7ec; --green-bd:#a9dfb8; --green:#2f9e57;
+  --yellow-bg:#fff6dd; --yellow-bd:#f2d78a;
+  --purple-bg:#f0ebfd; --purple-bd:#c9b8f5; --purple:#6d48d6;
+  --scen:#f8fafc; --golv:#adb5bd;
+  --font:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1626; --panel:#18223a; --ink:#e8edf7; --muted:#a6b1c6; --line:#2c3a58;
+  --accent:#5b8cff; --accent-ink:#0f1626; --accent-soft:#233a6b;
+  --green-bg:#16301f; --green-bd:#2f6b44; --green:#5fd38a;
+  --yellow-bg:#33290f; --yellow-bd:#6f5a1c;
+  --purple-bg:#251d45; --purple-bd:#4f3e94; --purple:#a88cff;
+  --scen:#f8fafc; --golv:#adb5bd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1626; --panel:#18223a; --ink:#e8edf7; --muted:#a6b1c6; --line:#2c3a58;
+  --accent:#5b8cff; --accent-ink:#0f1626; --accent-soft:#233a6b;
+  --green-bg:#16301f; --green-bd:#2f6b44; --green:#5fd38a;
+  --yellow-bg:#33290f; --yellow-bd:#6f5a1c;
+  --purple-bg:#251d45; --purple-bd:#4f3e94; --purple:#a88cff; color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 16px 48px;display:grid;gap:18px}
+header h1{margin:0;font-weight:900;font-size:clamp(1.8rem,4.5vw,2.5rem);line-height:1.1}
+header p{margin:6px 0 0;color:var(--muted);font-size:1.08rem;max-width:68ch}
+.eyebrow{margin:0 0 4px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--muted)}
+.panel{background:var(--panel);border-radius:16px;padding:18px;display:grid;gap:14px;min-width:0}
+h2{margin:0;font-weight:900;font-size:1.35rem}
+h3{margin:0;font-weight:900;font-size:1.08rem}
+p{margin:0}
+.val{display:flex;gap:6px;flex-wrap:wrap}
+.val button{font:inherit;font-weight:800;padding:6px 14px;border-radius:999px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.val button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.krafter button{display:inline-flex;align-items:center;gap:6px}
+.krafter button i{width:22px;height:6px;border-radius:3px;display:inline-block}
+.btn{font:inherit;font-weight:900;padding:8px 16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.btn.sec{background:var(--panel);color:var(--accent);border:2px solid var(--accent)}
+.kraftbar{position:sticky;top:0;z-index:5;background:var(--panel);padding:8px 0;margin:-8px 0}
+.uppdrag{border-radius:14px;padding:12px 14px;background:var(--yellow-bg);border:2px solid var(--yellow-bd)}
+.uppdrag ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:2px}
+.tva{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.tva{grid-template-columns:1fr}.krafter button{padding:4px 10px;font-size:.9rem}}
+.ruta{display:grid;gap:8px;min-width:0}
+.ruta canvas{display:block;width:100%;height:auto;border-radius:14px;background:var(--scen);touch-action:none;cursor:crosshair;border:2px solid var(--line)}
+.ruta .rad{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ruta .rad .btn{padding:6px 14px;font-size:.92rem}
+.fraga{font-weight:800}
+.facit{border-radius:12px;padding:10px 12px;background:var(--green-bg);border:1px solid var(--green-bd);font-size:.95rem}
+.fragor{border-radius:14px;padding:14px;background:var(--purple-bg);border:2px solid var(--purple-bd);display:grid;gap:10px}
+.fragor h3{color:var(--purple)}
+.fragor ol{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.fragor summary{cursor:pointer;font-weight:800;color:var(--purple)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Fysik · Kraft och rörelse</p>
+    <h1>Rita krafterna</h1>
+    <p>Vilka krafter verkar på kroppen när den står still – och när den rör sig? Rita ut krafterna som pilar och jämför sedan med facit.</p>
+  </header>
+
+  <section class="panel">
+    <div class="val" id="scener" role="group" aria-label="Välj situation"></div>
+    <div class="uppdrag">
+      <b>Så här gör du</b>
+      <ol>
+        <li>Välj en kraft här nedanför.</li>
+        <li>Dra en pil från kroppen åt det håll kraften verkar. <b>Längden</b> visar hur stor kraften är.</li>
+        <li>Tryck på en pil om du vill ta bort den.</li>
+        <li>Rita båda bilderna. Tryck sedan på <b>Visa facit</b>. Facit visas som streckade pilar.</li>
+      </ol>
+    </div>
+    <div class="kraftbar">
+      <p style="font-weight:800;margin-bottom:6px">Välj kraft:</p>
+      <div class="val krafter" id="krafter" role="group" aria-label="Välj kraft"></div>
+    </div>
+    <div class="tva" id="rutor"></div>
+    <div class="rad" style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn" id="facitknapp">Visa facit</button>
+      <button type="button" class="btn sec" id="paus">Pausa rörelsen</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="fragor">
+      <h3>Fundera och diskutera</h3>
+      <ol id="fragor"></ol>
+    </div>
+  </section>
+</div>
+
+<script>
+const KRAFTER = {
+  tyngd:  { namn: "Tyngdkraft",   farg: "#e03131" },
+  mot:    { namn: "Motkraft",     farg: "#2f9e44" },
+  drag:   { namn: "Dragkraft",    farg: "#1971c2" },
+  frik:   { namn: "Friktion",     farg: "#e8590c" },
+  luft:   { namn: "Luftmotstånd", farg: "#7048e8" }
+};
+const W = 400, H = 380;
+
+/* ---------- ritfunktioner för scenerna ---------- */
+function rect(c, x, y, w, h, fill, stroke) { c.fillStyle = fill; c.fillRect(x, y, w, h); if (stroke) { c.strokeStyle = stroke; c.lineWidth = 2; c.strokeRect(x, y, w, h); } }
+function golv(c, y, skift) {
+  rect(c, 0, y, W, H - y, "#dee2e6");
+  c.strokeStyle = "#868e96"; c.lineWidth = 3; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke();
+  c.strokeStyle = "#adb5bd"; c.lineWidth = 2;
+  for (let x = -40 + ((-skift % 40) + 40) % 40; x < W + 40; x += 40) { c.beginPath(); c.moveTo(x, y + 4); c.lineTo(x - 18, y + 26); c.stroke(); }
+}
+function lada(c) {
+  rect(c, 140, 190, 120, 90, "#d9a066", "#8c5a2b");
+  c.strokeStyle = "#a9743f"; c.lineWidth = 2;
+  c.beginPath(); c.moveTo(140, 220); c.lineTo(260, 220); c.moveTo(140, 250); c.lineTo(260, 250); c.stroke();
+}
+function gubbe(c, x, y, s, armar) {   // y = höfter
+  c.strokeStyle = "#343a40"; c.lineWidth = 5; c.lineCap = "round";
+  c.beginPath();
+  c.moveTo(x, y); c.lineTo(x, y - 55 * s);                       // kropp
+  c.moveTo(x, y); c.lineTo(x - 18 * s, y + 48 * s);              // ben
+  c.moveTo(x, y); c.lineTo(x + 18 * s, y + 48 * s);
+  if (armar === "upp") { c.moveTo(x, y - 45 * s); c.lineTo(x - 30 * s, y - 85 * s); c.moveTo(x, y - 45 * s); c.lineTo(x + 30 * s, y - 85 * s); }
+  else { c.moveTo(x, y - 45 * s); c.lineTo(x - 22 * s, y - 5 * s); c.moveTo(x, y - 45 * s); c.lineTo(x + 22 * s, y - 5 * s); }
+  c.stroke();
+  c.fillStyle = "#ffd8a8"; c.strokeStyle = "#343a40"; c.lineWidth = 3;
+  c.beginPath(); c.arc(x, y - 70 * s, 14 * s, 0, 7); c.fill(); c.stroke();
+  c.fillStyle = "#4dabf7"; c.beginPath(); c.arc(x, y - 74 * s, 14 * s, Math.PI, 0); c.fill();  // hjälm
+}
+function moln(c, x, y, s) {
+  c.fillStyle = "#ffffff";
+  [[0, 0, 22], [24, -8, 26], [50, 0, 20], [24, 8, 22]].forEach(([dx, dy, r]) => { c.beginPath(); c.arc(x + dx * s, y + dy * s, r * s, 0, 7); c.fill(); });
+}
+
+/* ---------- scenerna ---------- */
+const SCENER = [
+  { id: "lada", namn: "📦 Lådan",
+    rutor: [
+      { titel: "Lådan står still på golvet.", anim: false,
+        rita(c) { rect(c, 0, 0, W, H, "#f1f3f5"); golv(c, 280, 0); lada(c); },
+        facit: [["tyngd", 200, 235, 0, 80], ["mot", 200, 235, 0, -80]],
+        text: "<b>Tyngdkraften</b> drar lådan nedåt. Golvet trycker tillbaka uppåt med en lika stor <b>motkraft</b>. Krafterna är lika stora och åt motsatt håll, så de tar ut varandra. <b>Därför</b> står lådan still." },
+      { titel: "Lådan dras med jämn fart åt höger.", anim: true,
+        rita(c, t) {
+          rect(c, 0, 0, W, H, "#f1f3f5"); golv(c, 280, t * 70); lada(c);
+          c.strokeStyle = "#8c6d3f"; c.lineWidth = 4; c.beginPath(); c.moveTo(260, 235); c.lineTo(392, 235); c.stroke();
+          c.fillStyle = "#ffd8a8"; c.strokeStyle = "#343a40"; c.lineWidth = 2; c.beginPath(); c.ellipse(388, 235, 12, 10, 0, 0, 7); c.fill(); c.stroke();
+          c.fillStyle = "#868e96"; c.font = "bold 15px Nunito, sans-serif"; c.textAlign = "left"; c.fillText("rörelse →", 16, 40);
+        },
+        facit: [["tyngd", 200, 235, 0, 80], ["mot", 200, 235, 0, -80], ["drag", 260, 235, 80, 0], ["frik", 200, 280, -60, 0]],
+        text: "Tyngdkraften och motkraften tar fortfarande ut varandra. Repet drar lådan framåt med en <b>dragkraft</b>, och <b>friktionen</b> mot golvet bromsar bakåt. Lådan rör sig med <b>jämn fart</b>, alltså är dragkraften och friktionen <b>lika stora</b>. Om dragkraften vore större skulle lådan öka farten." }
+    ],
+    fragor: [
+      ["Vilka krafter finns i båda bilderna?", "Tyngdkraften och motkraften. De är lika stora i båda bilderna."],
+      ["Lådan rör sig – varför är ändå dragkraften och friktionen lika stora?", "Lådan har jämn fart. När krafterna tar ut varandra ändras inte farten. Det behövs ingen extra kraft för att hålla igång en jämn rörelse."],
+      ["Hur skulle pilarna se ut om lådan ökade farten?", "Dragkraftens pil skulle vara längre än friktionens."]
+    ] },
+  { id: "hoppare", namn: "🪂 Fallskärmshopparen",
+    rutor: [
+      { titel: "Hopparen står still på marken.", anim: false,
+        rita(c) {
+          rect(c, 0, 0, W, H, "#e7f5ff"); moln(c, 60, 70, 1); moln(c, 280, 110, .8);
+          rect(c, 0, 300, W, H - 300, "#8ce99a"); c.strokeStyle = "#2f9e44"; c.lineWidth = 3; c.beginPath(); c.moveTo(0, 300); c.lineTo(W, 300); c.stroke();
+          rect(c, 214, 195, 18, 40, "#e8590c", "#a33f05");   // packad skärm
+          gubbe(c, 200, 252, 1, "ner");
+        },
+        facit: [["tyngd", 200, 215, 0, 80], ["mot", 200, 215, 0, -80]],
+        text: "<b>Tyngdkraften</b> drar hopparen nedåt. Marken trycker tillbaka uppåt med en lika stor <b>motkraft</b>. Krafterna tar ut varandra, och hopparen står still." },
+      { titel: "Skärmen är utfälld. Hopparen faller med jämn fart.", anim: true,
+        rita(c, t) {
+          rect(c, 0, 0, W, H, "#d0ebff");
+          [[40, 0, 1], [270, 130, .9], [300, 290, .7], [70, 400, .8]].forEach(([x, b, sk]) => moln(c, x, ((b - t * 90) % 520 + 520) % 520 - 70, sk));
+          // skärm
+          c.fillStyle = "#ff922b"; c.strokeStyle = "#d9480f"; c.lineWidth = 3;
+          c.beginPath(); c.moveTo(105, 125); c.quadraticCurveTo(200, 20, 295, 125); c.quadraticCurveTo(200, 100, 105, 125); c.fill(); c.stroke();
+          c.strokeStyle = "#495057"; c.lineWidth = 1.5;
+          c.beginPath(); c.moveTo(108, 124); c.lineTo(192, 218); c.moveTo(160, 108); c.lineTo(196, 218); c.moveTo(240, 108); c.lineTo(204, 218); c.moveTo(292, 124); c.lineTo(208, 218); c.stroke();
+          gubbe(c, 200, 285, 1, "upp");
+          c.fillStyle = "#868e96"; c.font = "bold 15px Nunito, sans-serif"; c.textAlign = "left"; c.fillText("rörelse ↓", 16, 360);
+        },
+        facit: [["tyngd", 200, 250, 0, 90], ["luft", 200, 75, 0, -90]],
+        text: "<b>Tyngdkraften</b> drar hopparen nedåt. Luften bromsar skärmen med ett <b>luftmotstånd</b> uppåt. Hopparen faller med <b>jämn fart</b>, alltså är krafterna <b>lika stora</b>. Hopparen rör sig ändå – det behövs ingen kraft för att hålla igång en jämn rörelse." }
+    ],
+    fragor: [
+      ["I båda bilderna tar krafterna ut varandra. Ändå rör sig hopparen i den ena. Hur går det ihop?", "När krafterna tar ut varandra ändras inte rörelsen. Står kroppen still fortsätter den stå still, och faller den med jämn fart fortsätter den med jämn fart."],
+      ["Hur ser pilarna ut precis efter att hopparen har hoppat ur flygplanet, innan skärmen är utfälld?", "Tyngdkraften är större än luftmotståndet. Därför ökar farten."],
+      ["Varför faller hopparen långsammare när skärmen fälls ut?", "Skärmen har en stor yta och får ett mycket större luftmotstånd. Då bromsas hopparen tills luftmotståndet är lika stort som tyngdkraften."]
+    ] }
+];
+
+/* ---------- tillstånd ---------- */
+let scen = SCENER[0], vald = "tyngd", visaFacit = false, pausad = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pilar = {};          // pilar[scenId][rutIndex] = [{k,x,y,dx,dy}]
+const rutObj = [];
+let t0 = performance.now(), tPaus = 0;
+
+function pil(c, k, x, y, dx, dy, streckad) {
+  const f = KRAFTER[k].farg, L = Math.hypot(dx, dy); if (L < 1) return;
+  const ux = dx / L, uy = dy / L, h = 13;
+  c.save(); c.strokeStyle = f; c.fillStyle = f; c.lineWidth = 5; c.lineCap = "round";
+  if (streckad) { c.setLineDash([8, 7]); c.globalAlpha = .9; }
+  c.beginPath(); c.moveTo(x, y); c.lineTo(x + dx - ux * h, y + dy - uy * h); c.stroke(); c.setLineDash([]);
+  c.beginPath(); c.moveTo(x + dx, y + dy); c.lineTo(x + dx - ux * h * 1.6 - uy * h * .8, y + dy - uy * h * 1.6 + ux * h * .8); c.lineTo(x + dx - ux * h * 1.6 + uy * h * .8, y + dy - uy * h * 1.6 - ux * h * .8); c.closePath(); c.fill();
+  c.beginPath(); c.arc(x, y, 4, 0, 7); c.fill();
+  if (streckad) { c.restore(); return; }   // facit utan text – färgen visar kraften
+  // etikett
+  c.font = "bold 14px Nunito, sans-serif"; const txt = KRAFTER[k].namn;
+  const tw = c.measureText(txt).width;
+  let lx = x + dx + ux * 12 + (Math.abs(ux) < .3 ? 10 : 0), ly = y + dy + uy * 16 + 5;
+  c.textAlign = ux < -.3 ? "right" : "left";
+  if (c.textAlign === "left" && lx + tw > W - 4) lx = W - 4 - tw;
+  if (c.textAlign === "right" && lx - tw < 4) { c.textAlign = "left"; lx = 4; }
+  ly = Math.max(16, Math.min(H - 6, ly));
+  c.lineWidth = 4; c.lineJoin = "round"; c.strokeStyle = "rgba(255,255,255,.9)"; c.strokeText(txt, lx, ly); c.fillText(txt, lx, ly);
+  c.restore();
+}
+
+function byggRutor() {
+  const box = document.getElementById("rutor"); box.innerHTML = ""; rutObj.length = 0;
+  pilar[scen.id] = pilar[scen.id] || scen.rutor.map(() => []);
+  scen.rutor.forEach((r, i) => {
+    const d = document.createElement("div"); d.className = "ruta";
+    d.innerHTML = `<p class="fraga">${i + 1}. ${r.titel}</p>
+      <canvas width="${W * 2}" height="${H * 2}" aria-label="${r.titel} Rita krafterna som pilar."></canvas>
+      <div class="rad"><button type="button" class="btn sec" data-a="angra">↶ Ångra</button><button type="button" class="btn sec" data-a="rensa">Rensa</button></div>
+      <div class="facit" hidden>${r.text}</div>`;
+    box.appendChild(d);
+    const cv = d.querySelector("canvas"), c = cv.getContext("2d"); c.scale(2, 2);
+    const o = { r, i, cv, c, drag: null, facitEl: d.querySelector(".facit") };
+    rutObj.push(o);
+    d.querySelector('[data-a="angra"]').onclick = () => { pilar[scen.id][i].pop(); rita(o); };
+    d.querySelector('[data-a="rensa"]').onclick = () => { pilar[scen.id][i] = []; rita(o); };
+    const pos = e => { const b = cv.getBoundingClientRect(); return [(e.clientX - b.left) * W / b.width, (e.clientY - b.top) * H / b.height]; };
+    cv.addEventListener("pointerdown", e => { cv.setPointerCapture(e.pointerId); const [x, y] = pos(e); o.drag = { x, y, dx: 0, dy: 0 }; rita(o); });
+    cv.addEventListener("pointermove", e => { if (!o.drag) return; const [x, y] = pos(e); let dx = x - o.drag.x, dy = y - o.drag.y;
+      const L = Math.hypot(dx, dy), a = Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) * Math.PI / 4, Ls = Math.round(L / 10) * 10;
+      o.drag.dx = Math.round(Math.cos(a) * Ls); o.drag.dy = Math.round(Math.sin(a) * Ls); rita(o); });
+    const slut = () => { if (!o.drag) return; const g = o.drag; o.drag = null;
+      const lista = pilar[scen.id][i];
+      if (Math.hypot(g.dx, g.dy) >= 20) lista.push({ k: vald, x: g.x, y: g.y, dx: g.dx, dy: g.dy });
+      else { // tryck: ta bort närmaste pil
+        let bast = -1, bd = 18;
+        lista.forEach((p, j) => { const L2 = p.dx * p.dx + p.dy * p.dy; let u = ((g.x - p.x) * p.dx + (g.y - p.y) * p.dy) / L2; u = Math.max(0, Math.min(1, u));
+          const dd = Math.hypot(p.x + u * p.dx - g.x, p.y + u * p.dy - g.y); if (dd < bd) { bd = dd; bast = j; } });
+        if (bast >= 0) lista.splice(bast, 1);
+      }
+      rita(o); };
+    cv.addEventListener("pointerup", slut); cv.addEventListener("pointercancel", () => { o.drag = null; rita(o); });
+    o.facitEl.hidden = !visaFacit;
+    rita(o);
+  });
+  document.getElementById("fragor").innerHTML = scen.fragor.map(([q, a]) => `<li>${q}<details><summary>Visa svar</summary>${a}</details></li>`).join("");
+}
+
+function tid() { return pausad ? tPaus : (performance.now() - t0) / 1000; }
+function rita(o) {
+  const c = o.c; c.clearRect(0, 0, W, H);
+  o.r.rita(c, o.r.anim ? tid() : 0);
+  if (visaFacit) o.r.facit.forEach(([k, x, y, dx, dy]) => pil(c, k, x, y, dx, dy, true));
+  pilar[scen.id][o.i].forEach(p => pil(c, p.k, p.x, p.y, p.dx, p.dy, false));
+  if (o.drag && Math.hypot(o.drag.dx, o.drag.dy) >= 10) pil(c, vald, o.drag.x, o.drag.y, o.drag.dx, o.drag.dy, false);
+}
+function loop() { rutObj.forEach(o => { if (o.r.anim) rita(o); }); requestAnimationFrame(loop); }
+
+/* ---------- knappar ---------- */
+const sk = document.getElementById("scener");
+SCENER.forEach(s => { const b = document.createElement("button"); b.type = "button"; b.textContent = s.namn; b.setAttribute("aria-pressed", s === scen);
+  b.onclick = () => { scen = s; visaFacit = false; uppdFacitKnapp(); [...sk.children].forEach(x => x.setAttribute("aria-pressed", x === b)); byggRutor(); }; sk.appendChild(b); });
+const kk = document.getElementById("krafter");
+Object.entries(KRAFTER).forEach(([k, v]) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = `<i style="background:${v.farg}"></i>${v.namn}`; b.setAttribute("aria-pressed", k === vald);
+  b.onclick = () => { vald = k; [...kk.children].forEach(x => x.setAttribute("aria-pressed", x === b)); }; kk.appendChild(b); });
+function uppdFacitKnapp() { document.getElementById("facitknapp").textContent = visaFacit ? "Dölj facit" : "Visa facit"; }
+document.getElementById("facitknapp").onclick = () => { visaFacit = !visaFacit; uppdFacitKnapp(); rutObj.forEach(o => { o.facitEl.hidden = !visaFacit; rita(o); }); };
+const pk = document.getElementById("paus");
+function uppdPaus() { pk.textContent = pausad ? "Spela rörelsen" : "Pausa rörelsen"; }
+pk.onclick = () => { if (pausad) { t0 = performance.now() - tPaus * 1000; pausad = false; } else { tPaus = tid(); pausad = true; } uppdPaus(); };
+uppdPaus();
+byggRutor(); loop();
+</script>
+</body>
+</html>
