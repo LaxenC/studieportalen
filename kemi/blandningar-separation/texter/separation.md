@@ -88,7 +88,7 @@ Ett filter kan bara hålla kvar *korn*. Ett ämne som har *löst sig* är uppdel
 
 Låter du ett glas med lerigt vatten stå en stund, händer något. Leran sjunker sakta till botten, och vattnet ovanför blir klarare. Det kallas *sedimentering*. Det som har lagt sig på botten kallas *bottensats*.
 
-Leran sjunker **eftersom** den har högre *densitet* än vattnet. Tunga korn sjunker, och lätta saker flyter upp. Det tar olika lång tid – sand sjunker på några sekunder, men fin lera kan ta flera timmar.
+Leran sjunker **eftersom** den har högre *densitet* än vattnet. Korn med högre densitet än vätskan sjunker, och saker med lägre densitet flyter upp. Det tar olika lång tid – sand sjunker på några sekunder, men fin lera kan ta flera timmar.
 
 När leran har sjunkit kan du försiktigt hälla av det klara vattnet ovanför. Det kallas att *dekantera*. Bottensatsen blir kvar i glaset.
 
@@ -107,7 +107,7 @@ En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av 
 :::
 
 > **Begrepp**
-> **sedimentering** – tunga korn sjunker till botten när en blandning får stå
+> **sedimentering** – korn med högre densitet än vätskan sjunker till botten när en blandning får stå
 > **bottensats** – det som har lagt sig på botten
 > **dekantera** – hälla av vätskan försiktigt så att bottensatsen blir kvar
 
@@ -118,7 +118,7 @@ En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av 
 > **Därför** kan man hälla av klart vatten utan att leran följer med.
 
 > **Viktigt att komma ihåg**
-> - {#sedimentering} Vid *sedimentering* sjunker tunga korn till botten när blandningen får stå.
+> - {#sedimentering} Vid *sedimentering* sjunker korn med högre densitet än vätskan till botten när blandningen får stå.
 > - {#dekantera} När man *dekanterar* häller man av vätskan så att bottensatsen blir kvar.
 
 ## Indunstning och destillation {#destillation}

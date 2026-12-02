@@ -101,7 +101,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Sedimentering och dekantering](bilder/sedimentera-dekantera.svg)",
         fraga: "Varför sjunker leran till botten när glaset får stå?",
-        alt: [ { t: "Leran har högre densitet än vattnet", s: "ratt", f: "tunga korn sjunker – det kallas sedimentering." },
+        alt: [ { t: "Leran har högre densitet än vattnet", s: "ratt", f: "korn med högre densitet än vätskan sjunker – det kallas sedimentering." },
                { t: "Leran löser sig i vattnet", s: "fel", f: "om leran hade löst sig hade den stannat kvar i vattnet. Den sjunker för att den har högre densitet." },
                { t: "Vattnet avdunstar", s: "fel", f: "vattnet är kvar. Leran sjunker för att den har högre densitet än vattnet." } ] },
       { fraga: "Omar låter lerigt vatten stå en stund och häller sedan försiktigt av vattnet. Vad kallas det han gör när han häller av?",
