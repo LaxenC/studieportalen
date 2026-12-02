@@ -125,7 +125,7 @@ En *centrifug* snurrar så fort att kornen pressas utåt mycket hårdare än av 
 
 Ett ämne som har löst sig går inte att filtrera bort. Då kan man i stället utnyttja att ämnena har olika *kokpunkt*.
 
-**Indunstning.** Värmer man saltvatten kokar vattnet bort, men saltet har mycket högre kokpunkt och blir kvar. Det kallas *indunstning*. Så har man i flera tusen år fått salt ur havsvatten.
+**Indunstning.** Värmer man saltvatten kokar vattnet bort, men saltet har mycket högre kokpunkt och blir kvar. När allt vatten har kokat bort är vattnet borta – det har försvunnit ut i luften som vattenånga. Kvar i kärlet finns bara saltet. Det kallas *indunstning*. Så har man i flera tusen år fått salt ur havsvatten.
 
 **Destillation.** Vid indunstning försvinner vattnet ut i luften. Vill man ta vara på vattnet också använder man *destillation*. Vattenångan leds genom ett kylt rör, där den *kondenserar* till vatten igen. Det rena vattnet kallas *destillerat vatten*.
 
@@ -146,7 +146,7 @@ Destillation fungerar också för att skilja två vätskor med olika kokpunkt. A
 > Ångan kyls ner och blir vatten igen. **Därför** får man rent vatten genom *destillation*.
 
 > **Viktigt att komma ihåg**
-> - {#indunstning} Vid *indunstning* kokar vätskan bort och det lösta ämnet blir kvar, till exempel salt ur saltvatten.
+> - {#indunstning} Vid *indunstning* kokar vattnet bort ut i luften och bara det lösta ämnet blir kvar, till exempel salt.
 > - {#destillering} Vid *destillation* kokar vätskan bort och kyls till vätska igen, så att man får tillbaka vätskan.
 
 ## Kromatografi {#kromatografi}
