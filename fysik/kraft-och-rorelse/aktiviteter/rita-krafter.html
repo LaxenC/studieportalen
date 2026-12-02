@@ -49,10 +49,13 @@ p{margin:0}
 .kraftbar{position:sticky;top:0;z-index:5;background:var(--panel);padding:8px 0;margin:-8px 0}
 .uppdrag{border-radius:14px;padding:12px 14px;background:var(--yellow-bg);border:2px solid var(--yellow-bd)}
 .uppdrag ol{margin:6px 0 0;padding-left:1.3em;display:grid;gap:2px}
-.tva{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tva{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 @media (max-width:760px){.tva{grid-template-columns:1fr}.krafter button{padding:4px 10px;font-size:.9rem}}
 .ruta{display:grid;gap:8px;min-width:0}
-.ruta canvas{display:block;width:100%;height:auto;border-radius:14px;background:var(--scen);touch-action:none;cursor:crosshair;border:2px solid var(--line)}
+.film{position:relative}
+.film canvas{display:block;width:100%;height:auto;border-radius:14px;border:2px solid var(--line)}
+.film span{position:absolute;left:10px;top:8px;font-weight:800;font-size:.85rem;background:rgba(255,255,255,.85);color:#152238;border-radius:999px;padding:1px 10px}
+.ruta canvas.rit{display:block;width:100%;height:auto;border-radius:14px;background:var(--scen);touch-action:none;cursor:crosshair;border:2px solid var(--line)}
 .ruta .rad{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ruta .rad .btn{padding:6px 14px;font-size:.92rem}
 .fraga{font-weight:800}
@@ -78,7 +81,7 @@ button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outli
       <b>Så här gör du</b>
       <ol>
         <li>Välj en kraft här nedanför.</li>
-        <li>Dra en pil från kroppen åt det håll kraften verkar. <b>Längden</b> visar hur stor kraften är.</li>
+        <li>Titta på filmen som visar rörelsen. Dra sedan en pil från kroppen åt det håll kraften verkar. <b>Längden</b> visar hur stor kraften är.</li>
         <li>Tryck på en pil om du vill ta bort den.</li>
         <li>Rita båda bilderna. Tryck sedan på <b>Visa facit</b>. Facit visas som streckade pilar.</li>
       </ol>
@@ -90,7 +93,7 @@ button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outli
     <div class="tva" id="rutor"></div>
     <div class="rad" style="display:flex;gap:8px;flex-wrap:wrap">
       <button type="button" class="btn" id="facitknapp">Visa facit</button>
-      <button type="button" class="btn sec" id="paus">Pausa rörelsen</button>
+      <button type="button" class="btn sec" id="paus">Pausa filmen</button>
     </div>
   </section>
 
@@ -143,17 +146,45 @@ function moln(c, x, y, s) {
   [[0, 0, 22], [24, -8, 26], [50, 0, 20], [24, 8, 22]].forEach(([dx, dy, r]) => { c.beginPath(); c.arc(x + dx * s, y + dy * s, r * s, 0, 7); c.fill(); });
 }
 
+/* ---------- filmerna (visar den verkliga rörelsen) ---------- */
+const FW = 400, FH = 170;
+function filmLada(c, t) {
+  rect(c, 0, 0, FW, FH, "#f1f3f5"); golvF(c, 135);
+  const x = ((t * 70) % (FW + 200)) - 130;
+  c.save(); c.translate(x, 135); c.scale(.5, .5); c.translate(-140, -280); lada(c);
+  c.strokeStyle = "#8c6d3f"; c.lineWidth = 6; c.beginPath(); c.moveTo(260, 235); c.lineTo(380, 235); c.stroke();
+  c.fillStyle = "#ffd8a8"; c.strokeStyle = "#343a40"; c.lineWidth = 3; c.beginPath(); c.ellipse(388, 235, 14, 12, 0, 0, 7); c.fill(); c.stroke();
+  c.restore();
+}
+function golvF(c, y) {
+  c.fillStyle = "#dee2e6"; c.fillRect(0, y, FW, FH - y);
+  c.strokeStyle = "#868e96"; c.lineWidth = 3; c.beginPath(); c.moveTo(0, y); c.lineTo(FW, y); c.stroke();
+  c.strokeStyle = "#adb5bd"; c.lineWidth = 2; for (let x = 0; x < FW + 30; x += 30) { c.beginPath(); c.moveTo(x, y + 4); c.lineTo(x - 14, y + 22); c.stroke(); }
+}
+function filmHoppare(c, t) {
+  rect(c, 0, 0, FW, FH, "#d0ebff"); moln(c, 40, 40, .7); moln(c, 300, 120, .6); moln(c, 150, 150, .5);
+  const y = ((t * 45) % (FH + 170)) - 150;
+  c.save(); c.translate(200, y); c.scale(.42, .42); c.translate(-200, -20); hoppareSkarm(c); c.restore();
+}
+function hoppareSkarm(c) {
+  c.fillStyle = "#ff922b"; c.strokeStyle = "#d9480f"; c.lineWidth = 3;
+  c.beginPath(); c.moveTo(105, 125); c.quadraticCurveTo(200, 20, 295, 125); c.quadraticCurveTo(200, 100, 105, 125); c.fill(); c.stroke();
+  c.strokeStyle = "#495057"; c.lineWidth = 1.5;
+  c.beginPath(); c.moveTo(108, 124); c.lineTo(192, 218); c.moveTo(160, 108); c.lineTo(196, 218); c.moveTo(240, 108); c.lineTo(204, 218); c.moveTo(292, 124); c.lineTo(208, 218); c.stroke();
+  gubbe(c, 200, 285, 1, "upp");
+}
+
 /* ---------- scenerna ---------- */
 const SCENER = [
   { id: "lada", namn: "📦 Lådan",
     rutor: [
-      { titel: "Lådan står still på golvet.", anim: false,
+      { titel: "Lådan står still på golvet.",
         rita(c) { rect(c, 0, 0, W, H, "#f1f3f5"); golv(c, 280, 0); lada(c); },
         facit: [["tyngd", 200, 235, 0, 80], ["mot", 200, 235, 0, -80]],
         text: "<b>Tyngdkraften</b> drar lådan nedåt. Golvet trycker tillbaka uppåt med en lika stor <b>motkraft</b>. Krafterna är lika stora och åt motsatt håll, så de tar ut varandra. <b>Därför</b> står lådan still." },
-      { titel: "Lådan dras med jämn fart åt höger.", anim: true,
-        rita(c, t) {
-          rect(c, 0, 0, W, H, "#f1f3f5"); golv(c, 280, t * 70); lada(c);
+      { titel: "Lådan dras med jämn fart åt höger.", film: filmLada, filmtext: "Så här rör sig lådan",
+        rita(c) {
+          rect(c, 0, 0, W, H, "#f1f3f5"); golv(c, 280, 0); lada(c);
           c.strokeStyle = "#8c6d3f"; c.lineWidth = 4; c.beginPath(); c.moveTo(260, 235); c.lineTo(392, 235); c.stroke();
           c.fillStyle = "#ffd8a8"; c.strokeStyle = "#343a40"; c.lineWidth = 2; c.beginPath(); c.ellipse(388, 235, 12, 10, 0, 0, 7); c.fill(); c.stroke();
           c.fillStyle = "#868e96"; c.font = "bold 15px Nunito, sans-serif"; c.textAlign = "left"; c.fillText("rörelse →", 16, 40);
@@ -168,7 +199,7 @@ const SCENER = [
     ] },
   { id: "hoppare", namn: "🪂 Fallskärmshopparen",
     rutor: [
-      { titel: "Hopparen står still på marken.", anim: false,
+      { titel: "Hopparen står still på marken.",
         rita(c) {
           rect(c, 0, 0, W, H, "#e7f5ff"); moln(c, 60, 70, 1); moln(c, 280, 110, .8);
           rect(c, 0, 300, W, H - 300, "#8ce99a"); c.strokeStyle = "#2f9e44"; c.lineWidth = 3; c.beginPath(); c.moveTo(0, 300); c.lineTo(W, 300); c.stroke();
@@ -177,16 +208,10 @@ const SCENER = [
         },
         facit: [["tyngd", 200, 215, 0, 80], ["mot", 200, 215, 0, -80]],
         text: "<b>Tyngdkraften</b> drar hopparen nedåt. Marken trycker tillbaka uppåt med en lika stor <b>motkraft</b>. Krafterna tar ut varandra, och hopparen står still." },
-      { titel: "Skärmen är utfälld. Hopparen faller med jämn fart.", anim: true,
-        rita(c, t) {
-          rect(c, 0, 0, W, H, "#d0ebff");
-          [[40, 0, 1], [270, 130, .9], [300, 290, .7], [70, 400, .8]].forEach(([x, b, sk]) => moln(c, x, ((b - t * 90) % 520 + 520) % 520 - 70, sk));
-          // skärm
-          c.fillStyle = "#ff922b"; c.strokeStyle = "#d9480f"; c.lineWidth = 3;
-          c.beginPath(); c.moveTo(105, 125); c.quadraticCurveTo(200, 20, 295, 125); c.quadraticCurveTo(200, 100, 105, 125); c.fill(); c.stroke();
-          c.strokeStyle = "#495057"; c.lineWidth = 1.5;
-          c.beginPath(); c.moveTo(108, 124); c.lineTo(192, 218); c.moveTo(160, 108); c.lineTo(196, 218); c.moveTo(240, 108); c.lineTo(204, 218); c.moveTo(292, 124); c.lineTo(208, 218); c.stroke();
-          gubbe(c, 200, 285, 1, "upp");
+      { titel: "Skärmen är utfälld. Hopparen faller med jämn fart.", film: filmHoppare, filmtext: "Så här rör sig hopparen",
+        rita(c) {
+          rect(c, 0, 0, W, H, "#d0ebff"); moln(c, 40, 300, 1); moln(c, 290, 330, .8);
+          hoppareSkarm(c);
           c.fillStyle = "#868e96"; c.font = "bold 15px Nunito, sans-serif"; c.textAlign = "left"; c.fillText("rörelse ↓", 16, 360);
         },
         facit: [["tyngd", 200, 250, 0, 90], ["luft", 200, 75, 0, -90]],
@@ -232,12 +257,14 @@ function byggRutor() {
   scen.rutor.forEach((r, i) => {
     const d = document.createElement("div"); d.className = "ruta";
     d.innerHTML = `<p class="fraga">${i + 1}. ${r.titel}</p>
-      <canvas width="${W * 2}" height="${H * 2}" aria-label="${r.titel} Rita krafterna som pilar."></canvas>
+      ${r.film ? `<div class="film"><canvas width="${FW * 2}" height="${FH * 2}" aria-label="${r.filmtext}"></canvas><span>▶ ${r.filmtext}</span></div>` : ""}
+      <canvas class="rit" width="${W * 2}" height="${H * 2}" aria-label="${r.titel} Rita krafterna som pilar."></canvas>
       <div class="rad"><button type="button" class="btn sec" data-a="angra">↶ Ångra</button><button type="button" class="btn sec" data-a="rensa">Rensa</button></div>
       <div class="facit" hidden>${r.text}</div>`;
     box.appendChild(d);
-    const cv = d.querySelector("canvas"), c = cv.getContext("2d"); c.scale(2, 2);
-    const o = { r, i, cv, c, drag: null, facitEl: d.querySelector(".facit") };
+    const cv = d.querySelector("canvas.rit"), c = cv.getContext("2d"); c.scale(2, 2);
+    const fcv = d.querySelector(".film canvas"), fc = fcv ? fcv.getContext("2d") : null; if (fc) fc.scale(2, 2);
+    const o = { r, i, cv, c, fc, drag: null, facitEl: d.querySelector(".facit") };
     rutObj.push(o);
     d.querySelector('[data-a="angra"]').onclick = () => { pilar[scen.id][i].pop(); rita(o); };
     d.querySelector('[data-a="rensa"]').onclick = () => { pilar[scen.id][i] = []; rita(o); };
@@ -266,12 +293,12 @@ function byggRutor() {
 function tid() { return pausad ? tPaus : (performance.now() - t0) / 1000; }
 function rita(o) {
   const c = o.c; c.clearRect(0, 0, W, H);
-  o.r.rita(c, o.r.anim ? tid() : 0);
+  o.r.rita(c);
   if (visaFacit) o.r.facit.forEach(([k, x, y, dx, dy]) => pil(c, k, x, y, dx, dy, true));
   pilar[scen.id][o.i].forEach(p => pil(c, p.k, p.x, p.y, p.dx, p.dy, false));
   if (o.drag && Math.hypot(o.drag.dx, o.drag.dy) >= 10) pil(c, vald, o.drag.x, o.drag.y, o.drag.dx, o.drag.dy, false);
 }
-function loop() { rutObj.forEach(o => { if (o.r.anim) rita(o); }); requestAnimationFrame(loop); }
+function loop() { rutObj.forEach(o => { if (o.fc) o.r.film(o.fc, tid()); }); requestAnimationFrame(loop); }
 
 /* ---------- knappar ---------- */
 const sk = document.getElementById("scener");
@@ -283,7 +310,7 @@ Object.entries(KRAFTER).forEach(([k, v]) => { const b = document.createElement("
 function uppdFacitKnapp() { document.getElementById("facitknapp").textContent = visaFacit ? "Dölj facit" : "Visa facit"; }
 document.getElementById("facitknapp").onclick = () => { visaFacit = !visaFacit; uppdFacitKnapp(); rutObj.forEach(o => { o.facitEl.hidden = !visaFacit; rita(o); }); };
 const pk = document.getElementById("paus");
-function uppdPaus() { pk.textContent = pausad ? "Spela rörelsen" : "Pausa rörelsen"; }
+function uppdPaus() { pk.textContent = pausad ? "Spela filmen" : "Pausa filmen"; }
 pk.onclick = () => { if (pausad) { t0 = performance.now() - tPaus * 1000; pausad = false; } else { tPaus = tid(); pausad = true; } uppdPaus(); };
 uppdPaus();
 byggRutor(); loop();
