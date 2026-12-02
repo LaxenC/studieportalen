@@ -88,7 +88,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 > **Därför** behöver du tvål när händerna är oljiga.
 
 > **Viktigt att komma ihåg**
-> - {#losning} I en *lösning* har ett *löst ämne* (till exempel socker) löst sig i ett *lösningsmedel* (till exempel vatten). Lösningen är klar – inte grumlig – men den kan ha färg.
+> - {#losning} En *lösning* är en blandning där man inte kan se delarna. Ett *löst ämne* (till exempel socker) har löst sig i ett *lösningsmedel* (till exempel vatten). Lösningen är klar – inte grumlig – men den kan ha färg.
 > - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i. Vatten är det vanligaste lösningsmedlet. Ämnen som inte löser sig i vatten, till exempel fett, kan lösa sig i andra lösningsmedel, till exempel T-röd.
 
 ## Löslighet och mättad lösning {#mattad}
