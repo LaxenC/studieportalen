@@ -164,7 +164,8 @@ De flesta molekyler är små, som vatten med bara tre atomer. Men i dina celler 
 
 > **Viktigt att komma ihåg**
 > - {#forening} En *kemisk förening* består av atomer från olika grundämnen som sitter ihop. Den har nya egenskaper.
-> - {#molekyl} En *molekyl* är två eller fler atomer som sitter ihop. Formeln H₂O betyder 2 väteatomer och 1 syreatom.
+> - {#molekyl} En *molekyl* är två eller fler atomer som sitter ihop, till exempel H₂O och O₂.
+> - {#formel} En *kemisk formel* visar vilka atomer som finns i en molekyl och hur många. Den lilla siffran visar antalet: H₂O betyder 2 väteatomer och 1 syreatom.
 
 ## Elektronskal {#skal åk=8-9}
 

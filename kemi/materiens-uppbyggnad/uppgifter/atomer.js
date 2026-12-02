@@ -129,7 +129,7 @@ Portal.uppgifter([
   /* ---------- Kemiska föreningar och molekyler ---------- */
 
   { id: "at-formel-luck", kapitel: "atomer", avsnitt: ["foreningar"], titel: "Läs en kemisk formel",
-    typ: "lucktext", nivaer: [1, 2], punkter: ["molekyl"],
+    typ: "lucktext", nivaer: [1, 2], punkter: ["formel"],
     varianter: [
       { bild: "![Molekyler](bilder/molekyler.svg)",
         rubrik: "Hur många atomer av varje sort finns i molekylen?",
@@ -139,13 +139,31 @@ Portal.uppgifter([
     ] },
 
   { id: "at-forening-sf", kapitel: "atomer", avsnitt: ["foreningar"], titel: "Föreningar och molekyler – sant eller falskt",
-    typ: "santfalskt", nivaer: [0, 1], punkter: ["forening", "molekyl"],
+    typ: "santfalskt", nivaer: [0, 1], punkter: ["forening", "molekyl", "formel"],
     varianter: [
       { pst: [["En molekyl består av två eller fler atomer som sitter ihop.", true],
               ["En kemisk förening har samma egenskaper som grundämnena den är gjord av.", false],
               ["Syrgas (O₂) är en molekyl.", true],
               ["Vatten är ett grundämne.", false],
-              ["Koksalt är en kemisk förening av natrium och klor.", true]] }
+              ["Koksalt är en kemisk förening av natrium och klor.", true],
+              ["I formeln CO₂ visar 2:an att det finns två syreatomer.", true]] }
+    ] },
+
+  { id: "at-molekyl-flerval", kapitel: "atomer", avsnitt: ["foreningar"], titel: "Molekyler och formler",
+    typ: "flerval", nivaer: [0, 1, 2], punkter: ["molekyl", "formel"],
+    varianter: [
+      { fraga: "Vilket av dessa är en molekyl?",
+        alt: [{ t: "O₂", s: "ratt", f: "två syreatomer sitter ihop." },
+              { t: "O", s: "fel", f: "O är bara en syreatom. En molekyl har minst två atomer som sitter ihop." },
+              { t: "Na⁺", s: "fel", f: "Na⁺ är en jon, alltså en enda laddad atom." }] },
+      { fraga: "Hur många atomer finns det totalt i en molekyl CH₄?",
+        alt: [{ t: "5", s: "ratt", f: "1 kolatom och 4 väteatomer." },
+              { t: "4", s: "fel", f: "glöm inte kolatomen. Står det ingen siffra efter C finns det en." },
+              { t: "2", s: "fel", f: "den lilla siffran 4 visar att det finns fyra väteatomer." }] },
+      { fraga: "Vad visar den lilla siffran i H₂O?",
+        alt: [{ t: "Att det finns två väteatomer", s: "ratt", f: "siffran gäller atomen som står precis före." },
+              { t: "Att det finns två vattenmolekyler", s: "fel", f: "antalet molekyler skrivs med en stor siffra framför, till exempel 2 H₂O." },
+              { t: "Att det finns två syreatomer", s: "fel", f: "siffran står efter H, så den gäller väte." }] }
     ] },
 
   { id: "at-vatten-forklara", kapitel: "atomer", avsnitt: ["foreningar"], titel: "Förklara: vatten av två gaser",
