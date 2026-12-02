@@ -20,7 +20,7 @@ Portal.uppgifter([
   { id: "bl-blandning-flerval", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Rena ämnen och blandningar",
     typ: "flerval", nivaer: [0, 1, 2], punkter: ["rent-amne", "blandning"],
     varianter: [
-      { bild: "![Grundämne, förening och blandning](bilder/rent-blandning.svg)",
+      { bild: "![Grundämne, förening och blandning](bilder/rent-blandning.svg?v=2)",
         fraga: "Vad är det som visar att lådan till höger är en blandning?",
         alt: [ { t: "Det finns två sorters partiklar i den", s: "ratt", f: "i ett rent ämne är alla partiklar likadana." },
                { t: "Partiklarna ligger långt ifrån varandra", s: "fel", f: "det gör de i vattnet också, och det är ett rent ämne. Titta på vilka sorters partiklar som finns." },

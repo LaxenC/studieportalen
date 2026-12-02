@@ -12,7 +12,7 @@ Ett *rent ämne* består av bara en sorts partiklar. Det kan vara ett grundämne
 
 En *blandning* består av två eller fler ämnen som är blandade med varandra. Ämnena sitter inte ihop – de ligger bara bland varandra. **Därför** behåller varje ämne sina egna egenskaper. Saltvatten smakar salt, **eftersom** saltet finns kvar i vattnet.
 
-![Tre lådor med partiklar: ett grundämne med en sorts atomer, en kemisk förening där alla molekyler är likadana, och en blandning med två olika sorters partiklar.](bilder/rent-blandning.svg)
+![Tre lådor med partiklar: ett grundämne med en sorts atomer, en kemisk förening där alla molekyler är likadana, och en blandning med två olika sorters partiklar.](bilder/rent-blandning.svg?v=2)
 Bild: I ett rent ämne är alla partiklar likadana. I en blandning finns flera sorters partiklar.
 
 I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit eller sand och vatten. I andra blandningar ser allt likadant ut överallt, till exempel i saltvatten, saft och luft.
