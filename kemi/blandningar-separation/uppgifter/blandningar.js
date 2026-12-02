@@ -109,11 +109,7 @@ Portal.uppgifter([
       { fraga: "Du har ett glas mättad sockerlösning. Hur kan du få mer socker att lösa sig?",
         alt: [ { t: "Värma lösningen", s: "ratt", f: "de flesta fasta ämnen löser sig bättre i varmt vatten." },
                { t: "Ställa den i kylen", s: "fel", f: "socker löser sig sämre i kallt vatten. Då blir det ännu mer på botten." },
-               { t: "Det går inte på något sätt", s: "fel", f: "om du värmer lösningen eller häller i mer vatten kan mer socker lösa sig." } ] },
-      { fraga: "Varför pyser en varm läsk mer än en kall när man öppnar den?",
-        alt: [ { t: "Gaser löser sig sämre i varmt vatten", s: "ratt", f: "kolsyran kommer ut ur lösningen när läsken är varm." },
-               { t: "Det bildas mer kolsyra när läsken är varm", s: "fel", f: "det bildas ingen ny kolsyra. Kolsyran som redan finns löser sig sämre när det är varmt." },
-               { t: "Sockret i läsken börjar koka", s: "fel", f: "läsken kokar inte. Det är kolsyran som löser sig sämre i varmt vatten." } ] }
+               { t: "Det går inte på något sätt", s: "fel", f: "om du värmer lösningen eller häller i mer vatten kan mer socker lösa sig." } ] }
     ] },
 
   { id: "bl-mattad-sf", kapitel: "blandningar", avsnitt: ["mattad"], titel: "Löslighet – sant eller falskt",
@@ -122,7 +118,6 @@ Portal.uppgifter([
       { pst: [["I en mättad lösning kan inget mer av ämnet lösa sig.", true],
               ["Alla ämnen har samma löslighet.", false],
               ["Socker löser sig bättre i varmt te än i kallt.", true],
-              ["Gaser löser sig bättre i varmt vatten än i kallt.", false],
               ["Det går att lösa mer socker än salt i ett glas vatten.", true]] }
     ] },
 

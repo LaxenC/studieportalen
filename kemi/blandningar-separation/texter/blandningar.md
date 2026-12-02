@@ -111,7 +111,9 @@ Bild: När lösningen är mättad lägger sig det som är kvar på botten.
 
 De flesta fasta ämnen löser sig bättre i varmt vatten. **Därför** går det att lösa mer socker i varmt te än i kallt. I varmt vatten rör sig vattenmolekylerna snabbare. De knuffar hårdare och oftare på sockerkristallen och lossar fler sockermolekyler, som sedan sprids ut i vattnet.
 
-Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. I varmt vatten rör sig gasmolekylerna snabbare och har lättare att ta sig ut ur vätskan. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
+::: fördjupning Gaser löser sig tvärtom
+Med gaser är det tvärtom – de löser sig bättre i kallt vatten. I varmt vatten rör sig gasmolekylerna snabbare och har lättare att ta sig ut ur vätskan. **Därför** pyser en varm läsk mer än en kall när du öppnar den – kolsyran kommer ut ur lösningen.
+:::
 
 > **Begrepp**
 > **mättad lösning** – lösning där inget mer av ämnet kan lösa sig
@@ -126,7 +128,7 @@ Med gaser är det tvärtom. Gaser löser sig bättre i kallt vatten. I varmt vat
 > **Viktigt att komma ihåg**
 > - {#mattad} En lösning är *mättad* när inget mer av ämnet kan lösa sig. Det som är kvar lägger sig på botten.
 > - {#loslighet} *Löslighet* är hur mycket av ett ämne som kan lösa sig.
-> - {#temperatur} Fasta ämnen löser sig oftast bättre i varmt vatten. Gaser löser sig bättre i kallt vatten.
+> - {#temperatur} Fasta ämnen löser sig oftast bättre i varmt vatten än i kallt.
 
 ## Suspension och emulsion {#suspension}
 
