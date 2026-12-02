@@ -24,6 +24,15 @@ I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit el
 | socker | müsli |
 | syrgas | granit |
 
+### Olika sorters blandningar
+
+Det finns flera sorters blandningar. Här är de vanligaste – de beskrivs var för sig längre ner:
+
+- **[Lösning](#/kemi/blandningar-separation/las/blandningar/losning)** – ett ämne har löst sig i ett annat, till exempel saltvatten.
+- **[Suspension](#/kemi/blandningar-separation/las/blandningar/suspension)** – små korn av ett fast ämne i en vätska, till exempel lerigt vatten.
+- **[Emulsion](#/kemi/blandningar-separation/las/blandningar/suspension)** – små droppar av en vätska i en annan vätska, till exempel mjölk.
+- **[Legering](#/kemi/blandningar-separation/las/blandningar/legering)** – en blandning av metaller, till exempel stål.
+
 En blandning går att *separera* – dela upp i de ämnen den består av. Det lär vi oss mer om i kapitlet [Separera och analysera](#/kemi/blandningar-separation/las/separation).
 
 > **Begrepp**
