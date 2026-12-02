@@ -78,7 +78,7 @@ Portal.uppgifter([
         alt: [ { t: "Sockermolekylerna sprids ut mellan vattenmolekylerna", s: "ratt", f: "sockret finns kvar, men i så små delar att man inte kan se dem." },
                { t: "Sockret blir till vatten", s: "fel", f: "sockret finns kvar – vattnet smakar sött. Molekylerna har bara spridits ut." },
                { t: "Sockret försvinner helt", s: "fel", f: "sockret finns kvar – du känner att vattnet är sött." } ] },
-      { fraga: "Elsa har spillt matolja på tröjan. Vatten hjälper inte. Varför?",
+      { fraga: "Elsa har spillt matolja på tröjan och sköljer med vatten. Oljan sitter kvar. Varför?",
         alt: [ { t: "Olja löser sig inte i vatten", s: "ratt", f: "då behövs ett annat lösningsmedel, eller tvål som gör att oljan kan blandas med vattnet." },
                { t: "Vattnet är för kallt", s: "fel", f: "olja löser sig inte i vatten, oavsett temperatur. Det behövs tvål eller ett annat lösningsmedel." },
                { t: "Olja är ett grundämne", s: "fel", f: "olja är en blandning av ämnen. Problemet är att olja inte löser sig i vatten." } ] }
@@ -194,7 +194,7 @@ Portal.uppgifter([
         alt: [ { t: "Stål är hårdare", s: "ratt", f: "lite kol i järnet gör stålet mycket hårdare." },
                { t: "Stål är billigare än järn", s: "fel", f: "man gör stål för att få bättre egenskaper – stål är hårdare än rent järn." },
                { t: "Stål är lättare än järn", s: "fel", f: "stål väger ungefär lika mycket. Man gör stål för att det är hårdare." } ] },
-      { fraga: "Varför görs guldsmycken oftast inte av rent guld?",
+      { fraga: "Guldsmycken görs oftast av guld blandat med silver eller koppar. Varför?",
         alt: [ { t: "Rent guld är så mjukt att det böjs lätt", s: "ratt", f: "man blandar in silver eller koppar så att smycket blir hårdare." },
                { t: "Rent guld rostar", s: "fel", f: "guld rostar inte. Problemet är att rent guld är mjukt." },
                { t: "Rent guld har ingen glans", s: "fel", f: "rent guld är blankt. Problemet är att det är mjukt." } ] }
@@ -203,7 +203,7 @@ Portal.uppgifter([
   { id: "bl-bestick-forklara", kapitel: "blandningar", avsnitt: ["legering"], titel: "Förklara: besticken",
     typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["legering"],
     varianter: [
-      { fraga: "Förklara varför bestick görs av rostfritt stål och inte av rent järn.",
+      { fraga: "Förklara varför bestick görs av rostfritt stål i stället för rent järn.",
         begrepp: ["legering", "egenskaper", "rostar"],
         modell: "Rent järn är ganska mjukt och **rostar** när det blir blött. Rostfritt stål är en **legering** av järn, kol och krom. Legeringen har bättre **egenskaper** – den är hård och rostar inte. **Därför** håller besticken länge fast de diskas varje dag." }
     ] }
