@@ -55,6 +55,8 @@ När du rör ner socker i te försvinner sockret. Men det är inte borta – tee
 
 Att ett ämne *löser sig* betyder att ämnets partiklar lossnar från varandra och sprids ut mellan vätskans partiklar. Partiklarna är så små att de inte syns. Ämnet finns alltså kvar – det är bara uppdelat i så små delar att du inte kan se dem.
 
+En lösning är *klar* – den är aldrig grumlig. Det lösta ämnet har delat upp sig i så små partiklar att du inte kan se dem, inte ens i mikroskop. Klar betyder inte färglös: en lösning kan ha färg, som saft eller te, men du kan ändå se igenom den.
+
 En *lösning* är en blandning där man inte kan se delarna, inte ens i mikroskop. Den är klar – man kan se igenom den. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Vätskan som det löser sig i kallas *lösningsmedel*.
 
 - I sockervatten är socker det lösta ämnet och vatten lösningsmedlet.
@@ -62,8 +64,6 @@ En *lösning* är en blandning där man inte kan se delarna, inte ens i mikrosko
 
 ![Sockerbit i vatten. När sockret löser sig lossnar sockermolekylerna och sprids ut mellan vattenmolekylerna.](bilder/losning.svg)
 Bild: När socker löser sig sprids sockermolekylerna ut mellan vattenmolekylerna.
-
-En lösning är *klar* – den är aldrig grumlig. Det lösta ämnet har delat upp sig i så små partiklar att du inte kan se dem, inte ens i mikroskop. Klar betyder inte färglös: en lösning kan ha färg, som saft eller te, men du kan ändå se igenom den.
 
 Vatten är det vanligaste lösningsmedlet. Det kan lösa väldigt många ämnen, men inte alla. Fett och olja löser sig inte i vatten. Då behövs ett annat lösningsmedel, till exempel *T-röd* eller *aceton* (nagellacksborttagning).
 
