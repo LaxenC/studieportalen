@@ -152,21 +152,6 @@ Vid en *kemisk förändring* bildas ett eller flera *nya ämnen*. När ved brinn
 | glas går sönder | en brustablett fräser i vatten |
 | **samma ämne kvar** | **nytt ämne bildas** |
 
-### Socker eller brustablett – båda försvinner i vattnet
-
-Lägger du en sockerbit och en brustablett i var sitt glas vatten, försvinner båda efter en stund. Ändå är det två helt olika förändringar.
-
-**Socker i vatten – fysikalisk förändring.** Sockret *löser sig*. Sockermolekylerna sprids ut mellan vattenmolekylerna, men de är fortfarande sockermolekyler. Du känner att vattnet smakar sött. Låter du vattnet avdunsta, finns sockret kvar i glaset. Inget nytt ämne har bildats.
-
-**Brustablett i vatten – kemisk förändring.** En brustablett innehåller två ämnen som reagerar med varandra när de kommer i vatten: en syra (*citronsyra*) och *natriumvätekarbonat* (samma ämne som i bakpulver). När de reagerar bildas *koldioxid* – en gas som inte fanns i tabletten. Det är den som bubblar. Låter du vattnet avdunsta får du inte tillbaka tabletten, **eftersom** ämnena har blivit nya ämnen.
-
-| | Socker i vatten | Brustablett i vatten |
-|---|---|---|
-| Vad händer? | sockret löser sig | ämnena reagerar |
-| Nytt ämne? | nej, samma socker | ja, koldioxid bildas |
-| Får man tillbaka ämnet? | ja, när vattnet avdunstar | nej |
-| Förändring | fysikalisk | kemisk |
-
 ### Tecken på att ett nytt ämne bildas
 
 Det kan vara svårt att se om ett nytt ämne har bildats. Några tecken brukar vara att:
@@ -182,9 +167,9 @@ Det kan vara svårt att se om ett nytt ämne har bildats. Några tecken brukar v
 
 > **💬 Förklara så här** {.green}
 > *Både socker och en brustablett försvinner i vatten. Varför är bara den ena en kemisk förändring?*<br>
-> Sockret löser sig, men det är fortfarande socker – vattnet smakar sött.<br>
-> I brustabletten reagerar ämnena med varandra, och det bildas bubblor av *koldioxid*. Gasen fanns inte där innan.<br>
-> **Därför** är brustabletten en *kemisk förändring* – ett nytt ämne har bildats. Sockret är en *fysikalisk förändring*.
+> Sockret löser sig. Sockermolekylerna sprids ut i vattnet men är fortfarande socker – vattnet smakar sött, och sockret finns kvar om vattnet avdunstar.<br>
+> I brustabletten finns en syra och natriumvätekarbonat (samma ämne som i bakpulver). I vattnet reagerar de med varandra och bildar *koldioxid* – det är bubblorna. Tabletten kommer inte tillbaka om vattnet avdunstar.<br>
+> **Därför** är brustabletten en *kemisk förändring* – ett nytt ämne har bildats. Sockret är en *fysikalisk förändring* – det är samma ämne kvar.
 
 > **Viktigt att komma ihåg**
 > - {#fysikalisk} Vid en *fysikalisk förändring* är det samma ämne kvar. Ämnet byter bara form eller löser sig, till exempel när is smälter eller socker löser sig i vatten.
