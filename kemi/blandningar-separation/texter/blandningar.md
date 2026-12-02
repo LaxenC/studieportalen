@@ -28,7 +28,7 @@ I vissa blandningar kan du se de olika delarna, till exempel i müsli, granit el
 
 Det finns flera sorters blandningar. Här är de vanligaste – de beskrivs var för sig längre ner:
 
-- **[Lösning](#/kemi/blandningar-separation/las/blandningar/losning)** – en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat – delats upp i så små delar att de inte syns – till exempel salt i vatten.
+- **[Lösning](#/kemi/blandningar-separation/las/blandningar/losning)** – en blandning där man inte kan se delarna, inte ens i mikroskop. Den är klar – man kan se igenom den. Till exempel salt i vatten.
 - **[Suspension](#/kemi/blandningar-separation/las/blandningar/suspension)** – små korn av ett fast ämne i en vätska, till exempel lerigt vatten.
 - **[Emulsion](#/kemi/blandningar-separation/las/blandningar/suspension)** – små droppar av en vätska i en annan vätska, till exempel mjölk.
 - **[Legering](#/kemi/blandningar-separation/las/blandningar/legering)** – en blandning av metaller, till exempel stål.
@@ -55,7 +55,7 @@ När du rör ner socker i te försvinner sockret. Men det är inte borta – tee
 
 Att ett ämne *löser sig* betyder att ämnets partiklar lossnar från varandra och sprids ut mellan vätskans partiklar. Partiklarna är så små att de inte syns. Ämnet finns alltså kvar – det är bara uppdelat i så små delar att du inte kan se dem.
 
-En *lösning* är en blandning där man inte kan se delarna. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Vätskan som det löser sig i kallas *lösningsmedel*.
+En *lösning* är en blandning där man inte kan se delarna, inte ens i mikroskop. Den är klar – man kan se igenom den. Ett ämne har löst sig i ett annat. Det ämne som löser sig kallas *löst ämne*. Vätskan som det löser sig i kallas *lösningsmedel*.
 
 - I sockervatten är socker det lösta ämnet och vatten lösningsmedlet.
 - I saltvatten är salt det lösta ämnet och vatten lösningsmedlet.
@@ -76,7 +76,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 | vätska | vätska | saft i vatten |
 
 > **Begrepp**
-> **lösning** – blandning där man inte kan se delarna, eftersom ett ämne har löst sig i ett annat. Den är klar, men kan ha färg
+> **lösning** – blandning där man inte kan se delarna, inte ens i mikroskop. Den är klar, men kan ha färg
 > **löser sig** – ämnets partiklar lossnar från varandra och sprids ut i vätskan. De är så små att de inte syns
 > **löst ämne** – det ämne som löser sig, till exempel socker
 > **lösningsmedel** – vätskan som ett ämne löser sig i, till exempel vatten
@@ -88,7 +88,7 @@ Det är inte bara fasta ämnen som kan lösa sig:
 > **Därför** behöver du tvål när händerna är oljiga.
 
 > **Viktigt att komma ihåg**
-> - {#losning} En *lösning* är en blandning där man inte kan se delarna. Den är klar – inte grumlig – men den kan ha färg.
+> - {#losning} En *lösning* är en blandning där man inte kan se delarna, inte ens i mikroskop. Den är klar – man kan se igenom den.
 > - {#lost-amne} Ett *löst ämne* är det ämne som löser sig, till exempel socker i sockervatten.
 > - {#losningsmedel} Ett *lösningsmedel* är vätskan som ett ämne löser sig i, till exempel vatten.
 
@@ -136,7 +136,7 @@ Alla blandningar med vätska är inte lösningar. Ibland löser sig ämnet inte,
 
 En *suspension* är en vätska med små korn av ett fast ämne som inte har löst sig. Den är grumlig, och kornen sjunker till botten om den får stå. Exempel: lerigt vatten, apelsinjuice med fruktkött och vattenfärg.
 
-En *emulsion* är en vätska med små droppar av en annan vätska som inte har löst sig. Den är också grumlig. Exempel: *mjölk* är små droppar fett i vatten, *majonnäs* är oljedroppar i äggula och vinäger, och *vinägrett* är olja och vinäger som har skakats ihop.
+En *emulsion* är en vätska med små droppar av en annan vätska som inte har löst sig. Dropparna är för små för att synas med ögat, men de gör vätskan grumlig så att man inte kan se igenom den. Exempel: *mjölk* är små droppar fett i vatten, *majonnäs* är oljedroppar i äggula och vinäger, och *vinägrett* är olja och vinäger som har skakats ihop.
 
 ![Tre glas: en lösning som är klar, en suspension med fasta korn som sjunker och en emulsion med oljedroppar.](bilder/suspension-emulsion.svg)
 Bild: En lösning är klar, även om den har färg. En suspension och en emulsion är grumliga.
