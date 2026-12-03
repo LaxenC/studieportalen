@@ -1,13 +1,13 @@
 /* =====================================================================
    QUIZ – Atomen
    "id#2" = uppgiftens andra variant (utan # blir det den första).
-   Adress: #/quiz/atomen
+   Adress: #/quiz/kemi-atom
    ===================================================================== */
 Portal.quiz({
-  id: "atom-karnfysik",
-  titel: "Quiz: Atom- och kärnfysik",
-  text: "Atomnotation, isotop och jon, strålning, radioaktivitet och kärnenergi",
-  omrade: "atom-och-karnfysik",
+  id: "kemi-atom",
+  titel: "Quiz: Atomen",
+  text: "Atom, atomkärna, proton, neutron, elektron",
+  omrade: "kemi",
   uppgifter: [
     "atom-bild#1",
     "atom-bygg#2",
