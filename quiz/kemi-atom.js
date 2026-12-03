@@ -11,6 +11,8 @@ Portal.quiz({
   uppgifter: [
     "atom-bild#1",
     "atom-bygg#2",
+    "atom-bygg#4",
+    "atom-bygg#3"
     "atom-text#10",
     "atom-text#1",
     "atom-para#2",
