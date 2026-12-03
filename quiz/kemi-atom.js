@@ -7,7 +7,7 @@ Portal.quiz({
   id: "kemi-atom",
   titel: "Quiz: Atomen",
   text: "Atom, atomkärna, proton, neutron, elektron",
-  omrade: "kemi",
+  omrade: "materia",
   uppgifter: [
     "atom-bild#1",
     "atom-bygg#2",
