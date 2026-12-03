@@ -197,6 +197,21 @@ Portal.uppgifter([
         modell: "Vinägrett är olja och vinäger. Oljan **löser sig inte** i vinägern. När man skakar bildas små **droppar** av olja i vinägern – en **emulsion**. Om flaskan står stilla flyter oljedropparna ihop och lägger sig överst. **Därför** måste man skaka innan man häller." }
     ] },
 
+  { id: "bl-alla-typer-sortera", kapitel: "blandningar", avsnitt: ["losning", "suspension", "legering"], titel: "Vilken sorts blandning?",
+    typ: "sortera", nivaer: [1, 2], punkter: ["losning", "suspension", "emulsion", "legering"],
+    varianter: [
+      { grupper: ["Lösning", "Suspension", "Emulsion", "Legering"],
+        saker: [["Saltvatten", 0], ["Saft", 0],
+                ["Lerigt vatten", 1], ["Apelsinjuice med fruktkött", 1],
+                ["Mjölk", 2], ["Majonnäs", 2],
+                ["Stål", 3], ["Mässing", 3]] },
+      { grupper: ["Lösning", "Suspension", "Emulsion", "Legering"],
+        saker: [["Sockervatten", 0], ["Te", 0],
+                ["Vattenfärg", 1], ["Sand som rörs runt i vatten", 1],
+                ["Vinägrett som har skakats", 2], ["Grädde", 2],
+                ["Brons", 3], ["Guldsmycke av 18 karat guld", 3]] }
+    ] },
+
   /* ---------- Legeringar ---------- */
 
   { id: "bl-legering-dra", kapitel: "blandningar", avsnitt: ["legering"], titel: "Vad består legeringen av?",
