@@ -44,7 +44,9 @@ Portal.uppgifter([
     typ: "bygg", nivaer: [1], punkter: ["atom-par"],
     varianter: [
       { namn: "väte",      p: 1, n: 0, e: 1 },
-      { namn: "helium",    p: 2, n: 2, e: 2 }
+      { namn: "helium",    p: 2, n: 2, e: 2 },
+      { namn: "kol",       p: 6, n: 6, e: 6 },
+      { namn: "syre",      p: 8, n: 8, e: 8 }
     ] },
 
   { id: "atom-text", kapitel: "materia", avsnitt: ["partiklar"], titel: "Atomens delar – text",
