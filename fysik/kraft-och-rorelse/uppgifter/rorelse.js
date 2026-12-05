@@ -31,7 +31,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![En person går. Foten trycker marken bakåt och marken trycker foten framåt.](bilder/gang.svg)",
         fraga: "Förklara med ordet motkraft hur du kan gå framåt.",
-        begrepp: ["trycker", "bakåt", "framåt", "motkraft"],
+        begrepp: ["trycker", "bakåt", "framåt", "motkraft"], valj: ["motkraft"], fel: ["tröghet", "tyngdpunkt", "luftmotstånd"],
         modell: "Foten **trycker** marken **bakåt**. Marken trycker tillbaka lika mycket **framåt** på foten. Det är en **motkraft**. **Därför** kommer jag framåt." }
     ] },
 
@@ -39,7 +39,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [3], punkter: ["motkraft"],
     varianter: [
       { fraga: "När du simmar tar du armtag i vattnet. Förklara med ordet motkraft hur du kommer framåt.",
-        begrepp: ["trycker", "bakåt", "framåt", "motkraft"],
+        begrepp: ["trycker", "bakåt", "framåt", "motkraft"], valj: ["motkraft"], fel: ["tröghet", "tyngdpunkt", "luftmotstånd"],
         modell: "Handen **trycker** vattnet **bakåt**. Vattnet trycker tillbaka lika mycket **framåt** på handen. Det är en **motkraft**. **Därför** kommer jag framåt i vattnet." }
     ] },
 
@@ -206,11 +206,11 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Kalle cyklar i medvind. Kraften från vinden pekar framåt.](bilder/cykel-medvind.svg)",
         fraga: "Kalle trampar inte och har jämn hastighet. Det börjar blåsa bakifrån. Förklara vad som händer med hastigheten och vilken rörelse Kalle får.",
-        begrepp: ["kraft", "samma riktning", "ökar", "accelererad"],
+        begrepp: ["kraft", "samma riktning", "ökar", "accelererad"], valj: ["kraft", "accelererad"], fel: ["retarderad", "friktion", "tröghet"],
         modell: "Vinden ger en **kraft** i **samma riktning** som Kalle rör sig. **Därför** **ökar** hastigheten. Rörelsen blir **accelererad**." },
       { bild: "![Kalle cyklar i motvind. Kraften från vinden pekar bakåt.](bilder/cykel-motvind.svg)",
         fraga: "Kalle trampar inte och har jämn hastighet. Det börjar blåsa framifrån. Förklara vad som händer med hastigheten och vilken rörelse Kalle får.",
-        begrepp: ["kraft", "mot|motsatt", "minskar", "retarderad"],
+        begrepp: ["kraft", "mot|motsatt", "minskar", "retarderad"], valj: ["kraft", "retarderad"], fel: ["accelererad", "tyngdkraft", "tröghet"],
         modell: "Vinden ger en **kraft** **mot** Kalles rörelse. **Därför** **minskar** hastigheten. Rörelsen blir **retarderad**." }
     ] },
 
@@ -248,7 +248,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Kalle cyklar ibland 10 km och ibland 20 km på en timme. Efter 4 timmar har han cyklat 60 km.](bilder/medel-olika.svg)",
         fraga: "Kalle cyklar 60 km på 4 timmar. Han har inte farten 15 km/h hela tiden. Förklara hur hans medelhastighet ändå kan vara 15 km/h.",
-        begrepp: ["medelhastighet", "genomsnitt|snitt", "sträcka", "tid"],
+        begrepp: ["medelhastighet", "genomsnitt|snitt", "sträcka", "tid"], valj: ["medelhastighet", "sträcka", "tid"], fel: ["effekt", "arbete", "kraft"],
         modell: "**Medelhastigheten** är hastigheten i **genomsnitt** under hela sträckan. Man delar hela **sträckan** med hela **tiden**: 60 / 4 = 15 km/h. Kalle cyklar ibland fortare och ibland långsammare, men i genomsnitt blir det 15 km/h." }
     ] },
 
@@ -313,7 +313,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["friktion"],
     varianter: [
       { fraga: "Du sparkar iväg en boll på gräset. Förklara varför bollen stannar till slut.",
-        begrepp: ["friktion", "håller emot|bromsar|motverkar", "hastighet|fart"],
+        begrepp: ["friktion", "håller emot|bromsar|motverkar", "hastighet|fart"], valj: ["friktion", "hastighet"], fel: ["tyngdpunkt", "effekt", "centripetalkraft"],
         modell: "Mellan bollen och gräset finns **friktion**. Friktionen **håller emot** rörelsen. **Därför** minskar bollens **hastighet** tills den stannar." }
     ] },
 
@@ -321,7 +321,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [3], punkter: ["friktion"],
     varianter: [
       { fraga: "En hockeypuck glider mycket längre på is än på asfalt. Förklara varför.",
-        begrepp: ["friktion", "slät|släta", "skrovlig|ojämn", "mindre|liten"],
+        begrepp: ["friktion", "slät|släta", "skrovlig|ojämn", "mindre|liten"], valj: ["friktion"], fel: ["luftmotstånd", "tröghet", "tyngdkraft"],
         modell: "Isen är mycket **slät**, medan asfalten är **skrovlig**. Ju skrovligare yta, desto större **friktion**. På isen blir friktionen **liten**. **Därför** bromsas pucken mindre och glider längre." }
     ] },
 
@@ -358,7 +358,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["luftmotstand"],
     varianter: [
       { fraga: "Förklara varför en fallskärmshoppare faller långsamt när fallskärmen har vecklats ut.",
-        begrepp: ["luftmotstånd", "yta", "stor|större", "håller emot|bromsar"],
+        begrepp: ["luftmotstånd", "yta", "stor|större", "håller emot|bromsar"], valj: ["luftmotstånd"], fel: ["friktion", "tröghet", "motkraft"],
         modell: "Fallskärmen har en **stor** **yta** som krockar med luftens molekyler. **Därför** blir **luftmotståndet** stort, och det **håller emot** fallet." }
     ] },
 
@@ -382,14 +382,14 @@ Portal.uppgifter([
                { t: "En kropp rör sig långsamt", s: "fel", f: "i fysiken betyder tröghet att en kropp vill fortsätta som den gör – inte att den är långsam." } ] }
     ] },
 
-  { id: "ro-troghet-forklara", kapitel: "rorelse", avsnitt: ["troghet"], titel: "Förklara: bussen startar",
+  { id: "ro-troghet-forklara", kapitel: "rorelse", avsnitt: ["troghet"], titel: "Förklara: i bussen",
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["troghet"],
     varianter: [
       { fraga: "Du står i mittgången på en buss. När bussen åker iväg ramlar du baklänges. Förklara varför.",
-        begrepp: ["tröghet", "stå still|stå kvar", "bussen", "bakåt|baklänges"],
+        begrepp: ["tröghet", "stå still|stå kvar", "bussen", "bakåt|baklänges"], valj: ["tröghet"], fel: ["friktion", "tyngdkraft", "motkraft"],
         modell: "Min kropp har **tröghet**. Den vill **stå kvar** när **bussen** åker iväg. Bussen åker framåt men min kropp vill stå still. **Därför** ramlar jag **bakåt**." },
       { fraga: "Du står i mittgången på en buss. När bussen bromsar ramlar du framåt. Förklara varför.",
-        begrepp: ["tröghet", "fortsätta", "bussen", "framåt"],
+        begrepp: ["tröghet", "fortsätta", "bussen", "framåt"], valj: ["tröghet"], fel: ["friktion", "tyngdkraft", "motkraft"],
         modell: "Min kropp har **tröghet**. Den vill **fortsätta** **framåt** med samma hastighet. **Bussen** bromsar men min kropp fortsätter. **Därför** ramlar jag framåt." }
     ] },
 
@@ -411,7 +411,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Kalle cyklar utan att trampa](bilder/cykel-likformig.svg)",
         fraga: "Kalle slutar trampa. Han fortsätter att rulla en lång bit, men till slut stannar han. Förklara varför han fortsätter – och varför han till slut stannar.",
-        begrepp: ["tröghet", "fortsätta", "friktion", "luftmotstånd"],
+        begrepp: ["tröghet", "fortsätta", "friktion", "luftmotstånd"], valj: ["tröghet", "friktion", "luftmotstånd"], fel: ["tyngdpunkt", "motkraft", "centripetalkraft"],
         modell: "Kalle har **tröghet**, så han vill **fortsätta** med samma hastighet. **Därför** rullar han vidare fast han inte trampar. Men **friktion** mellan hjulen och vägen och **luftmotstånd** håller emot. **Därför** minskar hastigheten tills han stannar." }
     ] },
 

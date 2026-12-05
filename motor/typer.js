@@ -783,29 +783,74 @@ TYPER.dratabell = {
              första ordet visas, alla varianter godkänns (räcker att texten innehåller ordet)
    modell  : exempel på en bra förklaring (visas efteråt)
    bild    : (valfritt) ritning eller bild ovanför frågan
+   fel     : (valfritt) begrepp som INTE passar. Behövs för stödet "Välj själv bland ord":
+             eleven väljer först begrepp bland valj + fel, och skriver sedan.
+             Uppgifter utan fel visar orden som vanligt.
+   valj    : (valfritt) de begrepp eleven ska välja, om inte alla ord i begrepp är begrepp
+             (t.ex. begrepp: ["friktion", "håller emot", "hastighet"], valj: ["friktion", "hastighet"])
    På nivåer i rullista visas begreppen som stöd ("Använd orden …"). */
 const begreppVisa = b => b.split("|")[0];
 const begreppFinns = (text, b) => {   // ordet räknas om ett ord i texten börjar så (absorber → absorberar)
   const t = norm(text), ord = t.split(" ");
   return b.split("|").map(norm).some(x => x.includes(" ") ? t.includes(x) : ord.some(w => w.startsWith(x)));
 };
+// Välj-steget används bara när uppgiften har begrepp som inte passar (fel). Annars visas orden som vanligt.
+const fkKanValja = q => !!(q.v.fel || q.task.fel);
 TYPER.forklara = {
   instr: q => esc(q.v.fraga),
+  setup(q) {
+    if (q.valj && !fkKanValja(q)) { q.valj = false; q.rull = true; }
+    if (!q.valj) return;
+    const ratt = q.v.valj || q.task.valj || q.v.begrepp.map(begreppVisa);
+    q.chips = shuffle([...ratt.map(t => ({ t, r: true })), ...(q.v.fel || q.task.fel).map(t => ({ t, r: false }))]);
+    q.sel = new Set(); q.valt = false;
+  },
   html(q) {
     const bild = q.v.bild || q.task.bild;
-    return `${bild ? `<div class="mcbild">${MD.inline(bild, uppgiftBas(q.task))}</div>` : ""}
-      ${q.rull ? `<p class="fk-bank"><span>Använd orden:</span> ${shuffle(q.v.begrepp).map(b => `<b>${esc(begreppVisa(b))}</b>`).join("")}</p>` : ""}
-      <textarea class="fk-text" rows="5" placeholder="Skriv din förklaring här …" aria-label="Din förklaring"></textarea>
+    const bank = `<p class="fk-bank"><span>Använd orden:</span> ${shuffle(q.v.begrepp).map(b => `<b>${esc(begreppVisa(b))}</b>`).join("")}</p>`;
+    const skriv = `<textarea class="fk-text" rows="5" placeholder="Skriv din förklaring här …" aria-label="Din förklaring"></textarea>
       <p class="fk-tips">Förklara med hela meningar. Använd naturvetenskapliga begrepp och förklara <i>varför</i>, inte bara <i>vad</i>.</p>`;
+    const topp = bild ? `<div class="mcbild">${MD.inline(bild, uppgiftBas(q.task))}</div>` : "";
+    if (q.valj) return `${topp}
+      <div class="fk-steg"><p class="fk-st"><b>1. Välj begreppen</b> du behöver för att förklara.</p>
+        <div class="vf fk-vf" role="group">${q.chips.map((c, i) => `<button type="button" class="vfopt" data-fkv="${i}" aria-pressed="false">${esc(c.t)}</button>`).join("")}</div>
+        <button type="button" class="ghostbtn fk-kontroll">Kontrollera valen</button>
+        <p class="fk-valsvar" aria-live="polite" hidden></p></div>
+      <div class="fk-steg fk-del2" hidden><p class="fk-st"><b>2. Förklara</b> med begreppen.</p>${bank}${skriv}</div>`;
+    return `${topp}${q.rull ? bank : ""}${skriv}`;
+  },
+  mount(root, q) {
+    if (!q.valj) return;
+    root.addEventListener("click", e => {
+      const c = e.target.closest("[data-fkv]");
+      if (c && !q.valt) { const i = +c.dataset.fkv; q.sel.has(i) ? q.sel.delete(i) : q.sel.add(i); c.setAttribute("aria-pressed", q.sel.has(i)); return; }
+      if (e.target.closest(".fk-kontroll")) this.kontrollera(root, q);
+    });
+  },
+  kontrollera(root, q) {
+    if (q.valt) return; q.valt = true;
+    let ratt = 0, fel = [];
+    q.chips.forEach((c, i) => { const b = root.querySelector(`[data-fkv="${i}"]`), vald = q.sel.has(i);
+      if (vald && c.r) { b.classList.add("is-right"); ratt++; } else if (vald) { b.classList.add("is-wrong"); fel.push(c.t); } else if (c.r) b.classList.add("is-missed"); });
+    const n = q.chips.filter(c => c.r).length;
+    q.valjOk = ratt === n && !fel.length; q.valjText = `Du valde ${ratt} av ${n} rätta begrepp${fel.length ? ` och ${fel.length} som inte passar` : ""}.`;
+    const svar = root.querySelector(".fk-valsvar"); svar.hidden = false;
+    svar.innerHTML = q.valjOk ? "Rätt val! Använd nu orden i din förklaring." : `${q.valjText} ${fel.length ? `<b>${fel.map(esc).join(", ")}</b> passar inte här. ` : ""}De gröna orden är de som behövs.`;
+    root.querySelector(".fk-kontroll").hidden = true;
+    root.querySelector(".fk-del2").hidden = false;
   },
   grade(root, q) {
+    if (q.valj) this.kontrollera(root, q);
     q.locked = true;
     const ta = root.querySelector(".fk-text"), text = ta.value.trim(); ta.readOnly = true;
     const lista = q.v.begrepp.map(b => ({ b, ok: !!text && begreppFinns(text, b) }));
     const right = lista.filter(x => x.ok).length, total = lista.length;
-    const verdict = !text ? "Du skrev ingen förklaring." : right === total ? "Alla begrepp är med!" : `Du använde ${right} av ${total} begrepp.`;
-    return { ok: !!text && right === total, right, total, part: right > 0 && right < total, verdict,
-      facit: `<ul class="fk-check">${lista.map(x => `<li class="${x.ok ? "ja" : "nej"}">${x.ok ? "✔" : "✗"} ${esc(begreppVisa(x.b))}</li>`).join("")}</ul>
+    const felOrd = q.valj ? q.chips.filter(c => !c.r && text && begreppFinns(text, c.t)).map(c => c.t) : [];
+    let verdict = !text ? "Du skrev ingen förklaring." : right === total ? "Alla begrepp är med!" : `Du använde ${right} av ${total} begrepp.`;
+    if (q.valj) verdict = `${q.valjText} ${verdict}`;
+    const ok = !!text && right === total && (!q.valj || q.valjOk);
+    return { ok, right, total, part: !ok && right > 0, verdict,
+      facit: `<ul class="fk-check">${lista.map(x => `<li class="${x.ok ? "ja" : "nej"}">${x.ok ? "✔" : "✗"} ${esc(begreppVisa(x.b))}</li>`).join("")}${felOrd.map(t => `<li class="nej">⚠ ${esc(t)} passar inte här</li>`).join("")}</ul>
         <p class="fl">Exempel på en bra förklaring</p><p>${MD.inline(q.v.modell)}</p>
         <p class="fk-tips">Begreppen kontrolleras automatiskt. Jämför också själv: hänger din förklaring ihop lika bra som exemplet?</p>` };
   }
@@ -825,7 +870,7 @@ function variantText(t, v) {
   if (t.typ === "kvarktabell") return "Symboler och namn blandas varje gång";
   if (t.typ === "dratabell") return v.rader.map(r => `<b>${esc(r[0])}</b> → ${r.slice(1).map(x => TYPER.dratabell.visa(x, true)).join(" → ")}`).join(" · ");
   if (t.typ === "dra") return v.par.map(([b, d]) => `<b>${esc(b)}</b> → ${esc(d)}`).join(" · ");
-  if (t.typ === "forklara") return `${esc(v.fraga)} Begrepp: <b>${v.begrepp.map(b => esc(begreppVisa(b))).join(", ")}</b><br><i>${MD.inline(v.modell)}</i>`;
+  if (t.typ === "forklara") return `${esc(v.fraga)} Begrepp: <b>${v.begrepp.map(b => esc(begreppVisa(b))).join(", ")}</b>${v.fel ? ` · välj: <b>${(v.valj || v.begrepp.map(begreppVisa)).map(esc).join(", ")}</b> <i>(passar inte: ${v.fel.map(esc).join(", ")})</i>` : ""}<br><i>${MD.inline(v.modell)}</i>`;
   if (t.typ === "flerval") return `${esc(v.fraga)} Rätt: <b>${esc(v.alt.find(a => a.s === "ratt").t)}</b>`;
   if (t.typ === "santfalskt") return v.pst.map(([x, y]) => `${esc(x)} <b>${y ? "Sant" : "Falskt"}</b>`).join(" · ");
   if (t.typ === "udda") return (v.fragor || [v]).map(f => `${f.ord.map(esc).join(" · ")} → <b>${esc(f.svar)}</b>`).join("<br>");

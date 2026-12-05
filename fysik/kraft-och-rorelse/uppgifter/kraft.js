@@ -131,7 +131,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Repet drar i lådan: dragkraften pekar ut från lådan och tyngdkraften rakt ner](bilder/kraftpil-drag.svg)",
         fraga: "Ett rep drar lådan åt höger. Vilka krafter verkar på lådan, och åt vilket håll? Förklara varifrån krafterna kommer.",
-        begrepp: ["dragkraft", "tyngdkraft", "höger", "ner|nedåt", "jorden"],
+        begrepp: ["dragkraft", "tyngdkraft", "höger", "ner|nedåt", "jorden"], valj: ["dragkraft", "tyngdkraft"], fel: ["luftmotstånd", "centripetalkraft", "tröghet"],
         modell: "Repet drar i lådan, så det verkar en **dragkraft** åt **höger**. **Jorden** drar i lådan, så det verkar också en **tyngdkraft** rakt **ner**." }
     ] },
 
@@ -209,7 +209,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["tyngd-rakna"],
     varianter: [
       { fraga: "Kalle säger: \"På månen blir man lättare, så ens massa blir mindre.\" Har Kalle rätt? Förklara.",
-        begrepp: ["massa", "tyngd", "samma|lika stor|densamma", "månen drar|drar svagare|svagare"],
+        begrepp: ["massa", "tyngd", "samma|lika stor|densamma", "månen drar|drar svagare|svagare"], valj: ["massa", "tyngd"], fel: ["tröghet", "tyngdpunkt", "friktion"],
         modell: "Kalle har fel. **Massan** är **lika stor** överallt, eftersom kroppen innehåller lika mycket materia. Det som blir mindre är **tyngden**, **eftersom** månen **drar svagare** än jorden." }
     ] },
 
@@ -255,7 +255,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![En hög och smal kloss som lutar. Lodlinjen hamnar utanför hörnet](bilder/valta-4.svg)",
         fraga: "Förklara varför klossen välter.",
-        begrepp: ["tyngdpunkt", "lodlinje", "stödyta", "utanför"],
+        begrepp: ["tyngdpunkt", "lodlinje", "stödyta", "utanför"], valj: ["tyngdpunkt", "lodlinje", "stödyta"], fel: ["friktion", "motkraft", "tröghet"],
         modell: "**Lodlinjen** från **tyngdpunkten** hamnar **utanför** **stödytan**. **Därför** välter klossen." }
     ] },
 
@@ -281,7 +281,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Två klossar lutar lika mycket. Den låga och breda faller tillbaka. Den höga och smala välter.](bilder/stadig.svg)",
         fraga: "Klossarna lutar lika mycket. Förklara varför den låga och breda klossen faller tillbaka, men den höga och smala välter.",
-        begrepp: ["tyngdpunkt", "stödyta", "lodlinje", "inom", "utanför"],
+        begrepp: ["tyngdpunkt", "stödyta", "lodlinje", "inom", "utanför"], valj: ["tyngdpunkt", "lodlinje", "stödyta"], fel: ["friktion", "hävstång", "tröghet"],
         modell: "Den låga klossen har låg **tyngdpunkt** och stor **stödyta**. **Därför** hamnar **lodlinjen** **inom** stödytan och klossen faller tillbaka. Den höga klossen har hög tyngdpunkt och liten stödyta. **Därför** hamnar lodlinjen **utanför** stödytan och klossen välter." }
     ] },
 

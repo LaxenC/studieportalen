@@ -524,3 +524,14 @@ a.ghostbtn{text-decoration:none;white-space:nowrap}
 .nytt:not([open]){padding:8px 16px}
 .ova-tillbaka{margin:0 0 10px}
 .ova-tillbaka a{text-decoration:none}
+
+/* Förklara: välj stöd och välj begrepp */
+.stodval{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.stodval button{font:inherit;font-size:.9rem;font-weight:700;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.stodval button[aria-checked="true"]{border-color:var(--green);background:var(--green-bg)}
+.fk-steg{display:grid;gap:8px;margin-bottom:10px}
+.fk-st{margin:0}
+.fk-vf{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.fk-vf .vfopt{padding:10px 10px}
+.fk-kontroll{justify-self:start}
+.fk-valsvar{margin:0;font-weight:600}

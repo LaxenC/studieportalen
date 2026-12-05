@@ -14,7 +14,7 @@ function hittaUppgift(id) {
 function visaUppgift(vi) {
   const { o, t, L } = UPP, T = TYPER[t.typ];
   if (vi === undefined) vi = rnd(t.varianter.length);
-  const q = { uid: "up" + (++qCounter), task: t, v: t.varianter[vi], niva: L, omrade: t.kapitel, rull: (t.rullista || []).includes(L) };
+  const q = { uid: "up" + (++qCounter), task: t, v: t.varianter[vi], niva: L, omrade: t.kapitel, rull: (t.rullista || []).includes(L) && !/[?&]stod=(valj|inga)/.test(location.search), valj: /[?&]stod=valj/.test(location.search) };
   T.setup && T.setup(q); UPP.vi = vi; UPP.q = q;
   const k = kapitelAv(o, t.kapitel), nivaer = [...new Set(nivaerFor(o, t, "alla").map(x => x.niva).concat(grundNivaer(t)))].sort();
   document.title = t.titel;

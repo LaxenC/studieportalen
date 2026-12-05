@@ -39,7 +39,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["rotation-central"],
     varianter: [
       { fraga: "Jorden gör två rörelser samtidigt. Beskriv dem och förklara vilken som är en rotationsrörelse och vilken som är en centralrörelse.",
-        begrepp: ["rotationsrörelse", "centralrörelse", "själv", "solen"],
+        begrepp: ["rotationsrörelse", "centralrörelse", "själv", "solen"], valj: ["rotationsrörelse", "centralrörelse"], fel: ["centrifugalkraft", "tröghet", "friktion"],
         modell: "Jorden snurrar runt **sig själv**. Mittpunkten ligger i jorden, så det är en **rotationsrörelse**. Den ger dag och natt. Jorden rör sig också runt **solen**. Mittpunkten ligger utanför jorden, så det är en **centralrörelse**. Den tar ett år." }
     ] },
 
@@ -84,7 +84,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Snöret går av. Bollen fortsätter rakt fram.](bilder/snoret-klipps.svg)",
         fraga: "Förklara varför bollen åker i en cirkel när du snurrar den – och vad som händer när snöret går av.",
-        begrepp: ["centripetalkraft", "mitten|inåt", "tröghet", "rakt fram"],
+        begrepp: ["centripetalkraft", "mitten|inåt", "tröghet", "rakt fram"], valj: ["centripetalkraft", "tröghet"], fel: ["centrifugalkraft", "friktion", "tyngdpunkt"],
         modell: "Snöret drar bollen **inåt**, mot **mitten**. Det är **centripetalkraften**. Den gör att bollen hela tiden ändrar riktning och åker i en cirkel. När snöret går av försvinner kraften. Bollen har **tröghet**, **därför** fortsätter den **rakt fram**." }
     ] },
 
@@ -118,7 +118,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["centrifugal"],
     varianter: [
       { fraga: "I en centrifug åker kläderna runt i en trumma med hål. Förklara hur vattnet kommer ut ur kläderna.",
-        begrepp: ["centripetalkraft", "tröghet", "rakt fram", "hål"],
+        begrepp: ["centripetalkraft", "tröghet", "rakt fram", "hål"], valj: ["centripetalkraft", "tröghet"], fel: ["centrifugalkraft", "luftmotstånd", "tyngdkraft"],
         modell: "Trummans vägg trycker kläderna inåt – det är **centripetalkraften**. Vattnet har **tröghet** och vill fortsätta **rakt fram**. Där det finns **hål** finns ingen vägg som trycker vattnet inåt. **Därför** fortsätter vattnet rakt fram, ut genom hålen." }
     ] },
 
@@ -156,7 +156,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["fritt-fall"],
     varianter: [
       { fraga: "En astronaut på månen släppte en hammare och en fjäder samtidigt. De landade samtidigt. På jorden landar hammaren först. Förklara varför.",
-        begrepp: ["luft", "luftmotstånd", "vakuum|ingen luft", "lika snabbt"],
+        begrepp: ["luft", "luftmotstånd", "vakuum|ingen luft", "lika snabbt"], valj: ["luftmotstånd", "vakuum"], fel: ["massa", "friktion", "tröghet"],
         modell: "På jorden finns **luft**. Fjädern har stor yta och bromsas av **luftmotståndet**. På månen finns **ingen luft** – det är **vakuum**. Där finns inget luftmotstånd. **Därför** faller allt **lika snabbt**, och hammaren och fjädern landar samtidigt." }
     ] },
 
@@ -181,7 +181,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Den släppta bollen faller rakt ner. Den kastade bollen åker i en båge. De är på samma höjd varje sekund.](bilder/kastrorelse.svg)",
         fraga: "En boll släpps och en annan kastas rakt fram samtidigt. Förklara varför de landar samtidigt.",
-        begrepp: ["tyngdkraft", "nedåt", "framåt", "samtidigt"],
+        begrepp: ["tyngdkraft", "nedåt", "framåt", "samtidigt"], valj: ["tyngdkraft"], fel: ["friktion", "motkraft", "centripetalkraft"],
         modell: "**Tyngdkraften** drar båda bollarna **nedåt** lika mycket. Den påverkar bara hastigheten nedåt. Hastigheten **framåt** ändras inte. **Därför** faller båda bollarna lika fort och landar **samtidigt**." }
     ] }
 ]);

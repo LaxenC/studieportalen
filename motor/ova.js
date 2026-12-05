@@ -4,7 +4,9 @@
    ===================================================================== */
 const COUNTS = [5, 10, 15, 20, "loop"];
 const $ = id => document.getElementById(id);
-const OVA = { o: null, kapitel: "mix", avsnitt: null, level: 2, count: 10, feedback: "each" };
+const OVA = { o: null, kapitel: "mix", avsnitt: null, level: 2, count: 10, feedback: "each", stod: "ord" };
+// Stöd i Förklara: "ord" = orden visas, "valj" = eleven väljer bland ord (några passar inte), "inga" = inga ord
+const STOD = [["ord", "Orden visas"], ["valj", "Välj själv bland ord"], ["inga", "Inga ord"]];
 const OV = {};
 let qCounter = 0;
 
@@ -111,6 +113,7 @@ function renderOva() {
     + `<button type="button" class="card level utmaning c-green" role="radio" data-level="6" aria-checked="${OVA.level === 6}" aria-label="Förklara med begrepp">
     <span class="utm-ic" aria-hidden="true">💬</span><span class="utm-t fk-t">Förklara</span><span class="radio"></span></button>`;
   $("nivaNote").textContent = OVA.level === 6 ? "Förklara med begrepp: skriv egna förklaringar. Gör detta när du känner dig trygg med faktafrågorna." : OVA.level === 5 ? "Utmaning: uppgifter utanför kunskapskraven – för dig som vill lite mer." : ak === "alla" ? "" : `Nivåerna är anpassade för åk ${ak}.`;
+  if (OVA.level === 6) $("nivaNote").insertAdjacentHTML("beforeend", `<span class="stodval" role="radiogroup" aria-label="Stöd">${STOD.map(([k, t]) => `<button type="button" role="radio" data-stod="${k}" aria-checked="${OVA.stod === k}">${t}</button>`).join("")}</span>`);
   $("counts").innerHTML = COUNTS.map(c => `<button type="button" role="radio" data-count="${c}" aria-checked="${OVA.count === c}" ${c === "loop" ? 'class="inf" title="Uppgifterna fortsätter tills du väljer att avsluta"' : ""}>${c === "loop" ? "Löpande" : c}</button>`).join("");
   const loop = OVA.count === "loop"; if (loop) OVA.feedback = "each";
   document.querySelectorAll("[data-fb]").forEach(b => { b.setAttribute("aria-checked", b.dataset.fb === OVA.feedback); b.setAttribute("aria-disabled", loop && b.dataset.fb === "end"); });
@@ -156,7 +159,8 @@ function skapaFraga(kap, niva, used, senast) {
     used.set(nyckel(task), [...anv(task), task.id + "#" + vi]);
     const nv = OV.forklara ? nivaerFor(o, task, ak).slice(0, 1) : nivaerFor(o, task, ak).filter(x => x.niva === L);
     const orig = nv.map(x => x.orig), NL = OV.forklara ? (nv[0] ? nv[0].niva : 1) : L;
-    const q = { uid: "q" + (++qCounter), task, v: task.varianter[vi], niva: NL, omrade: kap, rull: orig.some(n => (task.rullista || []).includes(n)) };
+    const q = { uid: "q" + (++qCounter), task, v: task.varianter[vi], niva: NL, omrade: kap,
+      rull: OV.forklara ? OVA.stod === "ord" : orig.some(n => (task.rullista || []).includes(n)), valj: OV.forklara && OVA.stod === "valj" };
     TYPER[task.typ].setup && TYPER[task.typ].setup(q);
     return q;
   }
@@ -296,6 +300,7 @@ function ovaKlick(e) {
   if (b.dataset.info) { e.stopPropagation(); oppnaPlugga(b.dataset.info, null, false); return; }
   if (b.dataset.area) { if (b.dataset.area !== OVA.kapitel) OVA.avsnitt = null; OVA.kapitel = b.dataset.area; }
   else if (b.dataset.level) OVA.level = +b.dataset.level;
+  else if (b.dataset.stod) OVA.stod = b.dataset.stod;
   else if (b.dataset.count) OVA.count = b.dataset.count === "loop" ? "loop" : +b.dataset.count;
   else if (b.dataset.fb) { if (b.getAttribute("aria-disabled") === "true") return; OVA.feedback = b.dataset.fb; }
   else if (b.id === "avBort") OVA.avsnitt = null;

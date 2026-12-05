@@ -72,7 +72,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![En tjej går framåt och bär en väska.](bilder/bara-vaska-utan.svg)",
         fraga: "Du lyfter upp en väska från golvet och bär den sedan rakt fram genom korridoren. Förklara i vilket av fallen du uträttar ett arbete på väskan.",
-        begrepp: ["arbete", "kraft", "rörelse", "riktning|håll"],
+        begrepp: ["arbete", "kraft", "rörelse", "riktning|håll"], valj: ["arbete", "kraft"], fel: ["effekt", "friktion", "tyngdpunkt"],
         modell: "När jag lyfter väskan drar handen uppåt och väskan rör sig uppåt. **Kraften** och **rörelsen** har samma **riktning**, så jag uträttar ett **arbete**. När jag bär väskan rakt fram drar handen fortfarande uppåt, men väskan rör sig framåt. Kraften och rörelsen har olika riktning. **Därför** uträttar jag inget arbete på väskan." }
     ] },
 
@@ -155,7 +155,7 @@ Portal.uppgifter([
     typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["havstang", "gyllene"],
     varianter: [
       { fraga: "Varför sitter handtaget på en dörr långt från gångjärnen? Använd orden hävstång och vridningspunkt.",
-        begrepp: ["hävstång", "vridningspunkt", "kraft", "väg|sträcka"],
+        begrepp: ["hävstång", "vridningspunkt", "kraft", "väg|sträcka"], valj: ["hävstång", "vridningspunkt", "kraft"], fel: ["tyngdpunkt", "friktion", "effekt"],
         modell: "Dörren är en **hävstång** och gångjärnen är **vridningspunkten**. Handtaget sitter långt från gångjärnen, så armen blir lång och handen åker en lång **väg**. Det man vinner i kraft förlorar man i väg. **Därför** behövs mindre **kraft** för att öppna dörren." }
     ] },
 
@@ -231,7 +231,7 @@ Portal.uppgifter([
     varianter: [
       { bild: "![Ahmed står nedanför en trappa som är 3 m hög.](bilder/trappa.svg)",
         fraga: "Ahmed går uppför trappan en dag och springer upp nästa dag. Förklara vad som händer med arbetet och med effekten.",
-        begrepp: ["arbete", "effekt", "tid", "lika"],
+        begrepp: ["arbete", "effekt", "tid", "lika"], valj: ["arbete", "effekt", "tid"], fel: ["hävstång", "tröghet", "friktion"],
         modell: "Ahmed lyfter sig lika högt med samma kraft båda gångerna. **Därför** blir **arbetet** **lika** stort. När han springer uträttar han arbetet på kortare **tid**. Samma arbete på kortare tid ger större **effekt**." }
     ] }
 
