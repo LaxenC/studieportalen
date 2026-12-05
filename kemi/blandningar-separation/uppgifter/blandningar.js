@@ -167,7 +167,7 @@ Portal.uppgifter([
       { grupper: ["Lösning", "Suspension", "Emulsion"],
         saker: [["Klar, men kan ha färg", 0],
                 ["Fasta korn som sjunker till botten", 1],
-                ["Droppar av en vätska i en annan vätska", 2],
+                ["Små droppar av en vätska som inte löser sig i den andra vätskan", 2],
                 ["Sockervatten", 0], ["Sand som rörs runt i vatten", 1], ["Olja som skakas med vatten", 2]] }
     ] },
 
