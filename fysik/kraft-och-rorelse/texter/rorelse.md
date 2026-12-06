@@ -263,6 +263,12 @@ Luftmotstånd uppstår bara när kroppen rör sig genom luften, eller när lufte
 
 En fallskärm har en mycket stor yta. **Därför** får den ett stort luftmotstånd, och fallskärmshopparen landar mjukt. Tävlingscyklister vill i stället ha litet luftmotstånd. De böjer sig framåt så att ytan blir mindre.
 
+### Vad landar först?
+
+Släpper du ett platt papper och ett ihopskrynklat papper samtidigt, landar det skrynklade först – fast båda väger lika mycket. Det platta pappret har större yta och får större luftmotstånd.
+
+Släpper du i stället två kroppar med **samma form och storlek**, till exempel två lika stora bollar där den ena är tyngre, landar de samtidigt. De får lika stort luftmotstånd **eftersom** formen är densamma. Det är alltså formen och storleken – inte massan – som gör att saker faller olika fort i luften. (Är den ena kroppen väldigt lätt, som en pingisboll, kan den ändå hamna lite efter.)
+
 Även vatten håller emot en kropp som rör sig. Fiskar har en smal, spetsig kropp som gör att vattnet håller emot så lite som möjligt.
 
 > **Begrepp**
