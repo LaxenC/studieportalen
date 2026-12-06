@@ -14,7 +14,7 @@ Portal.uppgifter([
                 ["Luft", 1], ["Saltvatten", 1], ["Müsli", 1], ["Saft", 1]] },
       { grupper: ["Rent ämne", "Blandning"],
         saker: [["Silver", 0], ["Koldioxid", 0], ["Koppar", 0],
-                ["Havsvatten", 1], ["Te", 1], ["Granit", 1], ["Sand och vatten", 1]] }
+                ["Havsvatten", 1], ["Te", 1], ["Sand och vatten", 1]] }
     ] },
 
   { id: "bl-blandning-flerval", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Rena ämnen och blandningar",
