@@ -322,7 +322,7 @@ document.addEventListener("keydown", e => {
 
 // Visar Öva-vyn. p = { kapitel, avsnitt, stjarnor, kor }
 function visaOva(o, p, el) {
-  OV.quiz = null;
+  OV.quiz = null; OV.quizOmr = null;
   OVA.o = o; OVA.fran = p.fran && /^#\//.test(p.fran) ? p.fran : null;
   if (p.kapitel && kapitelAv(o, p.kapitel)) { OVA.kapitel = p.kapitel; OVA.avsnitt = p.avsnitt || null; }
   else if (OVA.kapitel !== "mix" && !kapitelAv(o, OVA.kapitel)) { OVA.kapitel = "mix"; OVA.avsnitt = null; }

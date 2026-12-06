@@ -60,6 +60,7 @@ function planMal(p, m, i) {
     <div class="plan-rubrik"><span class="plan-nr">${i + 1}</span><h2>${esc(m.text)}</h2>
       <label class="plan-check"><input type="checkbox" data-planmal="${p.id}|${i}"${klar ? " checked" : ""}> Jag kan det här</label></div>
     ${rader ? `<ul class="plan-avlista">${rader}</ul>` : ""}
+    ${m.quiz ? `<p class="plan-quiz"><a class="start" href="#/quiz/${encodeURIComponent(m.quiz)}?fran=${encodeURIComponent("#/plan/" + p.id)}">🎯 Testa dig – quiz</a></p>` : ""}
     ${m.saknas || !rader ? `<p class="plan-saknas">🚧 ${esc(m.saknas || "Det här finns inte i portalen än.")}</p>` : ""}</li>`;
 }
 

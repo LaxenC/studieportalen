@@ -212,7 +212,7 @@ async function route() {
   if (d[2] === "las" && d[3] && AKTUELLT.nyckel.startsWith(`las:${d[0]}/${d[1]}/${d[3]}:${AK()}`) && vy().querySelector(".avmeny")) { scrollaTill(d[4]); return; }
   if (!d.length) { AKTUELLT.nyckel = ""; return visaStart(); }
   if (d[0] === "plan" && d[1]) return visaPlan(d[1]);
-  if (d[0] === "quiz" && d[1]) return visaQuiz(d[1]);
+  if (d[0] === "quiz" && d[1]) return visaQuiz(d[1], p.fran);
   const a = amneAv(d[0]); if (!a) { AKTUELLT.nyckel = ""; return visaStart(); }
   if (d.length === 1) { AKTUELLT.nyckel = ""; return visaAmne(a); }
   const o = Portal.omraden[d[1]]; if (!o || o.amne !== a.id) return visaAmne(a);
