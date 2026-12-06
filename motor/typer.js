@@ -63,7 +63,7 @@ TYPER.lucktext = {
     return `<p class="cloze">${q.parts.map(p => {
       if (!p.blank) return esc(p.t).replace(/\n/g, "<br>");
       const id = `b${i++}`;
-      if (q.rull) return `<select class="blank" id="${q.uid}-${id}" aria-label="Lucka ${i}"><option value="">Välj …</option>${q.opts.map(o => `<option>${esc(o)}</option>`).join("")}</select>`;
+      if (q.rull) return `<select class="blank" id="${q.uid}-${id}" aria-label="Lucka ${i}"><option value="">Välj …</option>${q.opts.map(o => { const en = (q.v.engelska || q.task.engelska || {})[o]; return `<option value="${esc(o)}">${esc(o)}${en ? ` (${esc(en)})` : ""}</option>`; }).join("")}</select>`;
       return `<input class="blank" id="${q.uid}-${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lucka ${i}" size="${Math.max(8, p.raw.length + 2)}">`;
     }).join("")}</p>`;
   },

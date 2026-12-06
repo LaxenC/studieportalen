@@ -69,6 +69,7 @@ Portal.uppgifter([
   { id: "bl-losning-luck", kapitel: "blandningar", avsnitt: ["losning"], titel: "Löst ämne och lösningsmedel",
     typ: "lucktext", nivaer: [0, 1], rullista: [0, 1], punkter: ["losning", "lost-amne", "losningsmedel"],
     ordlista: ["löst ämne", "lösningsmedel", "lösning"],
+    engelska: { "löst ämne": "solute", "lösningsmedel": "solvent", "lösning": "solution" },
     varianter: [
       { rubrik: "Fyll i rätt ord.",
         text: "Lisa rör ner socker i vatten. Sockret är [löst ämne] och vattnet är [lösningsmedel].\nSockervattnet är en [lösning]." },
