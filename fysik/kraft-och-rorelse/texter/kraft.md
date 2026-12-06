@@ -201,7 +201,7 @@ Från tyngdpunkten drar man en linje rakt ner. Den kallas *lodlinje*. Den yta so
 
 En kropp med låg tyngdpunkt och stor stödyta står stadigt. Den kan luta mycket innan lodlinjen hamnar utanför stödytan. En hög och smal kropp välter mycket lättare. **Därför** står man stadigare med benen isär, och **därför** lastar man tunga saker längst ner i en lastbil.
 
-![Två klossar lutar lika mycket. Den låga och breda faller tillbaka. Den höga och smala välter.](bilder/stadig.svg)
+![Två klossar som först stod upp (streckat) har lutats lika mycket åt höger. Den låga och breda faller tillbaka. Den höga och smala välter.](bilder/stadig.svg?v=2)
 Bild: Klossarna lutar lika mycket. Bara den höga och smala välter.
 
 > **💬 Förklara så här** {.green}

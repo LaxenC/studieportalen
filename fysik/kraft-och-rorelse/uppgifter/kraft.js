@@ -279,8 +279,8 @@ Portal.uppgifter([
   { id: "kr-stadig-forklara", kapitel: "kraft", avsnitt: ["tyngdpunkt"], titel: "Förklara: vilken står stadigt?",
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["stadig"],
     varianter: [
-      { bild: "![Två klossar lutar lika mycket. Den låga och breda faller tillbaka. Den höga och smala välter.](bilder/stadig.svg)",
-        fraga: "Klossarna lutar lika mycket. Förklara varför den låga och breda klossen faller tillbaka, men den höga och smala välter.",
+      { bild: "![Två klossar som först stod upp (streckat) har lutats lika mycket åt höger. Den låga och breda faller tillbaka. Den höga och smala välter.](bilder/stadig.svg?v=2)",
+        fraga: "Klossarna stod först upp (streckat). Sedan lutades de lika mycket åt höger. Förklara varför den låga och breda klossen faller tillbaka, men den höga och smala välter.",
         begrepp: ["tyngdpunkt", "stödyta", "lodlinje", "inom", "utanför"], valj: ["tyngdpunkt", "lodlinje", "stödyta"], fel: ["friktion", "hävstång", "tröghet"],
         modell: "Den låga klossen har låg **tyngdpunkt** och stor **stödyta**. **Därför** hamnar **lodlinjen** **inom** stödytan och klossen faller tillbaka. Den höga klossen har hög tyngdpunkt och liten stödyta. **Därför** hamnar lodlinjen **utanför** stödytan och klossen välter." }
     ] },
