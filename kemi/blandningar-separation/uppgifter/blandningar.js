@@ -38,9 +38,9 @@ Portal.uppgifter([
   { id: "bl-homogen-sortera", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Homogen eller heterogen?",
     typ: "sortera", nivaer: [0, 1, 2], punkter: ["homogen", "heterogen"],
     varianter: [
-      { grupper: ["Homogen – ser likadan ut överallt", "Heterogen – man ser delarna"],
+      { grupper: ["Homogen", "Heterogen"],
         saker: [["Saltvatten", 0], ["Saft", 0], ["Luft", 0], ["Te", 0],
-                ["Müsli", 1], ["Sand och vatten", 1], ["Granit", 1], ["Sallad", 1]] }
+                ["Müsli", 1], ["Sand och vatten", 1], ["Sallad", 1]] }
     ] },
 
   { id: "bl-homogen-flerval", kapitel: "blandningar", avsnitt: ["blandning"], titel: "Homogena och heterogena blandningar",
