@@ -180,6 +180,9 @@ En sak kan balanseras om man stöder den precis under tyngdpunkten. **Därför**
 - En linjal balanserar mitt på, **eftersom** den är jämn.
 - En hammare balanserar nära huvudet, **eftersom** det mesta av massan sitter där.
 
+![En linjal balanserar på ett finger mitt på. En hammare balanserar på ett finger nära huvudet.](bilder/balans-tyngdpunkt.svg)
+Bild: Fingret är precis under tyngdpunkten.
+
 Det är ett enkelt sätt att hitta tyngdpunkten i en kropp som inte är jämn.
 
 ::: fördjupning Tyngdpunkt i ojämna kroppar
