@@ -173,6 +173,15 @@ Bild: I ett rätblock och ett klot ligger tyngdpunkten mitt i kroppen.
 ![En badring som står på kanten. Den lodräta och den vågräta linjen korsas mitt i hålet](bilder/ring-tyngdpunkt.png)
 Bild: I en badring ligger tyngdpunkten mitt i hålet – där det inte finns någon massa alls.
 
+### Balansera på tyngdpunkten
+
+En sak kan balanseras om man stöder den precis under tyngdpunkten. **Därför** kan du hitta tyngdpunkten genom att balansera saken på ett finger.
+
+- En linjal balanserar mitt på, **eftersom** den är jämn.
+- En hammare balanserar nära huvudet, **eftersom** det mesta av massan sitter där.
+
+Det är ett enkelt sätt att hitta tyngdpunkten i en kropp som inte är jämn.
+
 ::: fördjupning Tyngdpunkt i ojämna kroppar
 I en kropp som inte är jämn ligger tyngdpunkten inte mitt i. I en pyramid finns mest massa längst ner, och tyngdpunkten ligger bara en fjärdedel av höjden upp. På en gungbräda kan ett litet barn som sitter långt ut balansera en vuxen som sitter nära mitten – massa som är långt bort räknas mer.
 :::
