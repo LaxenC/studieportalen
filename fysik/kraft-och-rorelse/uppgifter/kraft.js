@@ -215,6 +215,57 @@ Portal.uppgifter([
 
   /* ---------------- Tyngdpunkt, lodlinje och stödyta ---------------- */
 
+  { id: "kr-tp-vad", kapitel: "kraft", avsnitt: ["tyngdpunkt"], titel: "Vad är tyngdpunkten?",
+    typ: "flerval", nivaer: [0, 1], punkter: ["tp-begrepp"],
+    varianter: [
+      { fraga: "Vad är en kropps tyngdpunkt?",
+        alt: [ { t: "Mitten av kroppens massa", s: "ratt", f: "det är som om all massa var samlad i den punkten." },
+               { t: "Den tyngsta delen av kroppen", s: "fel", f: "tyngdpunkten är mitten av massan, inte den tyngsta delen." },
+               { t: "Punkten där kroppen står på marken", s: "fel", f: "det är stödytan. Tyngdpunkten är mitten av massan." } ] },
+      { fraga: "Var ligger tyngdpunkten i en jämn kropp, till exempel ett rätblock eller ett klot?",
+        alt: [ { t: "Mitt i kroppen", s: "ratt", f: "i en jämn kropp är massan lika fördelad, så mitten av massan är mitt i." },
+               { t: "Längst ner i kroppen", s: "fel", f: "i en jämn kropp ligger tyngdpunkten mitt i." },
+               { t: "Högst upp i kroppen", s: "fel", f: "i en jämn kropp ligger tyngdpunkten mitt i." } ] },
+      { fraga: "Varför ritar man tyngdkraftens pil från tyngdpunkten?",
+        alt: [ { t: "Det är som om all massa var samlad där", s: "ratt", f: "tyngdkraften drar i alla delar, men man kan rita den som en pil från tyngdpunkten." },
+               { t: "Tyngdkraften drar bara i den punkten", s: "fel", f: "tyngdkraften drar i varje liten del. Men det blir samma som en pil från tyngdpunkten." },
+               { t: "Där är kroppen tyngst", s: "fel", f: "tyngdpunkten är mitten av massan – det är som om all massa var samlad där." } ] }
+    ] },
+
+  { id: "kr-tp-bild", kapitel: "kraft", avsnitt: ["tyngdpunkt"], titel: "Var ligger tyngdpunkten?",
+    typ: "flerval", nivaer: [1, 2], punkter: ["tp-begrepp"],
+    varianter: [
+      { bild: "![Ett stående rätblock med tre numrerade prickar](bilder/tp-ratblock.svg)", fraga: "Vilken prick visar tyngdpunkten i rätblocket?",
+        alt: [ { t: "Prick 2", s: "ratt", f: "rätblocket är jämnt, så tyngdpunkten ligger mitt i." },
+               { t: "Prick 1", s: "fel", f: "prick 1 ligger för långt ner. I en jämn kropp ligger tyngdpunkten mitt i." },
+               { t: "Prick 3", s: "fel", f: "prick 3 ligger uppe i hörnet. I en jämn kropp ligger tyngdpunkten mitt i." } ] },
+      { bild: "![Ett klot med tre numrerade prickar](bilder/tp-klot.svg)", fraga: "Vilken prick visar tyngdpunkten i klotet?",
+        alt: [ { t: "Prick 1", s: "ratt", f: "klotet är likadant åt alla håll, så tyngdpunkten ligger i mitten." },
+               { t: "Prick 2", s: "fel", f: "prick 2 är där klotet nuddar marken – det är stödytan, inte tyngdpunkten." },
+               { t: "Prick 3", s: "fel", f: "prick 3 ligger vid kanten. Tyngdpunkten ligger mitt i klotet." } ] },
+      { bild: "![Ett liggande rätblock med tre numrerade prickar](bilder/tp-liggande.svg)", fraga: "Vilken prick visar tyngdpunkten i det liggande rätblocket?",
+        alt: [ { t: "Prick 3", s: "ratt", f: "mitt i både på längden och på höjden." },
+               { t: "Prick 1", s: "fel", f: "prick 1 ligger för långt till vänster och för långt ner." },
+               { t: "Prick 2", s: "fel", f: "prick 2 ligger för långt till höger och för högt upp." } ] },
+      { bild: "![Ett lutande rätblock med tre numrerade prickar](bilder/tp-lutande.svg)", fraga: "Rätblocket lutar. Vilken prick visar tyngdpunkten?",
+        alt: [ { t: "Prick 1", s: "ratt", f: "tyngdpunkten ligger fortfarande mitt i blocket. Dra diagonalerna – de korsas i prick 1." },
+               { t: "Prick 2", s: "fel", f: "prick 2 ligger för högt upp i blocket. Tyngdpunkten följer med blocket och ligger mitt i." },
+               { t: "Prick 3", s: "fel", f: "prick 3 ligger för långt ner i blocket. Tyngdpunkten ligger mitt i." } ] }
+    ] },
+
+  { id: "kr-tp-ojamn", kapitel: "kraft", avsnitt: ["tyngdpunkt"], titel: "Tyngdpunkt i ojämna kroppar",
+    typ: "flerval", nivaer: [3], punkter: ["tp-begrepp"],
+    varianter: [
+      { bild: "![En hammare med tre numrerade prickar](bilder/tp-hammare.svg)", fraga: "Huvudet på hammaren är av tung metall och skaftet av lätt trä. Vilken prick visar tyngdpunkten?",
+        alt: [ { t: "Prick 3", s: "ratt", f: "det mesta av massan finns i huvudet, så tyngdpunkten ligger nära huvudet." },
+               { t: "Prick 1", s: "fel", f: "prick 1 ligger mitt på hammaren, men hammaren är inte jämn. Mest massa finns i huvudet." },
+               { t: "Prick 2", s: "fel", f: "prick 2 ligger vid den lätta änden. Tyngdpunkten ligger nära den tunga delen." } ] },
+      { bild: "![En pyramid med tre numrerade prickar](bilder/tp-pyramid.svg)", fraga: "Pyramiden är av samma material rakt igenom. Vilken prick visar tyngdpunkten?",
+        alt: [ { t: "Prick 1", s: "ratt", f: "pyramiden har mest massa längst ner, så tyngdpunkten ligger lågt – en fjärdedel av höjden upp." },
+               { t: "Prick 2", s: "fel", f: "prick 2 ligger halvvägs upp. Men pyramiden har mest massa längst ner, så tyngdpunkten ligger lägre." },
+               { t: "Prick 3", s: "fel", f: "prick 3 ligger högt upp, där det finns lite massa. Tyngdpunkten ligger lågt." } ] }
+    ] },
+
   { id: "kr-begrepp-dra", kapitel: "kraft", avsnitt: ["tyngdpunkt"], titel: "Tyngdpunkt, lodlinje och stödyta",
     typ: "dra", nivaer: [0, 1], punkter: ["tp-begrepp"],
     varianter: [
