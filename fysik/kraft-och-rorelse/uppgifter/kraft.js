@@ -188,8 +188,8 @@ Portal.uppgifter([
   { id: "kr-manen-tabell", kapitel: "kraft", avsnitt: ["massa-tyngd"], titel: "Massa och tyngd på jorden och månen",
     typ: "lucktext", nivaer: [2], punkter: ["tyngd-rakna"],
     varianter: [
-      { text: "En låda har massan 10 kg på jorden.\nPå månen är lådans massa [10] kg.\nPå jorden är tyngden 10 · 10 = [100] N.\nPå månen är tyngdfaktorn ungefär 1,6, så tyngden är 10 · 1,6 = [16] N." },
-      { text: "En astronaut har massan 80 kg på jorden.\nPå månen är astronautens massa [80] kg.\nPå jorden är tyngden 80 · 10 = [800] N.\nPå månen är tyngdfaktorn ungefär 1,6, så tyngden är 80 · 1,6 = [128] N." }
+      { text: "En låda har massan 10 kg på jorden.\nPå månen är lådans massa [10] kg.\nPå jorden är tyngden 10 · 10 = [100] N.\nPå månen är tyngdfaktorn ungefär 2, så tyngden är 10 · 2 = [20] N." },
+      { text: "En astronaut har massan 80 kg på jorden.\nPå månen är astronautens massa [80] kg.\nPå jorden är tyngden 80 · 10 = [800] N.\nPå månen är tyngdfaktorn ungefär 2, så tyngden är 80 · 2 = [160] N." }
     ] },
 
   { id: "kr-manen-flerval", kapitel: "kraft", avsnitt: ["massa-tyngd"], titel: "Vad händer på månen?",

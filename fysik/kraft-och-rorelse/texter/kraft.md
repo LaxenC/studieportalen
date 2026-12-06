@@ -121,18 +121,20 @@ Talet 10 kallas *tyngdfaktor* (g). Mer exakt är det 9,82 N/kg på jorden.
 
 ### Massa och tyngd på månen
 
-Månen har mycket mindre massa än jorden. **Därför** drar månen mycket svagare. På månen är tyngdfaktorn bara ungefär 1,6 – ungefär en sjättedel av jordens.
+Månen har mycket mindre massa än jorden. **Därför** drar månen mycket svagare. På månen är tyngdfaktorn bara ungefär 1,6. När vi räknar avrundar vi till **2**:
+
+> tyngd på månen = massa · 2
 
 ![Samma låda på 10 kg på jorden och på månen – tyngdkraftspilen är mycket kortare på månen](bilder/jorden-manen.svg)
 
 | | På jorden | På månen |
 |---|---|---|
 | massa | 10 kg | 10 kg |
-| tyngd | ≈ 100 N | ≈ 16 N |
+| tyngd | 10 · 10 = 100 N | 10 · 2 = 20 N |
 
 Lådan har alltså samma massa på månen, men tyngden blir mycket mindre.
 
-Samma sak gäller en astronaut. En astronaut med rymddräkt har massan ungefär 120 kg. På jorden är tyngden ungefär 1 200 N, men på månen bara ungefär 190 N. När astronauten hoppar trycker benen ifrån lika hårt som de skulle göra på jorden. Men månen drar bara ner astronauten med en sjättedel så stor kraft som jorden skulle göra. **Därför** kommer astronauten mycket högre upp och faller långsammare ner igen – ett hopp som är en halv meter högt på jorden kan bli flera meter högt på månen.
+Samma sak gäller en astronaut. En astronaut med rymddräkt har massan ungefär 120 kg. På jorden är tyngden ungefär 1 200 N, men på månen bara ungefär 240 N. När astronauten hoppar trycker benen ifrån lika hårt som de skulle göra på jorden. Men månen drar ner astronauten med mycket mindre kraft än jorden skulle göra. **Därför** kommer astronauten mycket högre upp och faller långsammare ner igen – ett hopp som är en halv meter högt på jorden kan bli flera meter högt på månen.
 
 > **Begrepp**
 > **massa** – hur mycket materia en kropp innehåller, mäts i kilogram (kg)
