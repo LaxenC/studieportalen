@@ -15,7 +15,7 @@ Portal.quiz({
     "bl-losning-flerval#1",
     "bl-losning-sf#2",
     "bl-losning-flerval#2",
-    "bl-alla-typer-sortera#1",
+    "bl-homogen-flerval#1",
     "bl-socker-forklara#1"
   ]
 });
