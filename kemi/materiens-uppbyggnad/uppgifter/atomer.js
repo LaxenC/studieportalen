@@ -171,7 +171,7 @@ Portal.uppgifter([
               ["En kemisk förening har samma egenskaper som grundämnena den är gjord av.", false],
               ["Syrgas (O₂) är en molekyl.", true],
               ["Vatten är ett grundämne.", false],
-              ["Koksalt är en kemisk förening av natrium och klor.", true],
+              ["Syrgas (O₂) är en kemisk förening.", false],
               ["I formeln CO₂ visar 2:an att det finns två syreatomer.", true]] }
     ] },
 
