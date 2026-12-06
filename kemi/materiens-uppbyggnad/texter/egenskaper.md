@@ -191,6 +191,8 @@ Fler exempel på kemiska reaktioner:
 - **järn + syre + vatten → rost.** Det ser du när en cykel står ute. Järnet rostar bara om det finns både syre och vatten.
 - **koldioxid + vatten → druvsocker + syre.** Det är *fotosyntesen*. Växterna gör den med hjälp av solljus.
 
+Men när socker löser sig i vatten bildas inget nytt ämne. Sockret och vattnet är bara blandade med varandra – det är en *blandning*, och ingen kemisk reaktion. Sockret finns kvar, och vattnet smakar sött.
+
 ![Två vätgasmolekyler och en syrgasmolekyl blir två vattenmolekyler. Både före och efter finns 4 väteatomer och 2 syreatomer.](bilder/reaktion-atomer.svg)
 Bild: Atomerna byter partner. Det finns lika många atomer före och efter reaktionen.
 
