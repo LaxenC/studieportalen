@@ -52,7 +52,7 @@ Senare upptäckte man att atomen består av ännu mindre delar. Modellen av atom
 Ett *grundämne* är ett ämne som bara består av en sorts atomer. Guld består bara av guldatomer, och kol består bara av kolatomer.
 
 ![Till vänster: guld, som bara består av guldatomer. Till höger: vatten, där väte och syre sitter ihop.](bilder/grundamne-forening.svg)
-Bild: Ett grundämne består av en sorts atomer. I en kemisk förening sitter olika atomer ihop.
+Bild: Ett grundämne består av en sorts atomer. I en kemisk förening sitter olika sorters atomer ihop.
 
 Som jämförelse: i en *kemisk förening* sitter atomer från **olika** grundämnen ihop. Vatten är en kemisk förening, eftersom väte och syre sitter ihop i varje vattenmolekyl. Mer om kemiska föreningar finns längre ner i kapitlet.
 
