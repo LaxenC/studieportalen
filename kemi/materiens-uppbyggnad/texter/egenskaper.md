@@ -186,6 +186,11 @@ En kemisk förändring kallas också en *kemisk reaktion*. Vid en kemisk reaktio
 
 Kort kan man skriva **A + B → C**. Två ämnen reagerar och bildar ett nytt ämne.
 
+Fler exempel på kemiska reaktioner:
+
+- **järn + syre + vatten → rost.** Det ser du när en cykel står ute. Järnet rostar bara om det finns både syre och vatten.
+- **koldioxid + vatten → druvsocker + syre.** Det är *fotosyntesen*. Växterna gör den med hjälp av solljus.
+
 ![Två vätgasmolekyler och en syrgasmolekyl blir två vattenmolekyler. Både före och efter finns 4 väteatomer och 2 syreatomer.](bilder/reaktion-atomer.svg)
 Bild: Atomerna byter partner. Det finns lika många atomer före och efter reaktionen.
 
