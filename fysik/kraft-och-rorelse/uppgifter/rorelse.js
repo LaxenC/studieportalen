@@ -354,6 +354,28 @@ Portal.uppgifter([
               ["Ju fortare du cyklar, desto större luftmotstånd.", true]] }
     ] },
 
+  { id: "ro-luft-paverkar", kapitel: "rorelse", avsnitt: ["luftmotstand"], titel: "Vad påverkar luftmotståndet?",
+    typ: "valjflera", nivaer: [1, 2], punkter: ["luftmotstand"],
+    varianter: [
+      { fraga: "Vilka egenskaper påverkar hur stort luftmotståndet blir?",
+        ratt: ["Hur stor yta som krockar med luften", "Hur fort kroppen rör sig", "Vilken form kroppen har"],
+        fel: ["Hur mycket kroppen väger", "Vilken färg kroppen har", "Hur hård kroppen är"],
+        forklaring: "luftmotståndet beror på hur mycket luft kroppen krockar med. Det påverkas av ytan, farten och formen – men inte av massan eller färgen." }
+    ] },
+
+  { id: "ro-luft-sortera", kapitel: "rorelse", avsnitt: ["luftmotstand"], titel: "Större, mindre eller samma luftmotstånd?",
+    typ: "sortera", nivaer: [1, 2], punkter: ["luftmotstand"],
+    varianter: [
+      { grupper: ["Större luftmotstånd", "Mindre luftmotstånd", "Påverkar inte luftmotståndet"],
+        saker: [["Fallskärmen vecklas ut", 0], ["Cyklisten cyklar fortare", 0], ["Pappret är platt i stället för ihopskrynklat", 0],
+                ["Skidåkaren böjer sig ihop", 1], ["Bilen har en spetsig, slät form", 1], ["Cyklisten cyklar långsammare", 1],
+                ["Bollen är målad i en annan färg", 2], ["Bollen är tyngre men lika stor", 2]] },
+      { grupper: ["Större luftmotstånd", "Mindre luftmotstånd", "Påverkar inte luftmotståndet"],
+        saker: [["Du håller ut en stor skiva när du cyklar", 0], ["Bilen kör på motorväg i stället för i stan", 0], ["Du står upprätt i skidbacken", 0],
+                ["Simmaren har en slät badmössa", 1], ["Du lägger dig ner på pulkan", 1],
+                ["Fallskärmshopparen har en tyngre ryggsäck", 2], ["Bilen är röd i stället för blå", 2]] }
+    ] },
+
   { id: "ro-luft-forklara", kapitel: "rorelse", avsnitt: ["luftmotstand"], titel: "Förklara: fallskärmen",
     typ: "forklara", nivaer: [2], rullista: [2], punkter: ["luftmotstand"],
     varianter: [
