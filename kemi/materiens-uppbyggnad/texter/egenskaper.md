@@ -184,6 +184,8 @@ En kemisk förändring kallas också en *kemisk reaktion*. Vid en kemisk reaktio
 
 **väte + syre → vatten**
 
+Kort kan man skriva **A + B → C**. Två ämnen reagerar och bildar ett nytt ämne.
+
 ![Två vätgasmolekyler och en syrgasmolekyl blir två vattenmolekyler. Både före och efter finns 4 väteatomer och 2 syreatomer.](bilder/reaktion-atomer.svg)
 Bild: Atomerna byter partner. Det finns lika många atomer före och efter reaktionen.
 
@@ -207,6 +209,12 @@ För att släcka en brand tar man bort en av de tre sakerna:
 > **reaktant** – ämne som finns före reaktionen
 > **produkt** – ämne som bildas vid reaktionen
 > **förbränning** – kemisk reaktion där ett ämne reagerar med syre
+
+> **💬 Förklara så här** {.green}
+> *Vad händer när kol reagerar med syre?*<br>
+> Kol och syre reagerar och bildar ett nytt ämne, *koldioxid*: kol + syre → koldioxid.<br>
+> Inga atomer försvinner och inga nya tillkommer. Atomerna byter bara plats så att nya kombinationer bildas.<br>
+> När reaktionen är klar finns bara koldioxid. Allt kol och syre har omvandlats till det nya ämnet.
 
 > **💬 Förklara så här** {.green}
 > *Varför slocknar ett ljus om du sätter ett glas över det?*<br>
