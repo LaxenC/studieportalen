@@ -222,6 +222,12 @@ Bild: Klossarna lutar lika mycket. Bara den höga och smala välter.
 > Då kan bilen luta mycket innan *lodlinjen* hamnar utanför stödytan.<br>
 > **Därför** välter en sportbil inte lätt, inte ens när den svänger fort.
 
+> **💬 Förklara så här** {.green}
+> *Varför ska man packa tunga saker underst när man packar bilen?*<br>
+> Tunga saker längst ner gör att bilens *tyngdpunkt* hamnar lågt.<br>
+> Då kan bilen luta mycket i en kurva innan *lodlinjen* hamnar utanför *stödytan*.<br>
+> **Därför** är bilen stadigare. Lägger man tunga saker i en takbox hamnar tyngdpunkten högt, och bilen välter lättare.
+
 > **Viktigt att komma ihåg**
 > - {#tp-begrepp} *Tyngdpunkten* är mitten av kroppens massa – i en jämn kropp ligger den mitt i. *Lodlinjen* är en linje rakt ner från tyngdpunkten. *Stödytan* är ytan som kroppen står på.
 > - {#valta} Hamnar *lodlinjen* från *tyngdpunkten* inom *stödytan* står kroppen kvar. Hamnar den utanför välter kroppen.
