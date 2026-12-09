@@ -118,9 +118,23 @@ Om man tar bort all luft kallas det *vakuum*. I vakuum finns inget luftmotstånd
 
 På månen finns ingen luft. När astronauten David Scott var på månen 1971 släppte han en hammare och en fjäder samtidigt. De landade samtidigt.
 
+### Tyngdacceleration
+
+I ett fritt fall ökar hastigheten lika mycket varje sekund – med ungefär **10 m/s för varje sekund**. Det kallas *tyngdacceleration*. Mer exakt är den 9,82 m/s per sekund på jorden.
+
+| Tid | Hastighet |
+| --- | --- |
+| 0 s | 0 m/s |
+| 1 s | 10 m/s (36 km/h) |
+| 2 s | 20 m/s (72 km/h) |
+| 3 s | 30 m/s (108 km/h) |
+
+Tyngdaccelerationen är samma tal som *tyngdfaktorn*, 9,82 eller ungefär 10. Det är ingen slump. Båda beskriver hur hårt jorden drar. På månen drar tyngdkraften mycket svagare. **Därför** ökar hastigheten mycket långsammare när något faller där.
+
 > **Begrepp**
 > **fritt fall** – ett fall där bara tyngdkraften verkar, utan luftmotstånd
 > **vakuum** – ett utrymme helt utan luft
+> **tyngdacceleration** – hur snabbt hastigheten ökar i ett fritt fall: ungefär 10 m/s för varje sekund
 
 > **💬 Förklara så här** {.green}
 > *Varför landar ett platt papper långsammare än ett papper som är ihopskrynklat?*<br>
@@ -134,6 +148,7 @@ Jorden drar hårdare i en tung kropp än i en lätt. Men en tung kropp har ocks�
 > **Viktigt att komma ihåg**
 > - {#massa-fall} Massan spelar ingen roll för hur snabbt en kropp faller. Det är formen och *luftmotståndet* som gör att vissa kroppar faller långsammare.
 > - {#fritt-fall} I ett *fritt fall* verkar bara tyngdkraften, och hastigheten ökar. I *vakuum* finns inget luftmotstånd. **Därför** faller allt lika snabbt.
+> - {#tyngdacceleration} I ett fritt fall ökar hastigheten med ungefär 10 m/s för varje sekund. Det kallas *tyngdacceleration*.
 
 ## Kast rakt fram {#kast}
 

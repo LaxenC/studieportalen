@@ -71,7 +71,7 @@ En fullastad lastbil har stor massa. **Därför** behöver den en stark motor f�
 ::: fördjupning G-kraft
 När en bil gör en hård inbromsning eller svänger snabbt trycks du mot sätet. Det beskrivs med *g-kraft*.
 
-**1 g** är den acceleration som tyngdkraften ger – ungefär 10 m/s². Det är vad du känner när du står still. Vid **3 g** trycks du mot sätet med en kraft som är tre gånger så stor som din tyngd.
+**1 g** är [tyngdaccelerationen](#/fysik/kraft-och-rorelse/las/centripetal/fritt-fall), alltså den acceleration som tyngdkraften ger – ungefär 10 m/s². Det är vad du känner när du står still. Vid **3 g** trycks du mot sätet med en kraft som är tre gånger så stor som din tyngd.
 
 - **Berg-och-dalbana:** ungefär 3–4 g i de tuffaste svängarna.
 - **Formel 1:** upp till ungefär 6 g i snabba kurvor och vid hårda inbromsningar. Förarens huvud och hjälm väger ungefär 6,5 kg. Vid 5 g känns det som 32,5 kg som trycker på nacken. **Därför** tränar förarna nackmusklerna mycket.

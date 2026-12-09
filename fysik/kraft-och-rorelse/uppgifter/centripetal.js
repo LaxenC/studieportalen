@@ -160,6 +160,28 @@ Portal.uppgifter([
         modell: "På jorden finns **luft**. Fjädern har stor yta och bromsas av **luftmotståndet**. På månen finns **ingen luft** – det är **vakuum**. Där finns inget luftmotstånd. **Därför** faller allt **lika snabbt**, och hammaren och fjädern landar samtidigt." }
     ] },
 
+  { id: "ce-tyngdacc-flerval", kapitel: "centripetal", avsnitt: ["fritt-fall"], titel: "Tyngdacceleration",
+    typ: "flerval", nivaer: [1, 2], punkter: ["tyngdacceleration"],
+    varianter: [
+      { fraga: "Hur mycket ökar hastigheten varje sekund i ett fritt fall på jorden?",
+        alt: [ { t: "Ungefär 10 m/s", s: "ratt", f: "det kallas tyngdacceleration. Mer exakt är den 9,82 m/s per sekund." },
+               { t: "Ungefär 1 m/s", s: "fel", f: "hastigheten ökar mycket snabbare – ungefär 10 m/s varje sekund." },
+               { t: "Hastigheten är lika stor hela tiden", s: "fel", f: "i ett fritt fall ökar hastigheten hela tiden, med ungefär 10 m/s varje sekund." } ] },
+      { fraga: "En sten faller fritt i 2 sekunder. Ungefär hur stor är hastigheten då?",
+        alt: [ { t: "20 m/s", s: "ratt", f: "hastigheten ökar med 10 m/s varje sekund: 2 · 10 = 20 m/s." },
+               { t: "10 m/s", s: "fel", f: "det är hastigheten efter 1 sekund. Efter 2 sekunder är den 20 m/s." },
+               { t: "2 m/s", s: "fel", f: "hastigheten ökar med 10 m/s varje sekund. Efter 2 sekunder är den 20 m/s." } ] }
+    ] },
+
+  { id: "ce-tyngdacc-lucka", kapitel: "centripetal", avsnitt: ["fritt-fall"], titel: "Tyngdacceleration – fyll i tabellen",
+    typ: "lucktext", nivaer: [1, 2], punkter: ["tyngdacceleration"],
+    varianter: [
+      { rubrik: "En boll faller fritt. Hastigheten ökar med 10 m/s varje sekund.",
+        text: "Efter 1 s: [10] m/s\nEfter 3 s: [30] m/s\nEfter 4 s: [40] m/s" },
+      { rubrik: "Ett äpple faller från ett högt träd. Hastigheten ökar med 10 m/s varje sekund.",
+        text: "Efter 0,5 s: [5] m/s\nEfter 1 s: [10] m/s\nEfter 1,5 s: [15] m/s" }
+    ] },
+
   /* ---------- Kast rakt fram ---------- */
 
   { id: "ce-kast-flerval", kapitel: "centripetal", avsnitt: ["kast"], titel: "Släppt eller kastad?",
