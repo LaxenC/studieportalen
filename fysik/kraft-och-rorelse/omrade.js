@@ -22,7 +22,7 @@ Portal.omrade({
       text: "Vad är en kraft – och varför välter vissa saker?" },
     { id: "rorelse", namn: "Kraft skapar rörelse", farg: "orange", arskurs: [7], bild: '<div class="art"><img src="fysik/kraft-och-rorelse/bilder/kort-rorelse.svg?v=1" alt="" style="height:96px;width:auto"></div>',
       text: "Varför rullar saker vidare – och varför stannar de till slut?" },
-    { id: "newton", namn: "Newtons lagar", farg: "blue", arskurs: [8, 9],
+    { id: "newton", namn: "Newtons lagar", farg: "blue", arskurs: [8, 9], bild: '<div class="art"><img src="fysik/kraft-och-rorelse/bilder/kort-newton.svg?v=1" alt="" style="height:96px;width:auto"></div>',
       text: "Hur kan en raket röra sig i rymden – och vad är g-kraft?" },
     { id: "centripetal", namn: "Centripetalkraft och fritt fall", farg: "purple", arskurs: [7], bild: '<div class="art"><img src="fysik/kraft-och-rorelse/bilder/kort-centripetal.svg?v=1" alt="" style="height:96px;width:auto"></div>',
       text: "Vad håller månen kvar runt jorden – och vad faller fortast?" },

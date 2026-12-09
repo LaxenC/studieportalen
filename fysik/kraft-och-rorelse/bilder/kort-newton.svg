@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <g transform="rotate(20 100 70)">
+    <!-- gaser/flamma -->
+    <path d="M88 104 Q100 140 112 104 Z" fill="#ffa94d"/>
+    <path d="M93 104 Q100 128 107 104 Z" fill="#ffe066"/>
+    <!-- kropp -->
+    <path d="M100 14 Q118 34 118 60 L118 104 L82 104 L82 60 Q82 34 100 14 Z" fill="#e9ecef" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100 14 Q112 26 115 40 L85 40 Q88 26 100 14 Z" fill="#e03131" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="100" cy="62" r="9" fill="#74c0fc" stroke="#333" stroke-width="4"/>
+    <path d="M82 80 L66 104 L82 104 Z M118 80 L134 104 L118 104 Z" fill="#e03131" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <!-- kraftpilar: raketen framåt, gaserna bakåt -->
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="150" y1="58" x2="166" y2="14" stroke="#2f9e44"/>
+    <path d="M155 20 L166 12 L169 25" stroke="#2f9e44" stroke-linejoin="round"/>
+    <line x1="58" y1="96" x2="42" y2="140" stroke="#1971c2"/>
+    <path d="M37 129 L41 142 L52 134" stroke="#1971c2" stroke-linejoin="round"/>
+  </g>
+</svg>
