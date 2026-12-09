@@ -2,7 +2,7 @@
    UPPGIFTER – Arbete och effekt
    ---------------------------------------------------------------------
    Mallar för varje uppgiftstyp finns i mallar.md.
-   Avsnitt: arbete, gyllene-regel, effekt
+   Avsnitt: arbete, gyllene-regel, vridmoment (åk 8–9), effekt
    ===================================================================== */
 Portal.uppgifter([
 
@@ -157,6 +157,87 @@ Portal.uppgifter([
       { fraga: "Varför sitter handtaget på en dörr långt från gångjärnen? Använd orden hävstång och vridningspunkt.",
         begrepp: ["hävstång", "vridningspunkt", "kraft", "väg|sträcka"], valj: ["hävstång", "vridningspunkt", "kraft"], fel: ["tyngdpunkt", "friktion", "effekt"],
         modell: "Dörren är en **hävstång** och gångjärnen är **vridningspunkten**. Handtaget sitter långt från gångjärnen, så armen blir lång och handen åker en lång **väg**. Det man vinner i kraft förlorar man i väg. **Därför** behövs mindre **kraft** för att öppna dörren." }
+    ] },
+
+  /* ---------- Vridmoment (åk 8–9) ---------- */
+
+  { id: "ar-vrid-flerval", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Vad är vridmoment?",
+    typ: "flerval", nivaer: [0, 1], punkter: ["vridmoment"],
+    varianter: [
+      { fraga: "Hur räknar man ut vridmoment?",
+        alt: [ { t: "Kraft · arm", s: "ratt", f: "vridmomentet blir större både med större kraft och med längre arm." },
+               { t: "Kraft · tid", s: "fel", f: "tiden spelar ingen roll för vridmomentet. Det är kraft · arm." },
+               { t: "Massa · hastighet", s: "fel", f: "vridmoment handlar om kraft och avstånd till vridningspunkten: kraft · arm." } ] },
+      { fraga: "Vilken enhet har vridmoment?",
+        alt: [ { t: "Newtonmeter (Nm)", s: "ratt", f: "kraften mäts i newton och armen i meter. Då blir enheten newtonmeter." },
+               { t: "Newton (N)", s: "fel", f: "newton är enheten för kraft. Vridmoment är kraft · arm och mäts i newtonmeter." },
+               { t: "Joule (J)", s: "fel", f: "joule är enheten för arbete. Vridmoment skrivs i newtonmeter (Nm)." } ] }
+    ] },
+
+  { id: "ar-vrid-rakna", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Räkna vridmoment",
+    typ: "lucktext", nivaer: [1, 2], punkter: ["vridmoment", "arm"],
+    varianter: [
+      { rubrik: "Du drar i en skiftnyckel med 40 N. Räkna ut vridmomentet.",
+        text: "Armen är 0,1 m: 40 N · 0,1 m = [4] Nm\nArmen är 0,25 m: 40 N · 0,25 m = [10] Nm" },
+      { rubrik: "Du öppnar en dörr med 20 N. Räkna ut vridmomentet.",
+        text: "Du trycker 0,8 m från gångjärnen: 20 N · 0,8 m = [16] Nm\nDu trycker 0,2 m från gångjärnen: 20 N · 0,2 m = [4] Nm" }
+    ] },
+
+  { id: "ar-arm-flerval", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Var ska du dra?",
+    typ: "flerval", nivaer: [0, 1], punkter: ["arm"],
+    varianter: [
+      { fraga: "Du ska lossa en hård mutter med en skiftnyckel. Var ska du dra för att få störst vridmoment?",
+        alt: [ { t: "Längst ut på skaftet", s: "ratt", f: "där blir armen längst. Längre arm ger större vridmoment med samma kraft." },
+               { t: "Mitt på skaftet", s: "fel", f: "armen blir längre om du drar längst ut. Då blir vridmomentet större." },
+               { t: "Precis vid muttern", s: "fel", f: "där är armen nästan noll. Då blir vridmomentet nästan noll, hur hårt du än drar." } ] },
+      { fraga: "Vad är armen när du öppnar en dörr?",
+        alt: [ { t: "Avståndet från gångjärnen till där du trycker", s: "ratt", f: "gångjärnen är vridningspunkten. Armen är avståndet därifrån till din hand." },
+               { t: "Hur lång dörren är från golv till tak", s: "fel", f: "armen mäts från vridningspunkten, gångjärnen, till där kraften verkar." },
+               { t: "Hur långt handen åker när dörren öppnas", s: "fel", f: "det är sträckan. Armen är avståndet från gångjärnen till handen." } ] }
+    ] },
+
+  { id: "ar-vrid-sf", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Vridmoment – sant eller falskt",
+    typ: "santfalskt", nivaer: [1, 2], punkter: ["vridmoment", "arm"],
+    varianter: [
+      { pst: [["Vridmoment räknas ut som kraft · arm.", true],
+              ["Armen är avståndet från vridningspunkten till där kraften verkar.", true],
+              ["Dubbelt så lång arm ger dubbelt så stort vridmoment med samma kraft.", true],
+              ["Vridmoment mäts i newton (N).", false],
+              ["Det spelar ingen roll var på skiftnyckeln du drar.", false]] }
+    ] },
+
+  { id: "ar-moment-flerval", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "När väger det jämnt?",
+    typ: "flerval", nivaer: [1, 2], punkter: ["momentlag"],
+    varianter: [
+      { bild: "![En gungbräda. Sara sitter 2 m från mitten och åker ner 40 cm. Pappa sitter 1 m från mitten och åker upp 20 cm.](bilder/gungbrada.svg)",
+        fraga: "Gungbrädan väger jämnt. Vad stämmer då?",
+        alt: [ { t: "Vridmomenten åt båda hållen är lika stora", s: "ratt", f: "det är momentlagen: kraft · arm är lika stort på båda sidor." },
+               { t: "Personerna väger lika mycket", s: "fel", f: "pappa väger dubbelt så mycket. Det är vridmomenten som är lika stora, eftersom Sara sitter längre ut." },
+               { t: "Personerna sitter lika långt från mitten", s: "fel", f: "Sara sitter dubbelt så långt ut. Det är vridmomenten som är lika stora." } ] },
+      { fraga: "Ali väger 300 N och sitter 2 m från mitten av en gungbräda. Lisa väger 600 N. Var ska Lisa sitta för att brädan ska väga jämnt?",
+        alt: [ { t: "1 m från mitten", s: "ratt", f: "Ali: 300 N · 2 m = 600 Nm. Lisa: 600 N · 1 m = 600 Nm. Vridmomenten är lika stora." },
+               { t: "2 m från mitten", s: "fel", f: "då blir Lisas vridmoment 1200 Nm, dubbelt så stort som Alis. Brädan tippar åt Lisas håll." },
+               { t: "4 m från mitten", s: "fel", f: "då blir Lisas vridmoment 2400 Nm. Lisa är tyngst och ska sitta närmast mitten." } ] }
+    ] },
+
+  { id: "ar-moment-rakna", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Momentlagen – räkna",
+    typ: "lucktext", nivaer: [2, 3], punkter: ["momentlag", "vridmoment"],
+    varianter: [
+      { rubrik: "Emma väger 400 N och sitter 1,5 m från mitten. Oskar väger 300 N. Gungbrädan ska väga jämnt.",
+        text: "Emmas vridmoment: 400 N · 1,5 m = [600] Nm\nOskars vridmoment ska också vara [600] Nm.\nOskar ska sitta 600 / 300 = [2] m från mitten." },
+      { rubrik: "Med ett spett ska du lyfta en sten. Stenen behöver 900 N och sitter 0,2 m från vridningspunkten. Du trycker 1,2 m från vridningspunkten.",
+        text: "Stenens vridmoment: 900 N · 0,2 m = [180] Nm\nDu behöver samma vridmoment: [180] Nm\nDin kraft: 180 / 1,2 = [150] N" }
+    ] },
+
+  { id: "ar-vrid-forklara", kapitel: "arbete", avsnitt: ["vridmoment"], arskurs: [8, 9], titel: "Förklara: dörrhandtaget",
+    typ: "forklara", nivaer: [2, 3], rullista: [2], punkter: ["vridmoment", "arm"],
+    varianter: [
+      { fraga: "Varför sitter handtaget på en dörr så långt från gångjärnen som möjligt? Förklara med orden vridmoment och arm.",
+        begrepp: ["vridmoment", "arm", "lång|längre", "mindre kraft"], valj: ["vridmoment", "arm"], fel: ["tröghet", "friktion", "tyngdpunkt"],
+        modell: "Gångjärnen är vridningspunkten. När handtaget sitter långt bort blir **armen** **lång**. **Vridmomentet** är kraft · arm. **Därför** räcker det med en **mindre kraft** för att få samma vridmoment och öppna dörren." },
+      { fraga: "Varför använder man en skiftnyckel med långt skaft för att lossa en hård mutter? Förklara med orden vridmoment och arm.",
+        begrepp: ["vridmoment", "arm", "lång|längre", "mindre kraft"], valj: ["vridmoment", "arm"], fel: ["tröghet", "friktion", "tyngdpunkt"],
+        modell: "Ett långt skaft ger en **lång** **arm**. **Vridmomentet** är kraft · arm. **Därför** räcker det med en **mindre kraft** för att få ett stort vridmoment och lossa muttern." }
     ] },
 
   /* ---------- Effekt ---------- */

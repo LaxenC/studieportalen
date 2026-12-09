@@ -14,6 +14,8 @@ En låda puttas upp för en backe. När handen släpper fortsätter lådan en li
 
 Det som drar i lådan är en *kraft*. En kraft är något som trycker eller drar i en kropp. En kraft kommer alltid från något – en hand, ett rep eller jorden.
 
+En kraft har alltid en *storlek* och en *riktning*. Det spelar roll både hur hårt man trycker eller drar, och åt vilket håll. En knuff åt höger och en lika stor knuff åt vänster ger helt olika resultat.
+
 - När något drar i kroppen, till exempel ett rep, kallas det en *dragkraft*.
 - När något trycker på kroppen, till exempel en hand, kallas det en *tryckkraft*.
 - Jorden drar i alla kroppar. Den kraften kallas *tyngdkraft*. Det är tyngdkraften som får lådan att glida ner för backen.
@@ -59,6 +61,7 @@ Om flera krafter verkar på samma kropp ritar man en pil för varje kraft. Pilar
 > **Viktigt att komma ihåg**
 > - {#kraft-vad} En *kraft* trycker eller drar i en kropp. En kraft kommer alltid från något.
 > - {#krafter-kropp} *Dragkraft* är när något drar i kroppen, till exempel ett rep. *Tryckkraft* är när något trycker på kroppen, till exempel en hand. *Tyngdkraft* är när jorden drar kroppen rakt ner.
+> - {#storlek-riktning} En kraft har alltid en *storlek* och en *riktning*.
 > - {#kraftpil} En kraft ritas som en *kraftpil*. Pilen visar åt vilket håll kraften verkar, och pilens längd visar hur stor kraften är.
 
 ## Tyngdkraft och newton {#tyngdkraft}

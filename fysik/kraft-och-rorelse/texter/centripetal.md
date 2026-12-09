@@ -75,6 +75,10 @@ För att en satellit ska hamna i rätt bana behövs precis rätt hastighet och r
 Bild: Bara med rätt fart och vinkel går satelliten runt jorden.
 :::
 
+::: fördjupning G-kraft i kurvor
+När en racerbil svänger snabbt måste sätet trycka föraren in i kurvan. Kraften kan bli flera gånger så stor som förarens tyngd. Det kallas *g-kraft*. Läs mer under [Newtons andra lag](#/fysik/kraft-och-rorelse/las/newton/newton2) (åk 8–9).
+:::
+
 > **Viktigt att komma ihåg**
 > - {#centripetal} För att en kropp ska röra sig i en cirkel behövs en *centripetalkraft* som drar in mot mitten. Försvinner kraften fortsätter kroppen rakt fram, **eftersom** den har *tröghet*.
 

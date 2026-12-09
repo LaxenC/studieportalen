@@ -137,17 +137,61 @@ Samma sak händer på en karusell: den som sitter längst ut åker längst på e
 :::
 
 ::: fördjupning Räkna med armarna
-Man kan också räkna med armarna direkt. När hävstången väger jämnt gäller:
-
-**kraft · arm = kraft · arm**
-
-Gungbrädan: 300 N · 2 m = 600 N · 1 m. Båda sidorna blir 600.
-Spettet: 200 N · 1,2 m = 1200 N · 0,2 m. Båda sidorna blir 240.
+Med armarna kan man räkna ut när en hävstång väger jämnt. Det heter *vridmoment* och finns i nästa avsnitt: [Vridmoment](#/fysik/kraft-och-rorelse/las/arbete/vridmoment).
 :::
 
 > **Viktigt att komma ihåg**
 > - {#gyllene} *Mekanikens gyllene regel*: det man vinner i kraft förlorar man i väg. Arbetet blir lika stort.
 > - {#havstang} Med en *hävstång* behövs mindre kraft om man trycker långt från *vridningspunkten*. Är armen 6 gånger längre behövs 6 gånger mindre kraft – men handen åker 6 gånger längre.
+
+## Vridmoment {#vridmoment}
+
+Försök lossa en hård mutter med en skiftnyckel. Håller du längst in på skaftet går det knappt. Håller du längst ut går det mycket lättare – fast du drar lika hårt.
+
+När en kraft får något att vrida sig runt en punkt säger man att kraften ger ett *vridmoment*. Vridmomentet beror på två saker:
+
+- hur stor kraften är
+- hur långt från vridningspunkten kraften verkar. Det avståndet kallas *armen*.
+
+Man räknar ut vridmomentet så här:
+
+**vridmoment = kraft · arm**
+
+Kraften mäts i newton (N) och armen i meter (m). **Därför** mäts vridmomentet i *newtonmeter* (Nm).
+
+Du drar i skiftnyckeln med 50 N:
+
+- Längst in, 0,1 m från muttern: 50 N · 0,1 m = **5 Nm**
+- Längst ut, 0,3 m från muttern: 50 N · 0,3 m = **15 Nm**
+
+Samma kraft ger tre gånger så stort vridmoment, **eftersom** armen är tre gånger så lång.
+
+### När väger det jämnt?
+
+På en gungbräda vill den ena personen vrida brädan åt ena hållet och den andra åt andra hållet. Brädan väger jämnt när vridmomenten är lika stora. Det kallas *momentlagen*.
+
+Sara (300 N) sitter 2 m från mitten och pappa (600 N) sitter 1 m från mitten:
+
+- Sara: 300 N · 2 m = **600 Nm**
+- Pappa: 600 N · 1 m = **600 Nm**
+
+Vridmomenten är lika stora. **Därför** väger gungbrädan jämnt. Samma sak gäller spettet: 200 N · 1,2 m = 240 Nm och 1200 N · 0,2 m = 240 Nm.
+
+> **Begrepp**
+> **vridmoment** – en krafts förmåga att vrida något runt en punkt. Vridmoment = kraft · arm
+> **arm** – avståndet från vridningspunkten till där kraften verkar
+> **momentlagen** – en hävstång väger jämnt när vridmomenten åt båda hållen är lika stora
+
+> **💬 Förklara så här** {.green}
+> *Varför är det lättare att lossa en mutter med en lång skiftnyckel?*<br>
+> En lång skiftnyckel ger en lång *arm*.<br>
+> *Vridmomentet* är kraft · arm. Med längre arm blir vridmomentet större fast kraften är lika stor.<br>
+> **Därför** räcker det med en mindre kraft för att lossa muttern.
+
+> **Viktigt att komma ihåg**
+> - {#vridmoment} *Vridmoment* räknas ut som kraft · arm och mäts i newtonmeter (Nm).
+> - {#arm} *Armen* är avståndet från vridningspunkten till där kraften verkar.
+> - {#momentlag} En hävstång väger jämnt när vridmomenten åt båda hållen är lika stora. Det kallas *momentlagen*.
 
 ## Effekt {#effekt}
 

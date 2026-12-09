@@ -324,6 +324,8 @@ Isaac Newton beskrev krafter och rörelse med tre lagar:
 1. **Tröghetslagen.** En kropp fortsätter att stå still eller röra sig med samma hastighet i samma riktning – om ingen kraft ändrar rörelsen.
 2. **Kraftlagen.** En kraft ändrar en kropps rörelse. Ju större massa kroppen har, desto större kraft behövs för att ändra rörelsen.
 3. **Lagen om kraft och motkraft.** När en kropp verkar med en kraft på en annan kropp, verkar den andra kroppen tillbaka med en lika stor kraft åt motsatt håll.
+
+I åk 8–9 läser du mer i kapitlet [Newtons lagar](#/fysik/kraft-och-rorelse/las/newton/newton1).
 :::
 
 > **Viktigt att komma ihåg**

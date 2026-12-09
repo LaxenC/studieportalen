@@ -61,6 +61,27 @@ Portal.uppgifter([
       { text: "Kraft mäts i enheten [newton|N].\nMan mäter kraft med en [dynamometer]." }
     ] },
 
+  { id: "kr-storlek-riktning", kapitel: "kraft", avsnitt: ["vad-kraft"], titel: "Storlek och riktning",
+    typ: "flerval", nivaer: [0, 1], punkter: ["storlek-riktning"],
+    varianter: [
+      { fraga: "Vilka två saker har en kraft alltid?",
+        alt: [ { t: "En storlek och en riktning", s: "ratt", f: "en kraft är alltid lika stor som något och verkar åt något håll." },
+               { t: "En massa och en färg", s: "fel", f: "massa och färg är egenskaper hos kroppar. En kraft har en storlek och en riktning." },
+               { t: "En hastighet och en tid", s: "fel", f: "hastighet och tid beskriver en rörelse. En kraft har en storlek och en riktning." } ] },
+      { fraga: "Två knuffar är lika stora, men den ena går åt höger och den andra åt vänster. Vad skiljer krafterna åt?",
+        alt: [ { t: "Riktningen", s: "ratt", f: "storleken är densamma, men krafterna verkar åt olika håll." },
+               { t: "Storleken", s: "fel", f: "knuffarna är lika stora. Det som skiljer är riktningen." },
+               { t: "Ingenting – krafterna är likadana", s: "fel", f: "en kraft har både storlek och riktning. Här är riktningen olika." } ] }
+    ] },
+
+  { id: "kr-storlek-riktning-lucka", kapitel: "kraft", avsnitt: ["vad-kraft"], titel: "Storlek och riktning – fyll i",
+    typ: "lucktext", nivaer: [0, 1], rullista: [0], punkter: ["storlek-riktning", "kraftpil"],
+    ordlista: ["storlek", "riktning", "längd", "håll"],
+    varianter: [
+      { rubrik: "Fyll i rätt ord.",
+        text: "En kraft har alltid en [storlek] och en [riktning].\nPå en kraftpil visar pilens [längd] hur stor kraften är.\nPilen pekar åt det [håll] som kraften verkar." }
+    ] },
+
   { id: "kr-sortera", kapitel: "kraft", avsnitt: ["vad-kraft"], titel: "Dragkraft, tryckkraft eller tyngdkraft?",
     typ: "sortera", nivaer: [0, 1], punkter: ["krafter-kropp"],
     varianter: [
