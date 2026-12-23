@@ -39,7 +39,7 @@ Portal.omrade({
           { t: "Destillation", av: "destillation" } ] },
         { t: "Olika magnetism", las: "separera", barn: [
           { t: "Magnet", las: "separera" } ] },
-        { t: "Följer med vätskan olika långt", las: "kromatografi", barn: [
+        { t: "Olika löslighet", las: "kromatografi", barn: [
           { t: "Kromatografi", av: "kromatografi" } ] } ] }, }
   ],
   aktiviteter: []

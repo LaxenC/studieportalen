@@ -159,7 +159,7 @@ Destillation fungerar också för att skilja två vätskor med olika kokpunkt. A
 
 Färgen i en svart tuschpenna är ofta en blandning av flera färger. Med *kromatografi* kan man få isär dem.
 
-Man ritar en prick med tusch nära kanten på ett filterpapper och ställer kanten i lite vatten. Vattnet sugs uppåt i papperet och tar med sig färgerna. Vissa färgämnen följer lätt med vattnet och åker långt. Andra fastnar mer i papperet och åker kortare. **Därför** delar färgerna upp sig i olika band.
+Man ritar en prick med tusch nära kanten på ett filterpapper och ställer kanten i lite vatten. Vattnet sugs uppåt i papperet och tar med sig färgerna. Färgämnena har olika *löslighet* i vatten. De som löser sig lätt följer med vattnet och åker långt. Andra löser sig sämre och fastnar mer på papperet, så de åker kortare. **Därför** delar färgerna upp sig i olika band.
 
 ![Kromatografi: ett filterpapper med en svart tuschprick i vatten. Efter en stund har pricken delat upp sig i blått, gult och rosa längre upp på papperet.](bilder/kromatografi.svg)
 Bild: Den svarta tuschfärgen delar upp sig i flera färger.
