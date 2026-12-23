@@ -104,6 +104,20 @@ Portal.omrade({
 
 Avsnitten definieras i textfilen (rubriker med `##`), inte här.
 
+**Taxonomiträd (valfritt).** Ett kapitel kan få fältet `trad`. Då visas trädet som karta i början av kapitlet och som "📍 du är här" (hopfällt) högst upp i varje avsnitt som finns med i trädet.
+
+```js
+trad: { t: "Ämnen", barn: [
+  { t: "Blandningar", av: "blandning", barn: [
+    { t: "Lösning", av: ["losning", "mattad"] },
+    { t: "Homogena", las: "blandning" },
+    { t: "Grundämnen", lank: "#/kemi/materiens-uppbyggnad/las/atomer/grundamnen" } ] } ] }
+```
+
+- `av` – avsnittet/avsnitten som handlar om noden. Noden markeras där och länkar dit.
+- `las` – bara länk till ett avsnitt, ingen markering.
+- `lank` – länk till en annan plats, t.ex. ett annat område.
+
 ## 6. Nivåer
 
 **Uppgiftsnivå** – hur svår en uppgift är: 0 (förkunskap), 1 (godkänt), 2 (över godkänt) eller 3 (utmaning utanför kunskapskraven).
