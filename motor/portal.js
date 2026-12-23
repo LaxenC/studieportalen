@@ -75,6 +75,11 @@ function visaAmne(a) {
 }
 
 /* ---------- arbetsområde ---------- */
+function omradeKarta(o, kap) {
+  const med = kap.filter(k => k.trad && o.texter[k.id]);
+  return med.length ? `<details class="tradruta karta omrkarta" open><summary>🗺️ Karta över området</summary><div class="kartgrid">${med.map(k =>
+    `<div class="kartkap"><a class="kartrubrik" href="${lank(o.amne, o.id, "las", k.id)}">${esc(k.namn)}</a>${tradHtml(k.trad, o, k.id)}</div>`).join("")}</div></details>` : "";
+}
 function visaOmrade(o) {
   const a = amneAv(o.amne), ak = AK();
   topp([[a.namn, lank(a.id)], [o.namn]]); document.title = `${o.namn} – ${Portal.inst.titel}`;
@@ -86,6 +91,7 @@ function visaOmrade(o) {
       <a class="card c-green valkort" href="${lank(o.amne, o.id, "ova")}"><span class="ic" aria-hidden="true">✏️</span><h3>Öva</h3><p>${nUpp} uppgifter på olika nivåer.</p></a>
       ${nAkt ? `<a class="card c-orange valkort" href="${lank(o.amne, o.id, "aktiviteter")}"><span class="ic" aria-hidden="true">🧪</span><h3>Aktiviteter</h3><p>${nAkt} ${nAkt === 1 ? "aktivitet" : "aktiviteter"}.</p></a>` : ""}
     </div>
+    ${omradeKarta(o, kap)}
     <section class="panel"><h2>Kapitel</h2>
       ${kap.length ? `<ol class="kaplista">${kap.map(k => { const n = aktivaUppgifter(o, ak, k.id).length; return `<li><div><b>${esc(k.namn)}</b><span>${esc(k.text || "")}</span></div>
         <span class="kapknapp">${o.texter[k.id] ? `<a class="ghostbtn" href="${lank(o.amne, o.id, "las", k.id)}">Läs</a>` : ""}${n ? `<a class="ghostbtn" href="${lank(o.amne, o.id, "ova")}?kapitel=${k.id}">Öva (${n})</a>` : ""}</span></li>`; }).join("")}</ol>`
@@ -105,6 +111,7 @@ function visaLasIndex(o) {
   begrepp.sort((x, y) => x.term.localeCompare(y.term, "sv"));
   vy().innerHTML = `${flikar(o, "las")}
     ${sk ? `<a class="fortsatt" href="${lank(o.amne, o.id, "las", senast.k, senast.a)}">Fortsätt läsa: <b>${esc(kapitelAv(o, senast.k).namn)}${senast.a && avsnittAv(o, senast.k, senast.a) ? " – " + esc(avsnittAv(o, senast.k, senast.a).rubrik) : ""}</b> →</a>` : ""}
+    ${omradeKarta(o, kap)}
     ${kap.length ? `<div class="laskort">${kap.map((k, i) => { const t = o.texter[k.id]; const av = t.avsnitt.filter(x => passar(x.ak, ak));
       const harViktigt = av.some(x => x.viktigt.length || (x.forklara || []).length) || (t.introViktigt || []).length > 0 || (t.introForklara || []).length > 0;
       return `<div class="cell"><a class="card c-${k.farg || "blue"} laskap" href="${lank(o.amne, o.id, "las", k.id)}"><span class="kapnr">Kapitel ${i + 1}</span><h3>${esc(t.titel || k.namn)}</h3><p>${k.text ? esc(k.text) : (t.ingress || "").replace(/<[^>]+>/g, "")}</p>
