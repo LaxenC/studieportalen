@@ -252,10 +252,6 @@ section.avsnitt.ak-extra>.aktag{justify-self:start}
 .tradruta .sep{opacity:.5}
 ul.trad,ul.trad ul{list-style:none;margin:0;padding:0}
 ul.trad{margin:10px 0 4px}
-ul.trad ul{margin-left:12px;padding-left:16px}
-ul.trad li{position:relative;margin:4px 0}
-ul.trad ul>li::before{content:"";position:absolute;left:-16px;top:-4px;height:calc(.85em + 6px);width:12px;border-left:2px solid var(--line,#ddd);border-bottom:2px solid var(--line,#ddd)}
-ul.trad ul>li:not(:last-child)::after{content:"";position:absolute;left:-16px;top:0;bottom:-4px;border-left:2px solid var(--line,#ddd)}
 ul.trad li>a,ul.trad li>span{display:inline-block;padding:3px 10px;border-radius:8px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;text-decoration:none;font-size:.95rem}
 ul.trad li>a:hover{border-color:currentColor}
 ul.trad li.vag>a,ul.trad li.vag>span{background:#e1f5ee;border-color:#5dcaa5;color:#085041}
@@ -266,3 +262,46 @@ ul.trad li.har>a,ul.trad li.har>span{background:#faece7;border-color:#d85a30;col
 .omrkarta .kartrubrik{font-weight:800;color:inherit;text-decoration:none}
 .omrkarta .kartrubrik:hover{text-decoration:underline}
 @media(min-width:760px){.omrkarta .kartgrid{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}}
+
+@media(max-width:699px){
+ul.trad ul{margin-left:12px;padding-left:16px}
+ul.trad li{position:relative;margin:4px 0}
+ul.trad ul>li::before{content:"";position:absolute;left:-16px;top:-4px;height:calc(.85em + 6px);width:12px;border-left:2px solid var(--line,#ddd);border-bottom:2px solid var(--line,#ddd)}
+ul.trad ul>li:not(:last-child)::after{content:"";position:absolute;left:-16px;top:0;bottom:-4px;border-left:2px solid var(--line,#ddd)}
+}
+/* Träd uppifrån och ner (bredare skärmar) */
+@media(min-width:700px){
+.tradskroll{overflow-x:auto;padding-bottom:6px;display:flex}
+ul.trad{display:flex;flex:none;margin:10px auto 4px}
+ul.trad ul{display:flex;justify-content:center;margin:0;padding:14px 0 0;position:relative;gap:0}
+ul.trad li{display:flex;flex-direction:column;align-items:center;margin:0;padding:14px 3px 0;position:relative}
+ul.trad>li{padding-top:0}
+ul.trad ul>li::before,ul.trad ul>li::after{content:"";position:absolute;top:0;height:14px;width:50%;border:0;border-top:2px solid var(--line,#ddd)}
+ul.trad ul>li::before{right:50%;left:auto}
+ul.trad ul>li::after{left:50%;border-left:2px solid var(--line,#ddd);bottom:auto}
+ul.trad ul>li:first-child::before,ul.trad ul>li:last-child::after{border-top:0}
+ul.trad ul>li:last-child::before{border-right:2px solid var(--line,#ddd);width:50%}
+ul.trad ul>li:only-child::before{border:0}
+ul.trad ul>li:only-child::after{border-top:0}
+ul.trad ul::before{content:"";position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--line,#ddd)}
+ul.trad li>a,ul.trad li>span{font-size:.85rem;max-width:104px;padding:3px 8px;text-align:center;line-height:1.25}
+/* nedersta nivån: lista nedåt */
+ul.trad ul.stapel{flex-direction:column;align-items:flex-start;padding:6px 0 0 12px;margin-left:0;align-self:flex-start}
+ul.trad>li>ul>li{align-items:flex-start;padding-left:10px;padding-right:10px}
+ul.trad ul.stapel ul.stapel{padding-left:12px}
+ul.trad>li>ul>li:nth-child(n)::before{left:0;right:auto;width:22px;border:0;border-top:2px solid var(--line,#ddd)}
+ul.trad>li>ul>li:nth-child(n)::after{left:22px;right:0;width:auto;border:0;border-top:2px solid var(--line,#ddd);border-left:2px solid var(--line,#ddd)}
+ul.trad>li>ul>li:first-child:nth-child(n)::before{border-top:0}
+ul.trad>li>ul>li:last-child:nth-child(n)::after{border-top:0}
+
+ul.trad ul.stapel::before{left:12px;top:0;bottom:16px;height:auto}
+ul.trad ul.stapel>li{padding:5px 0 0 14px;align-items:flex-start}
+ul.trad ul.stapel>li::before{left:0;right:auto;top:0;width:12px;height:calc(5px + .8em);border:0;border-left:2px solid var(--line,#ddd);border-bottom:2px solid var(--line,#ddd);border-right:0}
+ul.trad ul.stapel::before{display:none}
+ul.trad ul.stapel>li::after{display:none}
+ul.trad ul.stapel>li:not(:last-child)::after{display:block;content:"";position:absolute;left:0;top:0;bottom:0;width:0;height:auto;border:0;border-left:2px solid var(--line,#ddd)}
+ul.trad ul.stapel>li:first-child::before{top:-6px;height:calc(11px + .8em)}
+ul.trad ul.stapel>li:first-child:not(:last-child)::after{top:-6px}
+ul.trad ul.stapel li>a,ul.trad ul.stapel li>span{max-width:none;white-space:nowrap}
+.omrkarta .kartgrid{display:block}
+}

@@ -132,8 +132,10 @@ function tradHtml(rot, o, kapId, nu) {
   const iKap = n => kapvy && (har(n) || (n.las && (n.las.includes("/") ? n.las : kapId + "/" + n.las).startsWith(nu.slice(0, -1))) || (n.barn || []).some(iKap));
   const nod = n => { const h = href(n), kl = kapvy ? (n !== rot && iKap(n) ? "vag" : "") : har(n) ? "har" : under(n) ? "vag" : "";
     const etikett = h ? `<a href="${h}"${har(n) && !kapvy ? ' aria-current="location"' : ""}>${esc(n.t)}</a>` : `<span>${esc(n.t)}</span>`;
-    return `<li class="${kl}">${etikett}${n.barn && n.barn.length ? `<ul>${n.barn.map(nod).join("")}</ul>` : ""}</li>`; };
-  return `<ul class="trad">${nod(rot)}</ul>`;
+    return `<li class="${kl}">${etikett}${n.barn && n.barn.length ? `<ul${djup(n) >= 1 ? ' class="stapel"' : ""}>${n.barn.map(nod).join("")}</ul>` : ""}</li>`; };
+  const djupMap = new Map(); (function m(n, d) { djupMap.set(n, d); (n.barn || []).forEach(b => m(b, d + 1)); })(rot, 0);
+  const djup = n => djupMap.get(n);
+  return `<div class="tradskroll"><ul class="trad">${nod(rot)}</ul></div>`;
 }
 function tradStig(rot, kapId, nu) {
   let stig = null; const traffar = [];
