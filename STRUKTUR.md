@@ -104,7 +104,9 @@ Portal.omrade({
 
 Avsnitten definieras i textfilen (rubriker med `##`), inte här.
 
-**Taxonomiträd (valfritt).** Ett kapitel kan få fältet `trad`. Då visas trädet som karta i början av kapitlet och som "📍 du är här" (hopfällt) högst upp i varje avsnitt som finns med i trädet.
+**Taxonomiträd (valfritt).** Ett område kan få fältet `trad` (ett gemensamt träd för hela området). Då visas trädet som "Karta över området" på områdessidan och Läs-sidan, som karta i varje kapitel (kapitlets gren markerad) och som "📍 du är här" (hopfällt) högst upp i varje avsnitt som finns med i trädet. I områdets träd skrivs avsnitt som `"kapitel/avsnitt"`, t.ex. `av: "separation/filtrera"`.
+
+Ett enskilt kapitel kan också få ett eget `trad` – då räcker avsnittets id. Exempel på ett kapitelträd:
 
 ```js
 trad: { t: "Ämnen", barn: [

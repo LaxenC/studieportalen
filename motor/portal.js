@@ -75,11 +75,6 @@ function visaAmne(a) {
 }
 
 /* ---------- arbetsområde ---------- */
-function omradeKarta(o, kap) {
-  const med = kap.filter(k => k.trad && o.texter[k.id]);
-  return med.length ? `<details class="tradruta karta omrkarta" open><summary>🗺️ Karta över området</summary><div class="kartgrid">${med.map(k =>
-    `<div class="kartkap"><a class="kartrubrik" href="${lank(o.amne, o.id, "las", k.id)}">${esc(k.namn)}</a>${tradHtml(k.trad, o, k.id)}</div>`).join("")}</div></details>` : "";
-}
 function visaOmrade(o) {
   const a = amneAv(o.amne), ak = AK();
   topp([[a.namn, lank(a.id)], [o.namn]]); document.title = `${o.namn} – ${Portal.inst.titel}`;
@@ -123,34 +118,44 @@ function visaLasIndex(o) {
 
 let LAS_SCROLL = null;
 
-/* ---------- Taxonomiträd (kapitel.trad i omrade.js) ----------
-   Nod: { t:"Namn", av:"avsnitt-id" eller ["a","b"], las:"avsnitt-id", lank:"#/...", barn:[...] }
-   av = avsnittet handlar om noden (markeras "du är här" och länkas)
-   las = bara länk, ingen markering. lank = länk till annan plats (t.ex. annat område). */
+/* ---------- Taxonomiträd (trad i omrade.js – för hela området eller ett kapitel) ----------
+   Nod: { t:"Namn", av:"kapitel/avsnitt" eller lista, las:"kapitel/avsnitt", lank:"#/...", barn:[...] }
+   av = noden handlar om avsnittet (markeras "du är här" och länkas). las = bara länk.
+   lank = länk till annan plats. I ett kapitels eget träd räcker "avsnitt" utan kapitel. */
+function tradAv(n, kapId) { return [].concat(n.av || []).map(x => x.includes("/") ? x : kapId + "/" + x); }
 function tradHtml(rot, o, kapId, nu) {
-  const avs = n => [].concat(n.av || []);
-  const har = n => nu && avs(n).includes(nu);
+  const har = n => nu && (nu.endsWith("/*") ? tradAv(n, kapId).some(x => x.startsWith(nu.slice(0, -1))) : tradAv(n, kapId).includes(nu));
   const under = n => (n.barn || []).some(b => har(b) || under(b));
-  const href = n => n.lank || ((avs(n)[0] || n.las) ? lank(o.amne, o.id, "las", kapId, avs(n)[0] || n.las) : "");
-  const nod = n => { const h = href(n), kl = har(n) ? "har" : under(n) ? "vag" : "";
-    const etikett = h ? `<a href="${h}"${har(n) ? ' aria-current="location"' : ""}>${esc(n.t)}</a>` : `<span>${esc(n.t)}</span>`;
+  const href = n => { if (n.lank) return n.lank; const m = tradAv(n, kapId)[0] || (n.las && (n.las.includes("/") ? n.las : kapId + "/" + n.las));
+    return m ? lank(o.amne, o.id, "las", ...m.split("/")) : ""; };
+  const kapvy = nu && nu.endsWith("/*");
+  const iKap = n => kapvy && (har(n) || (n.las && (n.las.includes("/") ? n.las : kapId + "/" + n.las).startsWith(nu.slice(0, -1))) || (n.barn || []).some(iKap));
+  const nod = n => { const h = href(n), kl = kapvy ? (n !== rot && iKap(n) ? "vag" : "") : har(n) ? "har" : under(n) ? "vag" : "";
+    const etikett = h ? `<a href="${h}"${har(n) && !kapvy ? ' aria-current="location"' : ""}>${esc(n.t)}</a>` : `<span>${esc(n.t)}</span>`;
     return `<li class="${kl}">${etikett}${n.barn && n.barn.length ? `<ul>${n.barn.map(nod).join("")}</ul>` : ""}</li>`; };
   return `<ul class="trad">${nod(rot)}</ul>`;
 }
-function tradStig(rot, nu) {
-  const har = n => [].concat(n.av || []).includes(nu);
-  let stig = null, traffar = [];
-  const gå = (n, väg) => { if (har(n)) { if (!stig) stig = väg; if (väg.length === stig.length) traffar.push(n.t); }
-    (n.barn || []).forEach(b => gå(b, väg.concat(n.t))); };
-  gå(rot, []);
+function tradStig(rot, kapId, nu) {
+  let stig = null; const traffar = [];
+  const ga = (n, vag) => { if (tradAv(n, kapId).includes(nu)) { if (!stig) stig = vag; if (vag.length === stig.length) traffar.push(n.t); }
+    (n.barn || []).forEach(b => ga(b, vag.concat(n.t))); };
+  ga(rot, []);
   return traffar.length ? [...stig, traffar.join(" / ")] : null;
 }
+const tradFor = (o, k) => o.trad || k.trad;
 function tradKarta(k, o) {
-  return k.trad ? `<details class="tradruta karta" open><summary>🗺️ Karta över kapitlet</summary>${tradHtml(k.trad, o, k.id)}</details>` : "";
+  const t = tradFor(o, k); if (!t) return "";
+  return `<details class="tradruta karta" open><summary>🗺️ Karta${o.trad ? " – det här kapitlet är markerat" : " över kapitlet"}</summary>${tradHtml(t, o, k.id, o.trad ? k.id + "/*" : null)}</details>`;
 }
 function tradHar(k, o, avId) {
-  const st = k.trad && tradStig(k.trad, avId);
-  return st ? `<details class="tradruta dar"><summary>📍 ${st.map((x, j) => j === st.length - 1 ? `<b>${esc(x)}</b>` : esc(x)).join(' <span class="sep">›</span> ')}</summary>${tradHtml(k.trad, o, k.id, avId)}</details>` : "";
+  const t = tradFor(o, k), st = t && tradStig(t, k.id, k.id + "/" + avId);
+  return st ? `<details class="tradruta dar"><summary>📍 ${st.map((x, j) => j === st.length - 1 ? `<b>${esc(x)}</b>` : esc(x)).join(' <span class="sep">›</span> ')}</summary>${tradHtml(t, o, k.id, k.id + "/" + avId)}</details>` : "";
+}
+function omradeKarta(o, kap) {
+  if (o.trad) return `<details class="tradruta karta omrkarta" open><summary>🗺️ Karta över området</summary>${tradHtml(o.trad, o, "")}</details>`;
+  const med = kap.filter(k => k.trad && o.texter[k.id]);
+  return med.length ? `<details class="tradruta karta omrkarta" open><summary>🗺️ Karta över området</summary><div class="kartgrid">${med.map(k =>
+    `<div class="kartkap"><a class="kartrubrik" href="${lank(o.amne, o.id, "las", k.id)}">${esc(k.namn)}</a>${tradHtml(k.trad, o, k.id)}</div>`).join("")}</div></details>` : "";
 }
 
 function visaKapitel(o, kapId, avId) {
