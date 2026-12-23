@@ -25,7 +25,22 @@ Portal.omrade({
             { t: "Suspension", av: "suspension" },
             { t: "Emulsion", av: "suspension" } ] } ] } ] }, },
     { id: "separation", namn: "Separera och analysera", farg: "green", bild: '<div class="art"><img src="kemi/blandningar-separation/bilder/kort-separation.svg?v=1" alt="" style="height:96px;width:auto"></div>',
-      text: "Hur får man ut saltet ur saltvattnet igen?" }
+      text: "Hur får man ut saltet ur saltvattnet igen?",
+      trad: { t: "Separationsmetoder", av: "separera", barn: [
+        { t: "Olika storlek", las: "filtrera", barn: [
+          { t: "Sikta", av: "filtrera" },
+          { t: "Filtrera", av: "filtrera" } ] },
+        { t: "Olika densitet", las: "dekantera", barn: [
+          { t: "Sedimentera", av: "dekantera" },
+          { t: "Dekantera", av: "dekantera" },
+          { t: "Centrifugera", av: "dekantera" } ] },
+        { t: "Olika kokpunkt", las: "destillation", barn: [
+          { t: "Indunstning", av: "destillation" },
+          { t: "Destillation", av: "destillation" } ] },
+        { t: "Olika magnetism", las: "separera", barn: [
+          { t: "Magnet", las: "separera" } ] },
+        { t: "Följer med vätskan olika långt", las: "kromatografi", barn: [
+          { t: "Kromatografi", av: "kromatografi" } ] } ] }, }
   ],
   aktiviteter: []
 });
